@@ -418,13 +418,15 @@ def figs():
 
 def insight_cards(n=3):
     return '<div class="grid">' + "".join(
-        f'<a class="tcard" href="{s}.html"><img src="assets/img/insight-{i}.jpg" alt="{t}" width="800" height="800" loading="lazy"><div><span class="kicker" style="font-size:1rem">{tp}</span><h3>{t}</h3><p>{plain(b)}</p></div></a>'
+        f'<a class="tcard" href="{s}.html"><img src="{post_img(i)}" alt="{t}" width="800" height="800" loading="lazy"><div><span class="kicker" style="font-size:1rem">{tp}</span><h3>{t}</h3><p>{plain(b)}</p></div></a>'
         for i, s, tp, t, b in (POSTS[:n] if n else POSTS)) + "</div>"
 
 def build():
     exec(open(pathlib.Path(__file__).with_name("problems.py"), encoding="utf-8").read(), globals())
     exec(open(pathlib.Path(__file__).with_name("firm_pages.py"), encoding="utf-8").read(), globals())
     exec(open(pathlib.Path(__file__).with_name("faq_urdu.py"), encoding="utf-8").read(), globals())
+    exec(open(pathlib.Path(__file__).with_name("cms.py"), encoding="utf-8").read(), globals())
+    cms_load_insights()
     for sub in ("assets/img", "assets/css", "assets/js"):
         (OUT / sub).mkdir(parents=True, exist_ok=True)
 
@@ -636,7 +638,7 @@ def build():
   </div>
  </div>
 </section>
-<section class="band soft">
+{cms_people()}<section class="band soft">
  <div class="wrap">
   <div class="intro"><span class="kicker">Work with us</span><h2>Bring your matter to RLAC</h2>
   <p>Whether it is bail, a family dispute, a property claim or a corporate question, start with a short consultation. Tell us what happened and we will tell you, plainly, what the law allows and what we recommend.</p>
@@ -770,7 +772,7 @@ def build():
         article_pages.append(slug + ".html")
         desc = plain(b)
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": t, "description": desc,
-              "image": f"{SITE_URL}/assets/img/insight-{i}.jpg", "inLanguage": "en-PK",
+              "image": SITE_URL + "/" + post_img(i), "inLanguage": "en-PK",
               "author": {"@type": "Person", "name": "Waqar Ahmad Rawan", "url": SITE_URL + "/founder.html"},
               "publisher": {"@type": "LegalService", "name": FIRM, "logo": SITE_URL + "/assets/img/logo-512.png"}}
         prev_ = POSTS[k - 1] if k > 0 else None
@@ -781,7 +783,7 @@ def build():
         body = phead(t, tp + " · General legal information for Pakistan", f'<a href="insights.html">Legal insights</a> / {tp}') + f"""
 <section class="band">
  <div class="wrap">
-  <article class="post" style="border:0;padding-top:0"><img src="assets/img/insight-{i}.jpg" alt="Illustration for: {t}" width="800" height="800"><div class="prose">{b}
+  <article class="post" style="border:0;padding-top:0"><img src="{post_img(i)}" alt="Illustration for: {t}" width="800" height="800"><div class="prose">{b}
    <p class="disc">General information, not legal advice. For advice on your own situation, <a href="contact.html">contact us</a>.</p>
    <p>Written by <a href="founder.html">Waqar Ahmad Rawan</a>, Advocate High Court.</p></div></article>
   <div class="btns">{nav}</div>

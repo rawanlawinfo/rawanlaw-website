@@ -18,11 +18,13 @@ FB = "https://www.facebook.com/RawanlawRLAC"
 LI = "https://www.linkedin.com/company/rawanlaw"
 YT = "https://www.youtube.com/@rawanlawadvocatescorporatecons"
 IG = "https://www.instagram.com/rawanlaw_rlac/"
+TH = "https://www.threads.com/@rawanlaw_rlac"
+TH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 5.3 18.5l-1-1.7A8 8 0 1 1 20 12v1.2c0 1-.8 1.8-1.8 1.8s-1.7-.8-1.7-1.8V7.5h-2v.9A4.5 4.5 0 1 0 15 15.6a3.7 3.7 0 0 0 3.2 1.4c2.1 0 3.8-1.7 3.8-3.8V12A10 10 0 0 0 12 2zm0 12.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>'
 MAP_Q = "Ramna Police Station, G-11, Islamabad"
 PALETTE = "charcoal"  # "" = emerald & gold, "navy" = midnight navy & brass, "charcoal" = charcoal & gold
 
 NAV = [("index.html", "Home"), ("about.html", "The firm"), ("practice-areas.html", "Practice areas"),
-       ("clients.html", "Clients"), ("founder.html", "Our people"), ("insights.html", "Insights")]
+       ("clients.html", "Clients"), ("founder.html", "Our people"), ("legal-help.html", "Legal help"), ("insights.html", "Insights")]
 
 ICON = {
  "scale": '<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',
@@ -125,11 +127,11 @@ def footer():
    <div>
     <div class="fb"><img src="assets/img/mark-gold.png" alt="Rawan Law logo" width="52" height="46"><span><b>Rawan Law (RLAC)</b>Your Legal Anchor</span></div>
     <p>Advocates &amp; Corporate Consultants, Islamabad. Litigation, white-collar defence, banking, corporate, family and inheritance law. Established 1 January 2024.</p>
-    <div class="social"><a href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{FB_SVG}</a><a href="{LI}" target="_blank" rel="noopener" aria-label="LinkedIn">{LI_SVG}</a><a href="{YT}" target="_blank" rel="noopener" aria-label="YouTube">{YT_SVG}</a><a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{IG_SVG}</a></div>
+    <div class="social"><a href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{FB_SVG}</a><a href="{LI}" target="_blank" rel="noopener" aria-label="LinkedIn">{LI_SVG}</a><a href="{YT}" target="_blank" rel="noopener" aria-label="YouTube">{YT_SVG}</a><a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{IG_SVG}</a><a href="{TH}" target="_blank" rel="noopener" aria-label="Threads">{TH_SVG}</a></div>
    </div>
    <div><h4>The firm</h4><ul>
     <li><a href="about.html">About RLAC</a></li><li><a href="founder.html">Our people</a></li>
-    <li><a href="clients.html">Clients</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <li><a href="clients.html">Clients</a></li><li><a href="legal-help.html">Legal help</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul></div>
    <div><h4>Practice areas</h4><ul>
     <li><a href="litigation-courts-tribunals-islamabad.html">Courts &amp; tribunals</a></li><li><a href="fia-white-collar-crime-lawyer-islamabad.html">FIA &amp; white-collar crime</a></li>
     <li><a href="banking-recovery-lawyer.html">Banking &amp; finance</a></li><li><a href="corporate-lawyer-islamabad.html">Corporate &amp; companies</a></li>
@@ -421,6 +423,7 @@ def insight_cards(n=3):
         for i, s, tp, t, b in (POSTS[:n] if n else POSTS)) + "</div>"
 
 def build():
+    exec(open(pathlib.Path(__file__).with_name("problems.py"), encoding="utf-8").read(), globals())
     for sub in ("assets/img", "assets/css", "assets/js"):
         (OUT / sub).mkdir(parents=True, exist_ok=True)
 
@@ -430,7 +433,7 @@ def build():
           "image": SITE_URL + "/assets/img/og-image.jpg", "email": EMAIL, "telephone": PHONE_INTL, "foundingDate": "2024",
           "address": {"@type": "PostalAddress", "streetAddress": "House No. 1277, Main Double Road, Opposite Ramna Police Station, Sector G-11",
                       "addressLocality": "Islamabad", "addressRegion": "Islamabad Capital Territory", "postalCode": "44000", "addressCountry": "PK"},
-          "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "Country", "name": "Pakistan"}], "sameAs": [FB, LI, YT, IG], "hasMap": "https://www.google.com/maps/search/?api=1&query=" + MAP_Q.replace(" ", "+"), "knowsAbout": ["Civil litigation", "Writ petitions", "Constitutional law", "Criminal law", "Bail", "Corporate law", "Company law", "Contract drafting", "Service law", "Banking recovery"], "knowsLanguage": ["en", "ur", "ps"],
+          "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "Country", "name": "Pakistan"}], "sameAs": [FB, LI, YT, IG, TH], "hasMap": "https://www.google.com/maps/search/?api=1&query=" + MAP_Q.replace(" ", "+"), "knowsAbout": ["Civil litigation", "Writ petitions", "Constitutional law", "Criminal law", "Bail", "Corporate law", "Company law", "Contract drafting", "Service law", "Banking recovery"], "knowsLanguage": ["en", "ur", "ps"],
           "founder": {"@type": "Person", "name": "Waqar Ahmad Rawan", "jobTitle": "Founding Partner, Advocate High Court"}}
     extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>\n'
     forums_chips = "".join(f"<li>{x}</li>" for x in FORUMS)
@@ -440,7 +443,7 @@ def build():
    <h1>Rawan Law</h1>
    <div class="sub">Advocates &amp; Corporate Consultants</div>
    <p class="anchor">Your Legal Anchor</p>
-   <p class="lead">An Islamabad law firm for litigation, white-collar defence, family and corporate matters. We represent individuals, families and businesses before the courts and quasi-judicial forums of Pakistan, and advise companies on corporate law and compliance.</p>
+   <p class="lead">An Islamabad law firm for litigation and corporate advisory, white-collar defence and family matters. We represent individuals, families and businesses before the courts and quasi-judicial forums of Pakistan, and advise companies on corporate law and compliance.</p>
    <div class="btns"><a class="btn" href="contact.html">Book a consultation</a><a class="btn ghost" href="practice-areas.html">Practice areas</a></div>
   </div>
   <div class="art"><img src="assets/img/mark-gold.png" alt="Rawan Law emblem: scales of justice with laurel leaves around a letter R" width="465" height="415"></div>
@@ -454,6 +457,14 @@ def build():
  </div>
 </section>
 <section class="band">
+ <div class="wrap split">
+  <div class="intro"><span class="kicker">Legal help</span><h2>What is your legal problem?</h2>
+  <p>Plain-language guides to the problems people bring to us, from bail and false FIRs to khula, qabza, inheritance, contracts and tax complaints.</p>
+  <p><a class="btn" href="legal-help.html">Find your problem</a></p></div>
+  <div>{problem_chips()}</div>
+ </div>
+</section>
+<section class="band soft">
  <div class="wrap split">
   <div class="intro"><span class="kicker">Where we appear</span><h2>Courts and quasi-judicial forums</h2>
   <p>Choosing the right forum, and meeting its time limits, decides many cases before the first hearing. We know the procedure of each.</p></div>
@@ -514,7 +525,7 @@ def build():
    <p>RLAC is a law partnership founded on 1 January 2024 by Waqar Ahmad Rawan, Advocate High Court, who leads it as Founding Partner. The firm represents individuals, businesses and organisations in civil litigation, constitutional and writ petitions, criminal matters and tribunal work, and advises companies on corporate law, contracts and compliance.</p>
    <p>Clients work directly with the founding partner. His experience as a prosecutor, litigator and legal researcher on national justice-sector programmes shapes how each matter is prepared and argued.</p>
    <p>The name carries the tagline our clients and followers already know: <i>Your Legal Anchor</i>. A good lawyer should be the steady point in a stressful situation, someone who explains where you stand and what happens next.</p>
-   <p>We also share free legal awareness material on <a href="{FB}" target="_blank" rel="noopener">Facebook</a> and <a href="{LI}" target="_blank" rel="noopener">LinkedIn</a>, so that people understand their rights before they need a lawyer.</p>
+   <p>We also share free legal awareness material on <a href="{FB}" target="_blank" rel="noopener">Facebook</a>, <a href="{LI}" target="_blank" rel="noopener">LinkedIn</a>, <a href="{IG}" target="_blank" rel="noopener">Instagram</a>, <a href="{TH}" target="_blank" rel="noopener">Threads</a> and <a href="{YT}" target="_blank" rel="noopener">YouTube</a>, so that people understand their rights before they need a lawyer.</p>
   </div>
   <div>
    <ul class="facts">
@@ -775,10 +786,12 @@ def build():
 """
         page(slug + ".html", t, desc, body, f'<script type="application/ld+json">{json.dumps(ld)}</script>\n', active="insights.html")
 
+    problem_pages = build_problems()
+
     # ---------- sitemap / robots
-    pages = ["", "about.html", "practice-areas.html", "clients.html", "experience.html", "founder.html", "insights.html", "contact.html", "disclaimer.html"] + service_pages + article_pages
+    pages = ["", "about.html", "practice-areas.html", "clients.html", "experience.html", "founder.html", "insights.html", "contact.html", "disclaimer.html"] + service_pages + article_pages + problem_pages
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"  <url><loc>{SITE_URL}/{p.removesuffix('.html')}</loc><lastmod>2026-12-20</lastmod></url>\n" for p in pages) + "</urlset>\n"
+        f"  <url><loc>{SITE_URL}/{p.removesuffix('.html')}</loc><lastmod>2026-12-21</lastmod></url>\n" for p in pages) + "</urlset>\n"
     (OUT / "sitemap.xml").write_text(sm)
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 

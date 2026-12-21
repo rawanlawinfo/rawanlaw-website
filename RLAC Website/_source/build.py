@@ -131,7 +131,7 @@ def footer():
    </div>
    <div><h4>The firm</h4><ul>
     <li><a href="about.html">About RLAC</a></li><li><a href="founder.html">Our people</a></li>
-    <li><a href="clients.html">Clients</a></li><li><a href="legal-help.html">Legal help</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <li><a href="clients.html">Clients</a></li><li><a href="how-we-work.html">How we work</a></li><li><a href="overseas-clients.html">Overseas clients</a></li><li><a href="legal-help.html">Legal help</a></li><li><a href="insights.html">Insights</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
    <div><h4>Practice areas</h4><ul>
     <li><a href="litigation-courts-tribunals-islamabad.html">Courts &amp; tribunals</a></li><li><a href="fia-white-collar-crime-lawyer-islamabad.html">FIA &amp; white-collar crime</a></li>
     <li><a href="banking-recovery-lawyer.html">Banking &amp; finance</a></li><li><a href="corporate-lawyer-islamabad.html">Corporate &amp; companies</a></li>
@@ -423,6 +423,7 @@ def insight_cards(n=3):
 
 def build():
     exec(open(pathlib.Path(__file__).with_name("problems.py"), encoding="utf-8").read(), globals())
+    exec(open(pathlib.Path(__file__).with_name("firm_pages.py"), encoding="utf-8").read(), globals())
     for sub in ("assets/img", "assets/css", "assets/js"):
         (OUT / sub).mkdir(parents=True, exist_ok=True)
 
@@ -787,7 +788,7 @@ def build():
 """
         page(slug + ".html", t, desc, body, f'<script type="application/ld+json">{json.dumps(ld)}</script>\n', active="insights.html")
 
-    problem_pages = build_problems()
+    problem_pages = build_problems() + build_firm_pages()
 
     # ---------- sitemap / robots
     pages = ["", "about.html", "practice-areas.html", "clients.html", "experience.html", "founder.html", "insights.html", "contact.html", "disclaimer.html"] + service_pages + article_pages + problem_pages

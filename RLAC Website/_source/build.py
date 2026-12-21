@@ -273,10 +273,10 @@ CLIENTS = [("Individuals & families", "Bail and criminal defence, family, custod
            ("NGOs & development programmes", "Legal research, regulatory reviews and policy briefs."),
            ("Landlords & tenants", "Rent, eviction and tenancy agreements in Islamabad.")]
 
-FIGS = [("~1,000", "decided cases analysed in national justice-sector research"),
-        ("6", "legal studies for British High Commission and INL-supported programmes"),
-        ("4 yrs", "of litigation practice before courts and tribunals in Islamabad and Peshawar"),
-        ("3.94", "CGPA, LLM in Human Rights Law, International Islamic University")]
+FIGS = [("200+", "clients represented before district courts, High Courts and quasi-judicial forums"),
+        ("12", "practice areas, from bail and family cases to corporate advisory"),
+        ("40+", "free plain-language guides to legal problems in Pakistan"),
+        ("3", "languages for clients: English, Urdu and Pashto")]
 
 STUDIES = [
  ("Jul – Oct 2026", "Anti-Rape Act: High Court appellate study", "British High Commission-funded",
@@ -448,6 +448,9 @@ def build():
   </div>
   <div class="art"><img src="assets/img/mark-gold.png" alt="Rawan Law emblem: scales of justice with laurel leaves around a letter R" width="465" height="415"></div>
  </div>
+</section>
+<section class="band" style="padding:6px 0 46px">
+ <div class="wrap">{figs()}</div>
 </section>
 <section class="band soft">
  <div class="wrap">
@@ -625,9 +628,7 @@ def build():
    <p>He spent four years at Remedium Advocates &amp; Corporate Consultants, rising from intern to Senior Associate, in civil, criminal, family, service, banking and corporate matters, and served as Litigation Consultant to the Chief Commissionerate for Afghan Refugees under the SHARP–IOM project.</p>
    <ul class="facts">
     <li><b>Enrolment</b><span>Advocate High Court</span></li>
-    <li><b>LLM</b><span>Human Rights Law, International Islamic University, Islamabad (2024–2026), CGPA 3.94 / 4.00. Thesis: “The Doctrine of Miranda Rights and Its Relevance to Custodial Rights in Pakistan: A Comparative Analysis”.</span></li>
-    <li><b>LLB</b><span>Five-year programme, Bahria University, Islamabad (2019–2024), CGPA 3.63 / 4.00, Cum Laude</span></li>
-    <li><b>Training</b><span>International Human Rights and Refugee Law, and Psychological First Aid, IOM (2025); Mediation and Arbitration, Bahria University (2025)</span></li>
+    <li><b>Education</b><span>LLM in Human Rights Law, International Islamic University, Islamabad; LLB, Bahria University, Islamabad</span></li>
     <li><b>Languages</b><span>English, Urdu and Pashto</span></li>
    </ul>
   </div>
@@ -635,8 +636,9 @@ def build():
 </section>
 <section class="band soft">
  <div class="wrap">
-  <div class="intro"><span class="kicker">Career</span><h2>Professional experience</h2></div>
-  <ol class="tl">{tl}</ol>
+  <div class="intro"><span class="kicker">Work with us</span><h2>Bring your matter to RLAC</h2>
+  <p>Whether it is bail, a family dispute, a property claim or a corporate question, start with a short consultation. Tell us what happened and we will tell you, plainly, what the law allows and what we recommend.</p>
+  <div class="btns"><a class="btn" href="contact.html">Book a consultation</a><a class="btn dark" href="legal-help.html">Find your legal problem</a></div></div>
  </div>
 </section>
 """

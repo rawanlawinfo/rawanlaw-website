@@ -262,7 +262,7 @@ FORUMS = ["Islamabad High Court and other High Courts", "District & Sessions Cou
           "FOSPAH and Wafaqi Mohtasib", "Arbitration Councils", "Revenue and departmental forums"]
 WHY = [("Litigation first", "Courtroom work is the core of the firm. Every file is prepared on the assumption that it may have to be argued at the next level."),
        ("Right forum, on time", "We confirm jurisdiction, limitation and the remedy before anything is filed, across courts, tribunals and regulators."),
-       ("Research-led", "Our advice draws on how Pakistan's courts actually decide cases, from the managing partner's national studies of judgments."),
+       ("Direct access", "Every matter runs under the managing partner's personal supervision, and you can reach us directly by phone or WhatsApp."),
        ("Discretion", "Client matters are confidential. We explain options and risks plainly and agree fees in writing.")]
 CLIENTS = [("Individuals & families", "Bail and criminal defence, family, custody and guardianship, inheritance and property disputes."),
            ("Overseas Pakistanis", "Property, inheritance and family matters in Pakistan, including Hague Convention child abduction cases, handled remotely."),
@@ -499,7 +499,7 @@ def build():
  <div class="wrap split" style="grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);align-items:center">
   <figure class="portrait" style="margin:0;max-width:320px"><img src="assets/img/founder.jpg" alt="Waqar Ahmad Rawan, Founder and Managing Partner of Rawan Law" width="420" height="570" loading="lazy"></figure>
   <div class="intro"><span class="kicker">Leadership</span><h2>Waqar Ahmad Rawan, Founder and Managing Partner</h2>
-   <p>Advocate High Court. Leads the firm's litigation, criminal and white-collar practice, with prosecution, litigation and national justice-sector research experience. LLM in Human Rights Law.</p>
+   <p>Advocate High Court. Leads the firm's litigation and advisory practice before the courts and quasi-judicial forums of Pakistan. LLM in Human Rights Law.</p>
    <a class="btn dark" href="founder.html">Our people</a></div>
  </div>
 </section>
@@ -525,7 +525,7 @@ def build():
 <section class="band">
  <div class="wrap split">
   <div class="intro">
-   <span class="kicker">Who we are</span><h2>A practice built on courtroom work and legal research</h2>
+   <span class="kicker">Who we are</span><h2>A practice built on courtroom work</h2>
    <p>RLAC is a law partnership founded on 1 January 2024 by Waqar Ahmad Rawan, Advocate High Court, who leads it as Founder and Managing Partner. The firm represents individuals, businesses and organisations in civil litigation, constitutional and writ petitions, criminal matters and tribunal work, and advises companies on corporate law, contracts and compliance.</p>
    <p>Clients work directly with the managing partner, who personally oversees the preparation and argument of every matter.</p>
    <p>The name carries the tagline our clients and followers already know: <i>Your Legal Anchor</i>. A good lawyer should be the steady point in a stressful situation, someone who explains where you stand and what happens next.</p>
@@ -630,6 +630,7 @@ def build():
    <ul class="facts">
     <li><b>Enrolment</b><span>Advocate High Court</span></li>
     <li><b>Education</b><span>LLM in Human Rights Law, International Islamic University, Islamabad; LLB, Bahria University, Islamabad</span></li>
+    <li><b>Research</b><span>Empirical legal research and national justice-sector studies on criminal law and procedure. <a href="experience.html">See selected work</a></span></li>
     <li><b>Languages</b><span>English, Urdu and Pashto</span></li>
    </ul>
   </div>

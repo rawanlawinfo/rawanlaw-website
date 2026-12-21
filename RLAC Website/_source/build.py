@@ -274,9 +274,8 @@ CLIENTS = [("Individuals & families", "Bail and criminal defence, family, custod
            ("Landlords & tenants", "Rent, eviction and tenancy agreements in Islamabad.")]
 
 FIGS = [("200+", "clients represented before district courts, High Courts and quasi-judicial forums"),
-        ("12", "practice areas, from bail and family cases to corporate advisory"),
-        ("40+", "free plain-language guides to legal problems in Pakistan"),
-        ("3", "languages for clients: English, Urdu and Pashto")]
+        ("Every forum", "from the trial court and tribunals to the High Court, with one team on your file"),
+        ("Full service", "civil, criminal, family, property, corporate, banking, tax and service matters")]
 
 STUDIES = [
  ("Jul – Oct 2026", "Anti-Rape Act: High Court appellate study", "British High Commission-funded",

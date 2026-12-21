@@ -61,7 +61,7 @@ def head(title, desc, path, extra=""):
     if len(full) > 65 and len(title) <= 65:
         full = title
     if len(full) > 65:  # Bing flags titles over ~70 characters
-        full = full[:62].rsplit(" ", 1)[0].rstrip(",:|&-") + "…" if not title.startswith("Rawan Law") else "Rawan Law (RLAC) | Law Firm in Islamabad, Writs & Litigation"
+        full = full[:62].rsplit(" ", 1)[0].rstrip(",:|&-") + "…" if not title.startswith("Rawan Law") else "Rawan Law (RLAC) | Litigation & Corporate Advisory, Islamabad"
     if len(desc) > 158:  # keep meta descriptions within 25-160 characters
         desc = desc[:155].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
     return f"""<!DOCTYPE html>

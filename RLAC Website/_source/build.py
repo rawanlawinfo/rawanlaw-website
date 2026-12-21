@@ -17,6 +17,7 @@ ADDRESS = "House No. 1277, Main Double Road, Opposite Ramna Police Station, Sect
 FB = "https://www.facebook.com/RawanlawRLAC"
 LI = "https://www.linkedin.com/company/rawanlaw"
 YT = "https://www.youtube.com/@rawanlawadvocatescorporatecons"
+IG = "https://www.instagram.com/rawanlaw_rlac/"
 MAP_Q = "Ramna Police Station, G-11, Islamabad"
 PALETTE = "charcoal"  # "" = emerald & gold, "navy" = midnight navy & brass, "charcoal" = charcoal & gold
 
@@ -45,6 +46,7 @@ def icon(n, cls="ico"):
 
 WA_SVG = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.2-.3-.3-.6-.4z"/></svg>'
 FB_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.8.2-1.2 1.3-1.2H17V2h-2.8C11.4 2 10.5 3.6 10.5 6v2H8v3.3h2.5V22H14V11.3h2.7L17 8z"/></svg>'
+IG_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>'
 YT_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12z"/></svg>'
 LI_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>'
 
@@ -123,7 +125,7 @@ def footer():
    <div>
     <div class="fb"><img src="assets/img/mark-gold.png" alt="Rawan Law logo" width="52" height="46"><span><b>Rawan Law (RLAC)</b>Your Legal Anchor</span></div>
     <p>Advocates &amp; Corporate Consultants, Islamabad. Litigation, white-collar defence, banking, corporate, family and inheritance law. Established 1 January 2024.</p>
-    <div class="social"><a href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{FB_SVG}</a><a href="{LI}" target="_blank" rel="noopener" aria-label="LinkedIn">{LI_SVG}</a><a href="{YT}" target="_blank" rel="noopener" aria-label="YouTube">{YT_SVG}</a></div>
+    <div class="social"><a href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{FB_SVG}</a><a href="{LI}" target="_blank" rel="noopener" aria-label="LinkedIn">{LI_SVG}</a><a href="{YT}" target="_blank" rel="noopener" aria-label="YouTube">{YT_SVG}</a><a href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{IG_SVG}</a></div>
    </div>
    <div><h4>The firm</h4><ul>
     <li><a href="about.html">About RLAC</a></li><li><a href="founder.html">Our people</a></li>
@@ -428,7 +430,7 @@ def build():
           "image": SITE_URL + "/assets/img/og-image.jpg", "email": EMAIL, "telephone": PHONE_INTL, "foundingDate": "2024",
           "address": {"@type": "PostalAddress", "streetAddress": "House No. 1277, Main Double Road, Opposite Ramna Police Station, Sector G-11",
                       "addressLocality": "Islamabad", "addressRegion": "Islamabad Capital Territory", "postalCode": "44000", "addressCountry": "PK"},
-          "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "Country", "name": "Pakistan"}], "sameAs": [FB, LI, YT], "hasMap": "https://www.google.com/maps/search/?api=1&query=" + MAP_Q.replace(" ", "+"), "knowsAbout": ["Civil litigation", "Writ petitions", "Constitutional law", "Criminal law", "Bail", "Corporate law", "Company law", "Contract drafting", "Service law", "Banking recovery"], "knowsLanguage": ["en", "ur", "ps"],
+          "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "Country", "name": "Pakistan"}], "sameAs": [FB, LI, YT, IG], "hasMap": "https://www.google.com/maps/search/?api=1&query=" + MAP_Q.replace(" ", "+"), "knowsAbout": ["Civil litigation", "Writ petitions", "Constitutional law", "Criminal law", "Bail", "Corporate law", "Company law", "Contract drafting", "Service law", "Banking recovery"], "knowsLanguage": ["en", "ur", "ps"],
           "founder": {"@type": "Person", "name": "Waqar Ahmad Rawan", "jobTitle": "Founding Partner, Advocate High Court"}}
     extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>\n'
     forums_chips = "".join(f"<li>{x}</li>" for x in FORUMS)
@@ -639,7 +641,7 @@ def build():
 <section class="band">
  <div class="wrap">
   {insight_cards(0)}
-  <p class="note">New explainers are posted first on our <a href="{FB}" target="_blank" rel="noopener">Facebook page</a>, <a href="{LI}" target="_blank" rel="noopener">LinkedIn page</a> and <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a>.</p>
+  <p class="note">New explainers are posted first on our <a href="{FB}" target="_blank" rel="noopener">Facebook page</a>, <a href="{LI}" target="_blank" rel="noopener">LinkedIn page</a>, <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a> and <a href="{IG}" target="_blank" rel="noopener">Instagram</a>.</p>
  </div>
 </section>
 """

@@ -1,0 +1,108 @@
+# Admin panel for rawanlaw.pages.dev: sign in at https://app.pagescms.org with GitHub.
+# Every save is a commit to this repository; Cloudflare Pages then rebuilds the site in about a minute.
+media:
+  input: RLAC Website/assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: insights
+    label: Legal insights (blog)
+    type: collection
+    path: RLAC Website/content/insights
+    format: json
+    filename: '{year}-{month}-{day}-{primary}.json'
+    create:
+      label: Write a new article
+    view:
+      fields: [title, date, topic]
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: topic
+        label: Topic (for example Criminal law, Family law)
+        type: string
+      - name: image
+        label: Picture (optional)
+        type: image
+      - name: body
+        label: Article
+        type: rich-text
+        required: true
+        options:
+          format: html
+      - name: draft
+        label: Draft (tick to hide from the website)
+        type: boolean
+        default: false
+
+  - name: people
+    label: Partners and team
+    type: collection
+    path: RLAC Website/content/people
+    format: json
+    filename: '{primary}.json'
+    create:
+      label: Add a person
+    view:
+      fields: [name, role, order]
+    fields:
+      - name: name
+        label: Full name
+        type: string
+        required: true
+      - name: role
+        label: Role (for example Partner, Associate)
+        type: string
+      - name: order
+        label: Order on the page (1 = first)
+        type: number
+      - name: photo
+        label: Photo
+        type: image
+      - name: bio
+        label: Short profile
+        type: rich-text
+        options:
+          format: html
+      - name: draft
+        label: Hide from the website
+        type: boolean
+        default: false
+
+  - name: qa
+    label: Questions answered
+    type: collection
+    path: RLAC Website/content/qa
+    format: json
+    filename: '{year}-{month}-{day}-{primary}.json'
+    create:
+      label: Answer a question
+    view:
+      fields: [question, date]
+    fields:
+      - name: question
+        label: Question
+        type: string
+        required: true
+      - name: answer
+        label: Answer
+        type: rich-text
+        required: true
+        options:
+          format: html
+      - name: date
+        label: Date
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: draft
+        label: Hide from the website
+        type: boolean
+        default: false

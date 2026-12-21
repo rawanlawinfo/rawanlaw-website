@@ -176,8 +176,8 @@ PRACTICE = [
   ["Declaration, injunction, specific performance and recovery suits", "Property, title, pre-emption and partition suits",
    "Rent and eviction under the Islamabad Rent Restriction Ordinance 2001", "Appeals, revisions and review applications",
    "Execution of decrees"]),
- ("writs", "pillar", "Constitutional, corporate & writ jurisdiction",
-  "Writ petitions under Article 199 against unlawful action by public bodies and regulators.",
+ ("writs", "pillar", "High Court constitutional petitions",
+  "Part of our litigation practice: writ petitions under Article 199 against unlawful action by public bodies and regulators.",
   ["Writ petitions before the Islamabad High Court", "Challenges to regulatory and administrative orders affecting companies",
    "Service matters, appointments and promotions", "Enforcement of fundamental rights",
    "Quashment of FIRs and proceedings", "Intra-court appeals"]),
@@ -497,7 +497,7 @@ def build():
  </div>
 </section>
 """
-    page("index.html", "Rawan Law (RLAC) | Law Firm in Islamabad: Litigation, Writ Petitions & Corporate Law",
+    page("index.html", "Rawan Law (RLAC) | Litigation & Corporate Advisory, Islamabad",
          "Law firm in G-11, Islamabad: litigation before courts and tribunals, FIA and white-collar defence, banking, corporate, family, guardianship and inheritance.",
          body, extra)
 
@@ -570,7 +570,7 @@ def build():
  </div>
 </section>
 """
-    page("practice-areas.html", "Practice areas", "RLAC practice areas: litigation before courts and tribunals, FIA and white-collar crime, banking, corporate and companies, writs, family, guardianship and inheritance.", body)
+    page("practice-areas.html", "Practice areas", "RLAC practice areas: litigation before courts and tribunals (including writ petitions), corporate advisory, FIA and white-collar crime, banking, family, guardianship and inheritance.", body)
 
     # ---------- Experience
     studies = "".join(f'<article class="work"><div><div class="when">{w}</div><span class="tag">{s}</span></div><div><h3>{t}</h3><p>{d}</p><span class="stat">{n}</span></div></article>' for w, t, s, d, n in STUDIES)

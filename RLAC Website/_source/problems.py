@@ -486,6 +486,7 @@ def build_problems():
   {search}
   <p class="callout"><b>Roman Urdu mein parhna chahte hain?</b> Khula ka tareeqa, zamanat, qabza, wirasat aur doosre aam sawalat ke jawab: <a href="aksar-pooche-jane-wale-sawal.html">Aksar pooche jane wale sawal &rarr;</a></p>
   <div class="grid">{groups}</div>
+  {cms_qa()}
   <p class="note">Don't see your problem? We handle civil, criminal, family, property, corporate, banking, tax, service and constitutional matters across Pakistan. <a href="contact.html">Tell us briefly what it is about</a>.</p>
  </div>
 </section>

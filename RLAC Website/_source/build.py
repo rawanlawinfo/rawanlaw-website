@@ -131,7 +131,7 @@ def footer():
    </div>
    <div><h4>The firm</h4><ul>
     <li><a href="about.html">About RLAC</a></li><li><a href="founder.html">Our people</a></li>
-    <li><a href="clients.html">Clients</a></li><li><a href="how-we-work.html">How we work</a></li><li><a href="overseas-clients.html">Overseas clients</a></li><li><a href="legal-help.html">Legal help</a></li><li><a href="insights.html">Insights</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <li><a href="clients.html">Clients</a></li><li><a href="how-we-work.html">How we work</a></li><li><a href="overseas-clients.html">Overseas clients</a></li><li><a href="legal-help.html">Legal help</a></li><li><a href="aksar-pooche-jane-wale-sawal.html">Sawal jawab (Roman Urdu)</a></li><li><a href="insights.html">Insights</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
    <div><h4>Practice areas</h4><ul>
     <li><a href="litigation-courts-tribunals-islamabad.html">Courts &amp; tribunals</a></li><li><a href="fia-white-collar-crime-lawyer-islamabad.html">FIA &amp; white-collar crime</a></li>
     <li><a href="banking-recovery-lawyer.html">Banking &amp; finance</a></li><li><a href="corporate-lawyer-islamabad.html">Corporate &amp; companies</a></li>
@@ -262,7 +262,7 @@ FORUMS = ["Islamabad High Court and other High Courts", "District & Sessions Cou
           "FOSPAH and Wafaqi Mohtasib", "Arbitration Councils", "Revenue and departmental forums"]
 WHY = [("Litigation first", "Courtroom work is the core of the firm. Every file is prepared on the assumption that it may have to be argued at the next level."),
        ("Right forum, on time", "We confirm jurisdiction, limitation and the remedy before anything is filed, across courts, tribunals and regulators."),
-       ("Research-led", "Our advice draws on how Pakistan's courts actually decide cases, from the founding partner's national studies of judgments."),
+       ("Research-led", "Our advice draws on how Pakistan's courts actually decide cases, from the managing partner's national studies of judgments."),
        ("Discretion", "Client matters are confidential. We explain options and risks plainly and agree fees in writing.")]
 CLIENTS = [("Individuals & families", "Bail and criminal defence, family, custody and guardianship, inheritance and property disputes."),
            ("Overseas Pakistanis", "Property, inheritance and family matters in Pakistan, including Hague Convention child abduction cases, handled remotely."),
@@ -300,7 +300,7 @@ STUDIES = [
 
 PRACTICE_EXP = [
  ("Since Sept 2026", "Prosecution before the Islamabad High Court and district courts",
-  "As Special Public Prosecutor with the Office of the Federal Prosecutor General, our founding partner prosecutes narcotics cases brought by the Islamabad Police, arguing bail matters, trials and appeals.", "Prosecution"),
+  "As Special Public Prosecutor with the Office of the Federal Prosecutor General, our managing partner prosecutes narcotics cases brought by the Islamabad Police, arguing bail matters, trials and appeals.", "Prosecution"),
  ("2022 – 2026", "Criminal defence, including high-stakes narcotics cases",
   "Bail applications through trial preparation and procedural compliance, over four years of practice in Islamabad.", "Criminal"),
  ("2022 – 2026", "Civil, property and tenancy litigation",
@@ -316,7 +316,7 @@ PRACTICE_EXP = [
 ]
 
 TIMELINE = [
- ("Jan 2024 – present", "Founding Partner", "Rawan Law – Advocates & Corporate Consultants (RLAC), Islamabad", "Founded RLAC on 1 January 2024, alongside the roles below."),
+ ("Jan 2024 – present", "Founder and Managing Partner", "Rawan Law – Advocates & Corporate Consultants (RLAC), Islamabad", "Founded RLAC on 1 January 2024, alongside the roles below."),
  ("Sept 2026 – present", "Special Public Prosecutor", "Office of the Federal Prosecutor General, Islamabad",
   "Prosecutes narcotics cases brought by the Islamabad Police before the Islamabad High Court and district courts."),
  ("Jan – Oct 2026", "Senior Legal Consultant", "CODE Pakistan · British High Commission projects",
@@ -387,7 +387,7 @@ SERVICE = {
    ['Article 199 of the Constitution allows the High Court to correct unlawful action by public bodies when no other adequate remedy is available. In Islamabad, these petitions are filed before the Islamabad High Court against federal ministries, departments, regulators and ICT authorities.', 'Typical matters include challenges to orders passed without jurisdiction or without a hearing, service matters such as appointments, promotions and seniority (where the Service Tribunal does not have jurisdiction), petitions to enforce fundamental rights, and petitions to quash FIRs or proceedings that are an abuse of process.', 'Before filing, we check whether a writ is the right remedy at all: whether an appeal or another forum must be used first, whether the petition is within time, and which respondents must be joined. This first assessment saves clients time and cost.']),
  'criminal': ('criminal-lawyer-islamabad.html', 'Criminal lawyer in Islamabad: bail, trial and appeals',
    'Bail, trial and criminal appeals before the courts of Islamabad, from the first hearing to the High Court.',
-   ['Criminal cases move fast at the start. Bail before or after arrest, the first remand hearing and the contents of the FIR can shape the whole case, so early advice matters.', "RLAC handles bail applications, trial work, criminal appeals and revisions, and complaints and applications under section 22-A CrPC where the police refuse to register an FIR. Our founding partner's experience on both sides of criminal cases, and in research on how Pakistan's courts decide them, informs how each case is prepared.", 'We explain the charge, the likely stages of the case and the realistic options at each stage, in plain language.']),
+   ['Criminal cases move fast at the start. Bail before or after arrest, the first remand hearing and the contents of the FIR can shape the whole case, so early advice matters.', "RLAC handles bail applications, trial work, criminal appeals and revisions, and complaints and applications under section 22-A CrPC where the police refuse to register an FIR. Our managing partner's experience on both sides of criminal cases, and in research on how Pakistan's courts decide them, informs how each case is prepared.", 'We explain the charge, the likely stages of the case and the realistic options at each stage, in plain language.']),
  'corporate': ('corporate-lawyer-islamabad.html', 'Corporate and company lawyer in Islamabad',
    'Company incorporation with SECP, corporate compliance, shareholder agreements and corporate disputes under the Companies Act 2017.',
    ['Companies in Pakistan are formed and regulated under the Companies Act 2017 and supervised by the Securities and Exchange Commission of Pakistan (SECP). Getting the structure right at the start avoids disputes and penalties later.', 'RLAC advises founders and businesses on choosing the right type of company, incorporation through SECP, shareholder and joint venture agreements, statutory filings and governance, and replies to notices from SECP and other regulators.', 'When disputes arise between shareholders, partners or business counterparties, we advise on the options, from negotiation to proceedings before the appropriate forum.']),
@@ -399,10 +399,10 @@ SERVICE = {
    ['Government and private-sector employees in Islamabad often have to use specialist forums rather than the ordinary courts. Choosing the right forum, and meeting its time limits, is critical.', 'RLAC represents clients before the Federal Service Tribunal, the National Industrial Relations Commission and the Federal Ombudsperson for Protection against Harassment (FOSPAH), and in departmental appeals and disciplinary proceedings.', 'We also advise employers on employment contracts, disciplinary procedures and compliance with labour law.']),
  'banking': ('banking-recovery-lawyer.html', 'Banking and finance litigation',
    'Recovery suits under the Financial Institutions (Recovery of Finances) Ordinance 2001, and execution of banking decrees.',
-   ['Recovery suits by banks and financial institutions are heard by the Banking Courts under the Financial Institutions (Recovery of Finances) Ordinance 2001, which has its own procedure and strict time limits for leave to defend.', 'Our founding partner has represented a bank before the Banking Court, Peshawar, in bill of exchange and loan recovery suits, and in execution proceedings including attachment and sale of mortgaged and hypothecated assets.', 'RLAC advises on enforcement of security, guarantor liability and limitation, and represents parties in recovery and execution proceedings.']),
+   ['Recovery suits by banks and financial institutions are heard by the Banking Courts under the Financial Institutions (Recovery of Finances) Ordinance 2001, which has its own procedure and strict time limits for leave to defend.', 'Our managing partner has represented a bank before the Banking Court, Peshawar, in bill of exchange and loan recovery suits, and in execution proceedings including attachment and sale of mortgaged and hypothecated assets.', 'RLAC advises on enforcement of security, guarantor liability and limitation, and represents parties in recovery and execution proceedings.']),
  'policy': ('legal-research-policy-consultancy.html', 'Legal research and policy consultancy',
    'Empirical legal research, regulatory reviews and policy recommendations for NGOs, development programmes and organisations.',
-   ['RLAC carries out legal research and policy work for organisations, NGOs and development programmes. Our founding partner has led national studies supported by the British High Commission and the U.S. Bureau of International Narcotics and Law Enforcement Affairs (INL), analysing nearly 1,000 decided cases.', 'Services include empirical analysis of judgments, reviews of legal and regulatory frameworks, stakeholder consultations with government bodies, and policy briefs with legislative and procedural recommendations.', 'Subject areas include criminal justice reform, sexual offences, extradition and mutual legal assistance, trafficking and migrant smuggling, refugee law and human rights.']),
+   ['RLAC carries out legal research and policy work for organisations, NGOs and development programmes. Our managing partner has led national studies supported by the British High Commission and the U.S. Bureau of International Narcotics and Law Enforcement Affairs (INL), analysing nearly 1,000 decided cases.', 'Services include empirical analysis of judgments, reviews of legal and regulatory frameworks, stakeholder consultations with government bodies, and policy briefs with legislative and procedural recommendations.', 'Subject areas include criminal justice reform, sexual offences, extradition and mutual legal assistance, trafficking and migrant smuggling, refugee law and human rights.']),
 }
 
 def practice_cards(full=False):
@@ -424,6 +424,7 @@ def insight_cards(n=3):
 def build():
     exec(open(pathlib.Path(__file__).with_name("problems.py"), encoding="utf-8").read(), globals())
     exec(open(pathlib.Path(__file__).with_name("firm_pages.py"), encoding="utf-8").read(), globals())
+    exec(open(pathlib.Path(__file__).with_name("faq_urdu.py"), encoding="utf-8").read(), globals())
     for sub in ("assets/img", "assets/css", "assets/js"):
         (OUT / sub).mkdir(parents=True, exist_ok=True)
 
@@ -434,7 +435,7 @@ def build():
           "address": {"@type": "PostalAddress", "streetAddress": "House No. 1277, Main Double Road, Opposite Ramna Police Station, Sector G-11",
                       "addressLocality": "Islamabad", "addressRegion": "Islamabad Capital Territory", "postalCode": "44000", "addressCountry": "PK"},
           "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "Country", "name": "Pakistan"}], "sameAs": [FB, LI, YT, IG, TH], "hasMap": "https://www.google.com/maps/search/?api=1&query=" + MAP_Q.replace(" ", "+"), "knowsAbout": ["Civil litigation", "Writ petitions", "Constitutional law", "Criminal law", "Bail", "Corporate law", "Company law", "Contract drafting", "Service law", "Banking recovery"], "knowsLanguage": ["en", "ur", "ps"],
-          "founder": {"@type": "Person", "name": "Waqar Ahmad Rawan", "jobTitle": "Founding Partner, Advocate High Court"}}
+          "founder": {"@type": "Person", "name": "Waqar Ahmad Rawan", "jobTitle": "Founder and Managing Partner, Advocate High Court"}}
     extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>\n'
     forums_chips = "".join(f"<li>{x}</li>" for x in FORUMS)
     body = f"""<section class="hero">
@@ -496,8 +497,8 @@ def build():
 </section>
 <section class="band">
  <div class="wrap split" style="grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);align-items:center">
-  <figure class="portrait" style="margin:0;max-width:320px"><img src="assets/img/founder.jpg" alt="Waqar Ahmad Rawan, Founding Partner of Rawan Law" width="420" height="570" loading="lazy"></figure>
-  <div class="intro"><span class="kicker">Leadership</span><h2>Waqar Ahmad Rawan, Founding Partner</h2>
+  <figure class="portrait" style="margin:0;max-width:320px"><img src="assets/img/founder.jpg" alt="Waqar Ahmad Rawan, Founder and Managing Partner of Rawan Law" width="420" height="570" loading="lazy"></figure>
+  <div class="intro"><span class="kicker">Leadership</span><h2>Waqar Ahmad Rawan, Founder and Managing Partner</h2>
    <p>Advocate High Court. Leads the firm's litigation, criminal and white-collar practice, with prosecution, litigation and national justice-sector research experience. LLM in Human Rights Law.</p>
    <a class="btn dark" href="founder.html">Our people</a></div>
  </div>
@@ -519,14 +520,14 @@ def build():
     values = [("Preparation", "We read the file, the law and the procedure before we give a view, and we explain the options and the risks plainly."),
               ("Honesty", "We tell clients what we think their position is, including when the news is not what they hoped for. We do not promise outcomes."),
               ("Confidentiality", "What clients tell us stays with us. We never publish client names or case details."),
-              ("Research", "Our founding partner's background in empirical legal research means we look at how courts actually decide similar questions.")]
+              ("Research", "Our managing partner's background in empirical legal research means we look at how courts actually decide similar questions.")]
     body = phead("About RLAC", "Rawan Law – Advocates &amp; Corporate Consultants is an Islamabad law firm founded on 1 January 2024 by Waqar Ahmad Rawan, Advocate High Court.", "About") + f"""
 <section class="band">
  <div class="wrap split">
   <div class="intro">
    <span class="kicker">Who we are</span><h2>A practice built on courtroom work and legal research</h2>
-   <p>RLAC is a law partnership founded on 1 January 2024 by Waqar Ahmad Rawan, Advocate High Court, who leads it as Founding Partner. The firm represents individuals, businesses and organisations in civil litigation, constitutional and writ petitions, criminal matters and tribunal work, and advises companies on corporate law, contracts and compliance.</p>
-   <p>Clients work directly with the founding partner. His experience as a prosecutor, litigator and legal researcher on national justice-sector programmes shapes how each matter is prepared and argued.</p>
+   <p>RLAC is a law partnership founded on 1 January 2024 by Waqar Ahmad Rawan, Advocate High Court, who leads it as Founder and Managing Partner. The firm represents individuals, businesses and organisations in civil litigation, constitutional and writ petitions, criminal matters and tribunal work, and advises companies on corporate law, contracts and compliance.</p>
+   <p>Clients work directly with the managing partner, who personally oversees the preparation and argument of every matter.</p>
    <p>The name carries the tagline our clients and followers already know: <i>Your Legal Anchor</i>. A good lawyer should be the steady point in a stressful situation, someone who explains where you stand and what happens next.</p>
    <p>We also share free legal awareness material on <a href="{FB}" target="_blank" rel="noopener">Facebook</a>, <a href="{LI}" target="_blank" rel="noopener">LinkedIn</a>, <a href="{IG}" target="_blank" rel="noopener">Instagram</a>, <a href="{TH}" target="_blank" rel="noopener">Threads</a> and <a href="{YT}" target="_blank" rel="noopener">YouTube</a>, so that people understand their rights before they need a lawyer.</p>
   </div>
@@ -534,7 +535,7 @@ def build():
    <ul class="facts">
     <li><b>Full name</b><span>{FIRM} (RLAC)</span></li>
     <li><b>Established</b><span>1 January 2024</span></li>
-    <li><b>Founding Partner</b><span><a href="founder.html">Waqar Ahmad Rawan</a>, Advocate High Court</span></li>
+    <li><b>Founder and Managing Partner</b><span><a href="founder.html">Waqar Ahmad Rawan</a>, Advocate High Court</span></li>
     <li><b>Office</b><span>{ADDRESS}</span></li>
     <li><b>Forums</b><span>High Courts, district, special, banking and family courts; tribunals, regulators and quasi-judicial forums</span></li>
     <li><b>Languages</b><span>English, Urdu and Pashto</span></li>
@@ -592,14 +593,14 @@ def build():
     body = phead("Experience &amp; selected work", "RLAC is led by Waqar Ahmad Rawan. This is the experience he brings to every matter: justice-sector research, prosecution, litigation and advisory work.", "Experience") + f"""
 <section class="band">
  <div class="wrap">
-  <p class="callout"><b>Experience of our founding partner.</b> The work below reflects the professional roles of RLAC's founding partner, Waqar Ahmad Rawan. Client names and case details are never shared.</p>
+  <p class="callout"><b>Experience of our managing partner.</b> The work below reflects the professional roles of RLAC's managing partner, Waqar Ahmad Rawan. Client names and case details are never shared.</p>
   {figs().replace('class="figs"', 'class="figs" style="margin-bottom:10px"').replace('class="fig"', 'class="fig"')}
  </div>
 </section>
 <section class="band soft" style="padding-top:20px">
  <div class="wrap">
   <div class="intro"><span class="kicker">Research &amp; policy</span><h2>Justice-sector research and legal policy</h2>
-  <p>Our founding partner has led national legal studies on programmes supported by the British High Commission and the U.S. Bureau of International Narcotics and Law Enforcement Affairs (INL), working with the Ministry of Law and Justice, the Ministry of Interior, the FIA, HEC and SECP.</p></div>
+  <p>Our managing partner has led national legal studies on programmes supported by the British High Commission and the U.S. Bureau of International Narcotics and Law Enforcement Affairs (INL), working with the Ministry of Law and Justice, the Ministry of Interior, the FIA, HEC and SECP.</p></div>
   {studies}
  </div>
 </section>
@@ -617,13 +618,13 @@ def build():
 
     # ---------- Founder
     tl = "".join(f'<li><time>{w}</time><h3>{t}</h3><div class="org">{o}</div>{f"<p>{d}</p>" if d else ""}</li>' for w, t, o, d in TIMELINE)
-    body = phead("Waqar Ahmad Rawan", "Founding Partner, Rawan Law – Advocates &amp; Corporate Consultants · Advocate High Court", "Our people") + f"""
+    body = phead("Waqar Ahmad Rawan", "Founder and Managing Partner, Rawan Law – Advocates &amp; Corporate Consultants · Advocate High Court", "Our people") + f"""
 <section class="band">
  <div class="wrap split" style="grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)">
   <figure class="portrait" style="margin:0"><img src="assets/img/founder.jpg" alt="Waqar Ahmad Rawan, Advocate High Court, founder of Rawan Law" width="420" height="570"></figure>
   <div class="intro">
-   <span class="kicker">Profile</span><h2>Advocate, prosecutor and legal researcher</h2>
-   <p>Waqar Ahmad Rawan is an Advocate of the High Court based in Islamabad, and Founding Partner of RLAC, which he founded on 1 January 2024. Since September 2026 he has served as a Special Public Prosecutor with the Office of the Federal Prosecutor General, prosecuting narcotics cases brought by the Islamabad Police before the Islamabad High Court and district courts.</p>
+   <span class="kicker">Profile</span><h2>Advocate High Court</h2>
+   <p>Waqar Ahmad Rawan is an Advocate of the High Court based in Islamabad, and Founder and Managing Partner of RLAC, which he founded on 1 January 2024. Since September 2026 he has served as a Special Public Prosecutor with the Office of the Federal Prosecutor General, prosecuting narcotics cases brought by the Islamabad Police before the Islamabad High Court and district courts.</p>
    <p>At CODE Pakistan he worked on five studies for the British High Commission, first as Programme Associate (Legal Affairs) and then as Senior Legal Consultant, and on criminal justice digitalisation with INL and the National Center for State Courts. The work covered extradition and mutual legal assistance, irregular migration, the Anti-Rape (Investigation and Trial) Act 2021 and the regulation of student visa agents, and involved analysing nearly 1,000 decided cases.</p>
    <p>He spent four years at Remedium Advocates &amp; Corporate Consultants, rising from intern to Senior Associate, in civil, criminal, family, service, banking and corporate matters, and served as Litigation Consultant to the Chief Commissionerate for Afghan Refugees under the SHARP–IOM project.</p>
    <ul class="facts">
@@ -642,12 +643,12 @@ def build():
  </div>
 </section>
 """
-    person_ld = {"@context": "https://schema.org", "@type": "Person", "name": "Waqar Ahmad Rawan", "jobTitle": "Founding Partner, Advocate High Court",
+    person_ld = {"@context": "https://schema.org", "@type": "Person", "name": "Waqar Ahmad Rawan", "jobTitle": "Founder and Managing Partner, Advocate High Court",
                  "image": SITE_URL + "/assets/img/founder.jpg", "url": SITE_URL + "/founder.html",
                  "worksFor": {"@type": "LegalService", "name": FIRM, "url": SITE_URL + "/"},
                  "alumniOf": [{"@type": "CollegeOrUniversity", "name": "International Islamic University, Islamabad"}, {"@type": "CollegeOrUniversity", "name": "Bahria University, Islamabad"}],
                  "knowsLanguage": ["English", "Urdu", "Pashto"]}
-    page("founder.html", "Waqar Ahmad Rawan, Founding Partner", "Waqar Ahmad Rawan, Advocate High Court, founder of Rawan Law (RLAC): Special Public Prosecutor, former Senior Legal Consultant at CODE Pakistan, LLM Human Rights Law.", body, f'<script type="application/ld+json">{json.dumps(person_ld)}</script>\n')
+    page("founder.html", "Waqar Ahmad Rawan, Founder and Managing Partner", "Waqar Ahmad Rawan, Advocate High Court, Founder and Managing Partner of Rawan Law (RLAC), Islamabad.", body, f'<script type="application/ld+json">{json.dumps(person_ld)}</script>\n')
 
     # ---------- Insights
     body = phead("Legal insights", "Plain-language explainers on everyday legal questions in Pakistan. General information, not legal advice.", "Legal insights") + f"""
@@ -721,7 +722,7 @@ def build():
  <h2>Professional conduct</h2>
  <p>This website is provided for information, in keeping with the rules of professional conduct that apply to advocates in Pakistan. It is not intended to advertise or solicit work. We do not publish client names, case details, results or fees, and nothing here is a promise of any outcome.</p>
  <h2>Experience described on this site</h2>
- <p>Where this website describes professional experience, research or cases, it refers to the professional experience of RLAC's founding partner, Waqar Ahmad Rawan, in the roles described, including roles held before and alongside RLAC.</p>
+ <p>Where this website describes professional experience, research or cases, it refers to the professional experience of RLAC's managing partner, Waqar Ahmad Rawan, in the roles described, including roles held before and alongside RLAC.</p>
  <h2>Privacy</h2>
  <p>If you send us a message, we receive the details you enter (name, email, phone, city and message) by email, through a third-party form service (FormSubmit). We use them only to reply to you and keep them confidential. We do not sell or share them. This site uses no advertising or tracking cookies. The map on the contact page is provided by Google Maps, which has its own privacy policy. To ask us to delete your details, email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
  <h2>External links</h2>
@@ -788,7 +789,7 @@ def build():
 """
         page(slug + ".html", t, desc, body, f'<script type="application/ld+json">{json.dumps(ld)}</script>\n', active="insights.html")
 
-    problem_pages = build_problems() + build_firm_pages()
+    problem_pages = build_problems() + build_firm_pages() + build_faq_urdu()
 
     # ---------- sitemap / robots
     pages = ["", "about.html", "practice-areas.html", "clients.html", "experience.html", "founder.html", "insights.html", "contact.html", "disclaimer.html"] + service_pages + article_pages + problem_pages

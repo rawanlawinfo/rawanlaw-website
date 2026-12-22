@@ -20,7 +20,7 @@ YT = "https://www.youtube.com/@rawanlawadvocatescorporatecons"
 IG = "https://www.instagram.com/rawanlaw_rlac/"
 TH = "https://www.threads.com/@rawanlaw_rlac"
 TH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 5.3 18.5l-1-1.7A8 8 0 1 1 20 12v1.2c0 1-.8 1.8-1.8 1.8s-1.7-.8-1.7-1.8V7.5h-2v.9A4.5 4.5 0 1 0 15 15.6a3.7 3.7 0 0 0 3.2 1.4c2.1 0 3.8-1.7 3.8-3.8V12A10 10 0 0 0 12 2zm0 12.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>'
-MAP_Q = "Ramna Police Station, G-11, Islamabad"
+MAP_Q = "33.666321,72.997142"  # exact office pin from Waqar, 22 Dec 2026
 PALETTE = "charcoal"  # "" = emerald & gold, "navy" = midnight navy & brass, "charcoal" = charcoal & gold
 
 NAV = [("index.html", "Home"), ("about.html", "The firm"), ("practice-areas.html", "Practice areas"),
@@ -438,7 +438,7 @@ def build():
           "image": SITE_URL + "/assets/img/og-image.jpg", "email": EMAIL, "telephone": PHONE_INTL, "foundingDate": "2024",
           "address": {"@type": "PostalAddress", "streetAddress": "House No. 1277, Main Double Road, Opposite Ramna Police Station, Sector G-11",
                       "addressLocality": "Islamabad", "addressRegion": "Islamabad Capital Territory", "postalCode": "44000", "addressCountry": "PK"},
-          "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "Country", "name": "Pakistan"}], "sameAs": [FB, LI, YT, IG, TH], "hasMap": "https://www.google.com/maps/search/?api=1&query=" + MAP_Q.replace(" ", "+"), "knowsAbout": ["Civil litigation", "Writ petitions", "Constitutional law", "Criminal law", "Bail", "Corporate law", "Company law", "Contract drafting", "Service law", "Banking recovery"], "knowsLanguage": ["en", "ur", "ps"],
+          "areaServed": [{"@type": "City", "name": "Islamabad"}, {"@type": "Country", "name": "Pakistan"}], "sameAs": [FB, LI, YT, IG, TH], "hasMap": "https://www.google.com/maps/search/?api=1&query=" + MAP_Q.replace(" ", "+"), "geo": {"@type": "GeoCoordinates", "latitude": 33.666321, "longitude": 72.997142}, "knowsAbout": ["Civil litigation", "Writ petitions", "Constitutional law", "Criminal law", "Bail", "Corporate law", "Company law", "Contract drafting", "Service law", "Banking recovery"], "knowsLanguage": ["en", "ur", "ps"],
           "founder": {"@type": "Person", "name": "Waqar Ahmad Rawan", "jobTitle": "Founder and Managing Partner, Advocate High Court"}}
     extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>\n'
     forums_chips = "".join(f"<li>{x}</li>" for x in FORUMS)

@@ -24,7 +24,7 @@ MAP_Q = "Ramna Police Station, G-11, Islamabad"
 PALETTE = "charcoal"  # "" = emerald & gold, "navy" = midnight navy & brass, "charcoal" = charcoal & gold
 
 NAV = [("index.html", "Home"), ("about.html", "The firm"), ("practice-areas.html", "Practice areas"),
-       ("clients.html", "Clients"), ("founder.html", "Our people"), ("legal-help.html", "Legal help"), ("insights.html", "Insights")]
+       ("clients.html", "Clients"), ("founder.html", "Our people"), ("legal-help.html", "Legal help"), ("insights.html", "Insights"), ("case-summaries.html", "Case law")]
 
 ICON = {
  "scale": '<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',

@@ -43,8 +43,8 @@ def build_daily_law():
         e = _h.escape
         title, cat = e(d["title"]), e(d["cat"])
         facts = "".join(f"<p>{e(p)}</p>" for p in d["facts"])
-        img = f"assets/img/daily/Day{d['day']:03d}.jpg"
-        pic = f'<img src="{img}" alt="{title}" width="864" height="1080" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-bottom:1em">' if (OUT / img).is_file() else ""
+        img = next((f"assets/img/daily/Day{d['day']:03d}.{x}" for x in ("jpg", "png") if (OUT / f"assets/img/daily/Day{d['day']:03d}.{x}").is_file()), "")
+        pic = f'<img src="{img}" alt="{title}" width="864" height="1080" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-bottom:1em">' if img else ""
         newer = live[k - 1] if k > 0 else None
         older = live[k + 1] if k + 1 < len(live) else None
         nav = "".join(x for x in [

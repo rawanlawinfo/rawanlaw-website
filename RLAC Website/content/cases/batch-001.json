@@ -585,14 +585,40 @@
    "burden of proof",
    "public policy"
   ],
-  "facts": "The petitioners relied on an alleged gift of land by the deceased, which had the effect of excluding his widow and daughter from inheritance. The lower courts concurrently rejected the gift.",
+  "facts": [
+   "Mansab Khan died in 2006. His daughter and widow were denied their inheritance on the claim that he had gifted all his land to his brother's three sons; a gift mutation was entered in the revenue record. They sued for their shares and challenged the gift.",
+   "The suit was decreed on 26 May 2009; on appeal it was remanded, and decreed again on 23 December 2010. The appeal and then the civil revision (High Court order of 10 October 2018) were dismissed. The alleged donees sought leave to appeal."
+  ],
   "issue": "Who must prove a gift that deprives legal heirs of their inheritance, and was the burden discharged?",
   "law": "Articles 24(1), 25(3), 29(1), 35 and 37, Constitution of Pakistan 1973; Islamic law of gift and inheritance.",
   "holding": [
-   "The beneficiary of a gift bears a strict burden of proving it, which the petitioners did not discharge. Depriving female heirs through fictitious gifts is against Shariah and public policy.",
-   "Courts and revenue authorities must act promptly to protect the inheritance rights of widows and orphans, which are also safeguarded by the Constitution."
+   "The beneficiaries of a gift must establish it. The adult donee never testified that the gift was made to him, that he accepted it and received possession; his father testified without particulars of when and where the gift was made and not as an attorney. There was no reason for a man to disinherit his own wife and daughter in favour of nephews.",
+   "Even if the donees were in possession, possession alone does not prove a gift; it only showed that a widow and daughter had been kept out of their inheritance for sixteen years. An heir inherits her share the moment the predecessor dies.",
+   "Articles 24(1), 25(3), 35 and 37 of the Constitution protect property, women and children and require the eradication of social evils; under Article 29(1) state organs, including courts, must decide such claims of widows and orphans expeditiously. Revenue officers must be extra vigilant with gifts that cut out daughters and widows. Relinquishment by female heirs is void as against public policy (Ghulam Ali v. Mst. Ghulam Sarwar Naqvi)."
   ],
-  "order": "Petition dismissed; leave refused."
+  "order": "Petition dismissed with costs throughout, payable to the respondents through the Trial/Executing Court. The Executing Court directed to ensure that execution is promptly concluded if the respondents have not yet received their shares.",
+  "case_no": "Civil Petition No. 4459 of 2018",
+  "bench": "Qazi Faez Isa and Amin-ud-Din Khan, JJ.",
+  "principle": "Those who claim under a gift that cuts out the donor's legal heirs must prove it strictly. Depriving daughters and widows of inheritance through fictitious gifts or 'relinquishments' is contrary to Shariah, the Constitution and public policy, and courts and revenue officers must act promptly and vigilantly to prevent it.",
+  "arguments": [
+   "For the petitioners: the Appellate Court had not entertained their applications to lead additional evidence of their possession of the land."
+  ],
+  "key_passages": [
+   {
+    "para": "3",
+    "text": "It is trite law to state that the beneficiaries of a gift have to establish it."
+   },
+   {
+    "para": "9",
+    "text": "Purported gifts and other tools used to deprive female family members, including daughters and widows, are contrary to law (shariah in such cases), the Constitution and public policy."
+   }
+  ],
+  "precedents": [
+   "Ghulam Ali v. Mst. Ghulam Sarwar Naqvi, PLD 1990 SC 1",
+   "Abid Baig v. Zahid Sabir, 2020 SCMR 601",
+   "Islam-ud-Din v. Noor Jahan, 2016 SCMR 986",
+   "Khalida Azhar v. Viqar Rustam Bakhshi, 2018 SCMR 30"
+  ]
  },
  {
   "case": "Haseen Ullah v. Mst. Naheed Begum and others",
@@ -609,14 +635,37 @@
    "column 16",
    "second marriage"
   ],
-  "facts": "The wife's claims for dower and maintenance were decreed by the High Court. The husband argued that the property mentioned in column 16 of the Nikahnama was an alternative to the gold dower in column 13, and that the wife was not entitled to maintenance because she lived apart.",
+  "facts": [
+   "The wife sued in the Family Court, Tangi, Charsadda, for her dower of one jarib (four kanals) of agricultural land entered in column 16 of the nikahnama, and for maintenance for herself and five minor children. Her husband had married again and lived with his second wife.",
+   "Column 13 recorded dower of 7 tolas of gold (Rs. 160,000), marked (1); column 16, headed 'property given in lieu of dower', recorded the land, marked (2). The Family Court granted only the children's maintenance, holding the land was an alternative to the gold she had received; the District Court agreed. On 09.03.2020 the Peshawar High Court decreed her dower and maintenance."
+  ],
   "issue": "How are conflicting entries in a Nikahnama to be interpreted, and is a wife entitled to maintenance when she is willing to live with her husband but he refuses to take her back?",
   "law": "Section 2, West Pakistan Muslim Personal Law (Shariat) Application Act 1962; Article 199, Constitution; Quranic injunctions on mahr and maintenance.",
   "holding": [
-   "A Nikahnama is a contract and must be read to find the true intention of the parties, not by the literal headings of its columns. The property in column 16 was additional to the gold in column 13.",
-   "A wife who is willing to perform her matrimonial obligations but is prevented by the husband, here by his refusal to take her back after his second marriage, is entitled to maintenance. Dower is an obligation, and maintenance is the wife's right."
+   "The lower courts read column 16 by its heading without looking for the parties' intention. Nikah registrars are mostly laymen, so courts must give effect to what the parties agreed, wherever it is written. The numbering (1) and (2), a later compromise deed, and the lack of any parity in value between 7 tolas of gold and four kanals of land showed both were dower.",
+   "Under section 2 of the West Pakistan Muslim Personal Law (Shariat) Application Act 1962, dower is governed by Muslim personal law. Islam made dower an obligatory gift to the bride herself, which the husband cannot take back.",
+   "A wife's right to maintenance is absolute while she is faithful and performs, or is willing to perform, her obligations. Here she offered to return, but the husband refused to take her back after his second marriage, so she was entitled to maintenance.",
+   "The Court deplored the husband's conduct in first denying the land entry and then calling it an alternative, forcing his wife through four courts."
   ],
-  "order": "Petition dismissed; decree for dower and maintenance upheld."
+  "order": "Petition dismissed as baseless and vexatious, with costs throughout; the High Court's decree for dower and maintenance upheld.",
+  "case_no": "Civil Petition No. 1289 of 2020",
+  "bench": "Umar Ata Bandial, Sajjad Ali Shah and Syed Mansoor Ali Shah, JJ.",
+  "principle": "A nikahnama is a contract, and its entries are construed by the parties' real intention, not by the printed column headings. A wife who is willing to perform her marital obligations but is prevented by the husband is entitled to maintenance; he cannot benefit from his own wrong.",
+  "key_passages": [
+   {
+    "para": "5",
+    "text": "Needless to say that Nikahnama is a deed of marriage-contract entered into between the parties, husband and wife, and the contents of its clauses/ columns, like clauses of other contracts, are to be construed and interpreted in the light of intention of parties."
+   },
+   {
+    "para": "7",
+    "text": "A wife who is willing to, but cannot, discharge her marital obligations for no fault of her own, rather is prevented to do so by any act or omission of her husband is legally entitled to receive her due maintenance from her husband, and the latter cannot benefit from his own wrong."
+   }
+  ],
+  "precedents": [
+   "Asma Ali v. Masood Sajjad, PLD 2011 SC 221",
+   "Yasmeen Bibi v. Ghazanfar Khan, PLD 2016 SC 613",
+   "Abdul Haq v. WAPDA, 1991 SCMR 1436"
+  ]
  },
  {
   "case": "Mst. Tahira Samina and others v. Javed Saeed Tariq and others",
@@ -632,14 +681,27 @@
    "limitation",
    "cancellation of document"
   ],
-  "facts": "A registered gift deed of 1991 was challenged by the donor's side about twenty years later, when the donee brother tried to have the property mutated in his name in the cantonment record. The donee had been abroad when the deed was registered, and the donor stayed in possession. The lower courts upheld the gift.",
+  "facts": [
+   "The plaintiff bought a house by registered sale deed on 3 June 1991 and on 18 July 1991 registered a gift deed of it in favour of his younger brother, who lived in the United Kingdom. The plaintiff said the deed was only to help his brother show financial standing abroad, and he and later his heirs stayed in possession.",
+   "About twenty years later the brother sought mutation of the house in his name in the cantonment record. The plaintiff sued for declaration and cancellation on 12 May 2011; the brother sued for possession on 8 September 2012. The trial court dismissed both suits on 30 January 2017; the first appellate court decreed the brother's suit; the High Court dismissed both revisions."
+  ],
   "issue": "Whether a registered gift deed is valid without proof of acceptance and delivery of possession, and when limitation begins for a suit to cancel it.",
   "law": "Islamic law of gift (Mulla, Principles of Mahomedan Law, section 149); law of limitation.",
   "holding": [
-   "A valid gift needs a declaration (offer), acceptance and delivery of possession. Registration alone does not cure the absence of these. The donee was abroad at registration and there was no proof of acceptance or possession, so the gift was not complete.",
-   "Limitation began only when the donee first asserted his right through the mutation attempt, so the suit was within time."
+   "The gift deed was unilateral. The donee was admittedly not in Pakistan when it was prepared and registered, so there could be no acceptance or delivery of possession. The mother, who witnessed the deed, was not produced by either side. The donee's claim that he funded the purchase was supported by no documents.",
+   "Possession remained throughout with the plaintiff and his heirs. Since the ingredients of a valid gift under section 149 of Mulla's Mahomedan Law were not fulfilled, the registered deed could not stand.",
+   "On limitation, the cause of action arose when the donee first used the deed against the plaintiff by seeking mutation, so the 2011 suit was within time. All three courts below had failed to consider these legal and factual aspects."
   ],
-  "order": "Appeals allowed. Lower court judgments set aside; suit for cancellation of the gift deed decreed and the donee's suit for possession dismissed."
+  "order": "Petitions converted into appeals and allowed. The plaintiff's suit for cancellation of the gift deed decreed, and the donee's suit for possession dismissed, with no order as to costs.",
+  "case_no": "Civil Petitions Nos. 723 and 724 of 2021",
+  "bench": "Qazi Faez Isa, CJ, Amin-ud-Din Khan and Athar Minallah, JJ.",
+  "principle": "Registration of a gift deed does not by itself make a valid gift; offer, acceptance and delivery of possession must all be proved (Mulla, section 149). Limitation to challenge a gift deed runs from when the donee first asserts it against the donor, not from its registration, especially where the donor stayed in possession.",
+  "key_passages": [
+   {
+    "para": "4",
+    "text": "Even otherwise, though the gift deed is registered on but the ingredients of a valid gift mentioned in section 149 of Mahomedan Law by D.F Mulla are not fulfilled, therefore, the plaintiff who challenged the gift deed and prayed cancellation thereof was entitled to a decree."
+   }
+  ]
  },
  {
   "case": "Asjad Ullah v. Mst. Asia Bano",
@@ -656,11 +718,44 @@
    "section 17 GWA",
    "UNCRC"
   ],
-  "facts": "A father who had lived abroad since his daughter's birth and had never met her applied for her custody, relying on his status as natural guardian and on the mother's second marriage. The Guardian Court, appellate court and High Court refused.",
+  "facts": [
+   "The parties married on 18.03.2012; a daughter was born on 20.12.2012. The father lived in Greece, left two months after the marriage, and pronounced divorce from there on 10.11.2015. He never met the child.",
+   "On 10.04.2018, more than five years after the birth, he applied through his brother as attorney for custody under section 25 before the Guardian Judge, Gujrat. The application was dismissed on 19.10.2019 with a visitation schedule; the appeal was dismissed on 20.11.2019, and the Lahore High Court dismissed his writ petition on 01.07.2024."
+  ],
   "issue": "Whether a father can claim custody solely as natural guardian, and whether the mother's remarriage automatically disentitles her.",
   "law": "Sections 12, 17 and 25, Guardians and Wards Act 1890; Articles 3 and 27, UN Convention on the Rights of the Child.",
-  "holding": "No. The welfare of the minor is the paramount consideration and overrides the father's right as natural guardian. A mother's remarriage does not by itself disentitle her where the child's welfare lies with her. The father's long absence and lack of involvement weighed against him.",
-  "order": "Petition dismissed; leave refused. Custody remains with the mother."
+  "holding": [
+   "Section 17 requires the court to be guided by the minor's welfare, considering age, sex, religion, the guardian's character and capacity, kinship and the minor's intelligent preference. Welfare covers moral, spiritual, physical, psychological, educational and material well-being, and must be proved by evidence. Article 3(1) of the UN Convention on the Rights of the Child, ratified by Pakistan without reservation since 1997, reflects the same best-interests principle.",
+   "Guardianship and custody differ. The father remains natural guardian and must maintain the child, but custody is subordinate to welfare; a mother's limited means is no ground to remove the child, since maintenance is the father's duty.",
+   "A mother's remarriage, even to a stranger, does not ipso facto disqualify her; it may cost her preferential right, but the court decides on welfare (Shabana Naz; Raja Muhammad Owais; Mst. Beena). The father had himself remarried, lived abroad, had no surviving parents to care for the child, visited Pakistan only after four years without seeking visitation, and applied only after the mother sued for dowry and maintenance.",
+   "The girl, about 13, had never seen her father, was emotionally attached to her mother, and was topping her class at a good school. Uprooting her would harm her. Dissent (Musarrat Hilali, J.): notice should have issued to the respondents before deciding, given the importance of a father in a child's life."
+  ],
+  "order": "Leave refused and petition dismissed by majority of two to one; custody remains with the mother. Any application for visitation rights before the Guardian Court is to be decided on its merits.",
+  "case_no": "Civil Petition No. 3920 of 2024",
+  "bench": "Syed Hasan Azhar Rizvi, Musarrat Hilali and Shakeel Ahmad, JJ. (majority by Syed Hasan Azhar Rizvi, J.; Musarrat Hilali, J. dissenting)",
+  "principle": "The welfare and best interests of the minor are the paramount consideration in custody under sections 17 and 25 of the Guardians and Wards Act 1890, overriding the father's position as natural guardian. A mother's remarriage does not automatically disqualify her; a father's long absence and lack of involvement weigh heavily against him.",
+  "arguments": [
+   "For the father: as natural guardian he had a right to custody, especially as the girl was nearly 12, and the mother had remarried a stranger to the minor."
+  ],
+  "key_passages": [
+   {
+    "para": "8",
+    "text": "It is a settled principle of law that the welfare and best interests of the minor(s) shall be the prime and overriding consideration in determining an application for custody, with no other factor taking precedence..."
+   },
+   {
+    "para": "16",
+    "text": "...it is by now a settled principle of law that the mere fact of a mother's remarriage does not ipso facto disentitle her from the custody of the minor."
+   }
+  ],
+  "precedents": [
+   "Khan Muhammad v. Mst. Surayya Bibi, 2008 SCMR 480",
+   "Mehmood Akhtar v. District Judge Attock, 2004 SCMR 1839",
+   "Tahira v. Additional District Judge Rawalpindi, 1990 SCMR 852",
+   "Shabana Naz v. Muhammad Saleem, 2014 SCMR 343",
+   "Mst. Beena v. Raja Muhammad, PLD 2020 SC 508",
+   "Mst. Firdous Iqbal v. Shifaat Ali, 2000 SCMR 838",
+   "Raja Muhammad Owais v. Mst. Nazia Jabeen, 2022 SCMR 2123"
+  ]
  },
  {
   "case": "Mst. Rafia Yaqoob v. Suleman Ayub",

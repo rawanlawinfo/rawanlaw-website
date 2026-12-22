@@ -336,11 +336,37 @@
    "section 21 General Clauses Act",
    "Service Tribunal"
   ],
-  "facts": "An employee's pay had been fixed under an order that lacked legal sanction. When the department withdrew it, the Federal Service Tribunal allowed his appeal. The department appealed.",
+  "facts": [
+   "The respondent was appointed Draughtsman Class 'C' in the M.E.S. Department on 1-3-1971, placed in National Pay Scale 5 from 1-3-1972, and promoted to Draughtsman Class 'B' on 15-5-1976 after passing the departmental examination. Relying on Finance Ministry instructions about enhanced scales for engineering diploma holders and draughtsmen, his pay was fixed in NPS-11 from May 1976.",
+   "The department later took the view that Draughtsmen Grade 'B', not being diploma holders, were not entitled to NPS-11. On 18-5-1982 it was stated that fixation of Grade 'B' draughtsmen in Grade 11 was incorrect and cases were to be reviewed, and by letter dated 27-2-1984 recovery of overpayment for the last 12 months was directed.",
+   "The Federal Service Tribunal allowed the respondent's appeal by judgment dated 5-7-1987, holding that the pay fixation had been acted upon for about seven years, so no locus poenitentiae remained and the department could not recede from it. The department appealed by leave of the Supreme Court."
+  ],
   "issue": "Whether an illegal pay fixation order creates a vested right that cannot be withdrawn under the doctrine of locus poenitentiae, and whether amounts already paid can be recovered.",
   "law": "Section 21, General Clauses Act 1897; doctrine of locus poenitentiae.",
-  "holding": "Locus poenitentiae (the power to recall an order before it takes effect, and the limit on that power afterwards) does not protect an order that is illegal. No one can acquire a permanent right under an order made without legal authority, and the authority may rescind it. However, money already received by the employee in good faith should not be recovered.",
-  "order": "Appeal accepted; the illegal fixation withdrawn, without recovery of amounts already paid."
+  "holding": [
+   "The Tribunal itself had not disputed that the respondent was not entitled to NPS-11. No decision of the competent authority fixing him in NPS-11 was placed on record, and he was not properly and legally allowed Grade 11.",
+   "Under section 21 of the General Clauses Act an authority that can pass an order may vary, amend or rescind it. Locus poenitentiae is the power of receding until a decisive step is taken, but it is not a rule that an order once passed becomes irrevocable. Where the order is illegal, no perpetual right arises from it, and the department was entitled to withdraw the incorrect fixation on discovering the mistake.",
+   "Because the respondent had received the money under a bona fide belief, the Court held that the department could not recover the amounts drawn while the order was in the field, and directed that even the limited sum of Rs.1,860 ordered to be recovered should not be recovered."
+  ],
+  "order": "Appeal accepted; the Tribunal's order was set aside, but the department was directed not to recover even Rs.1,860 from the respondent. No order as to costs.",
+  "case_no": "Civil Appeal No.202 of 1988",
+  "bench": "Muhammad Afzal Zullah, C.J., Abdul Qadeer Chaudhry and Wali Muhammad Khan, JJ.",
+  "principle": "The doctrine of locus poenitentiae cannot be used to perpetuate an order that has no sanction of law; an authority may rescind such an order under section 21 of the General Clauses Act, as perpetual rights cannot be gained on the basis of an illegal order. Amounts already drawn by an employee under a bona fide belief of entitlement are, however, not to be recovered.",
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "Locus paenitentiae is the power of receding till a decisive step is taken. But it is not a principle of law that order once passed becomes irrevocable and it is past and closed transaction."
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "If the order is illegal then perpetual rights cannot be gained on the basis of an illegal order."
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "However, as the respondent had received the amount on the bona fide belief, the appellant is not entitled to recover the amount drawn by the respondent during the period when the latter remained in the field."
+   }
+  ],
+  "precedents": []
  },
  {
   "case": "Abdul Wahab and others v. HBL and others",
@@ -357,14 +383,47 @@
    "function test",
    "master and servant"
   ],
-  "facts": "Some 310 former employees of Habib Bank Limited, compulsorily retired or terminated under the bank's staff service rules after privatisation, filed a petition directly in the Supreme Court under Article 184(3).",
+  "facts": [
+   "310 ex-employees of Habib Bank Limited, mostly VPs and AVPs, filed a petition under Article 184(3). 308 had been compulsorily retired under Rule 17(1)(a) of the HBL (Staff) Service Rules, 1981 pursuant to a Board of Management policy decision citing the bank's changed staffing needs, and two had been terminated under Rule 15 on payment of three months' dues.",
+   "HBL had been nationalised in 1974 and privatised in 2004; more than sixty percent of its shares were held by the Aga Khan Foundation, which had a majority on the Board. By order dated 29-11-2010 a bench referred the matter to a larger bench on a question concerning Article 199(1)(c). The larger bench dismissed the petition by short order dated 17-10-2012 and gave reasons later."
+  ],
   "issue": "Whether a privatised bank is a State body amenable to constitutional jurisdiction, and whether the petition met the requirements of Article 184(3).",
   "law": "Articles 9, 25, 184(3) and 199, Constitution of Pakistan 1973; HBL (Staff) Service Rules 1981; Banking Companies Ordinance 1962.",
   "holding": [
-   "HBL after privatisation is a private institution: the State has no majority shareholding or control, and regulation by the State Bank does not make it a State body under the function test. Its service rules are non-statutory, so the relationship is contractual (master and servant).",
-   "Article 184(3) requires both enforcement of a fundamental right and a question of public importance. Individual employment grievances under contractual rules met neither."
+   "Under the function test the relevant factors are the State's financial interest and its dominance in control. The petitioners could not show State majority shareholding or Board representation, and the State Bank's regulatory role under the Banking Companies Ordinance, 1962 does not make the bank a person performing functions in connection with the affairs of the Federation. The bank was a private institution, and the petitioners' service was a contract governed by non-statutory rules.",
+   "The grievance of a group of contract employees of a private institution, however large, does not concern the public at large and so is not a question of public importance; the petition failed on that ground alone. Though the right to life includes the right to livelihood, where employment is governed by non-statutory contractual rules a breach entitles the employee only to the ordinary remedy for breach of contract before the court of plenary jurisdiction, not to enforcement of a fundamental right.",
+   "Rules 15 to 18 gave both employer and employee a right to end the employment, and a Board decision to retire staff on commercial and administrative grounds was not justiciable. No material was produced to show that similarly placed employees were retained, the Rules and the Board resolution were not challenged, and no discrimination under Article 25 was made out. Articles 3, 4, 8, 27, 29, 37 and 38 are not per se enforceable under Article 184(3), and Rule 89 did not limit the power under Rules 15 and 17(a). The question referred by the order of 29-11-2010 was left for an appropriate case."
   ],
-  "order": "Petition dismissed."
+  "order": "Petition dismissed (as held in the short order dated 17-10-2012); connected Human Rights petitions and miscellaneous petitions also dismissed.",
+  "case_no": "Constitutional Petition No.39 of 2007",
+  "bench": "Sarmad Jalal Osmany, Mian Saqib Nisar, Asif Saeed Khan Khosa and Gulzar, JJ. (as listed in the report)",
+  "principle": "Jurisdiction under Article 184(3) requires both the enforcement of a fundamental right and a question of public importance, and the two must co-exist. Employees of a privatised bank whose service is governed by non-statutory rules are in a contractual relationship; their compulsory retirement under those rules raises an individual grievance remediable by a suit for breach of contract, not a fundamental rights claim. Regulatory control by the State Bank does not make a private bank a State body.",
+  "arguments": [
+   "For the petitioners: the forced retirements breached the bank's own rules, violated the right to life (Article 9, read as including the right to livelihood) and equality (Article 25), were made without hearing or reasons, and the bank was a 'person' amenable to writ under the function test given State shareholding and State Bank regulation; Article 184(3) was free of the limits of Article 199 and the matter was of public importance.",
+   "For the bank: HBL is a private institution controlled by the Aga Khan Foundation; the State Bank is only a regulator; the petitioners were contract employees whose services were ended under the Rules of 1981, and no fundamental right or question of public importance was involved."
+  ],
+  "key_passages": [
+   {
+    "para": "7",
+    "text": "such regulatory role and control of SBP shall not clothe the Bank, with the status of a 'person' or the 'authority' performing the functions in connection with the affairs of the Federation. Rather it shall remain to be a private entity."
+   },
+   {
+    "para": "8",
+    "text": "But, if the proposition/matter involves the alleged violation of the rights (FR) of an individual or a group of individuals, how so large it may be, but if it has no concern and effect on the public, then it cannot be termed as \"question of public importance\"."
+   },
+   {
+    "para": "8",
+    "text": "jurisdiction should not be exercised on the plea of pity, compassion and humanitarian reasons only (alone)."
+   }
+  ],
+  "precedents": [
+   "Pakistan International Airline Corporation v. Tanweer-ur-Rehman (PLD 2010 SC 676)",
+   "Pakistan Telecommunication Co. Ltd. v. Iqbal Nasir (PLD 2011 SC 132)",
+   "Salahuddin v. Frontier Sugar Mills and Distillery Ltd. (PLD 1975 SC 244)",
+   "Pakistan Red Crescent Society v. Syed Nazir Gillani (PLD 2005 SC 806)",
+   "Pakistan Muslim League (N) v. Federation of Pakistan (PLD 2007 SC 642)",
+   "Zulfiqar Mehdi v. Pakistan International Airlines (1998 SCMR 793)"
+  ]
  },
  {
   "case": "Muhammad Ismail v. Muhammad Rafique and another",
@@ -418,14 +477,47 @@
    "withdrawal of prosecution",
    "void ab initio"
   ],
-  "facts": "Petitions under Article 184(3) challenged the National Reconciliation Ordinance 2007, which provided for withdrawal of criminal cases and termination of accountability proceedings against public office holders and others for the period 1986 to 1999.",
+  "facts": [
+   "On 5 October 2007 the President, acting under Article 89, promulgated the National Reconciliation Ordinance, 2007 (Ordinance No. LX of 2007). Among other things it added sub-sections (2) and (3) to section 494 Cr.P.C. so that Review Boards could withdraw cases registered between 1 January 1986 and 12 October 1999, provided under section 6 for the effect of judgments in absentia, and under section 7 terminated pending proceedings against holders of public office.",
+   "The Ordinance was challenged under Article 184(3) immediately after promulgation. The Court heard the petitions and passed an order on 12 October 2007. The Ordinance was later placed before the National Assembly but withdrawn, and was not enacted as an Act of Parliament. The Court announced its short order on 16 December 2009 and gave detailed reasons in this judgment."
+  ],
   "issue": "Whether the NRO violated equality before law, judicial independence and the separation of powers, and what happens to cases withdrawn under it.",
   "law": "Articles 2A, 4, 8, 25, 62, 63, 89, 175 and 184(3), Constitution of Pakistan 1973; section 494 CrPC; National Accountability Ordinance 1999.",
   "holding": [
-   "The NRO was void from the start. Its classification by an arbitrary period had no intelligible differentia and violated Article 25. Terminating or withdrawing pending judicial proceedings by legislation, and declaring convictions void, usurped judicial power.",
-   "All proceedings withdrawn or terminated under the NRO, including convictions in absentia, accountability references and requests for mutual legal assistance, stood revived to their earlier position."
+   "The Court found that the NRO was not promulgated for national reconciliation, since the nation as a whole derived no benefit, but for individuals' reconciliation. Classifying beneficiaries by an arbitrary period from 1986 to 1999 lacked an intelligible differentia relatable to a lawful object and offended Articles 4 and 25.",
+   "The President could promulgate Ordinances under Article 89 but not on subjects beyond the Parliament's competence; the subjects of sections 2, 6 and 7 fell outside the Federal and Concurrent Lists. Applying the principle that the Constitution prevails over any conflicting law, the Ordinance was held void ab initio and non est from 5 October 2007, and the Court treated it as never promulgated.",
+   "Consequently all orders of discharge and acquittal under section 2 and all proceedings terminated under section 7 stood revived to their pre-5 October 2007 position; courts were to summon the accused and proceed from the stage reached, and withdrawn investigations and inquiries were also revived. Convictions under section 31-A of the NAO, 1999 were to hold the field, and benefits under section 6 never accrued. Communications by the then Attorney General withdrawing requests for mutual legal assistance and civil-party claims abroad, including in Switzerland, were held unauthorised and of no legal effect.",
+   "The Court added that its reliance on Article 227 and on the morality and conscience of the Constitution was only supportive; the primary ground for striking down the NRO was its conflict with the express provisions of the Constitution."
   ],
-  "order": "Order accordingly. NRO 2007 declared unconstitutional and void ab initio."
+  "order": "Order accordingly: the NRO, 2007 was declared void ab initio and non est from 5-10-2007. Withdrawn and terminated cases and inquiries were revived, mutual legal assistance requests and claims abroad were treated as never withdrawn, and Monitoring Cells were directed in the Supreme Court and High Courts. The Law Division was also directed to increase the number of Accountability Courts. (Reasons for short order dated 16-12-2009.)",
+  "case_no": "Constitution Petitions under Article 184(3) challenging the National Reconciliation Ordinance, 2007 (including Constitution Petitions Nos. 76, 77 and 78 of 2007)",
+  "bench": "17-member Full Court: Iftikhar Muhammad Chaudhry, C.J., Javed Iqbal, Sardar Muhammad Raza Khan, Khalil-ur-Rehman Ramday, Mian Shakirullah Jan, Tassaduq Hussain Jillani, Nasir-ul-Mulk, Raja Fayyaz Ahmed, Ch. Ijaz Ahmed, Muhammad Sair Ali, Mahmood Akhtar Shahid Siddiqui, Jawwad S. Khawaja, Anwar Zaheer Jamali, Khilji Arif Hussain, Rahmat Hussain Jafferi, Tariq Parvez and Ghulam Rabbani, JJ.",
+  "principle": "The National Reconciliation Ordinance, 2007 was declared void ab initio as a whole, particularly sections 2, 6 and 7, for violating Articles 4, 8, 12, 13, 25, 62(f), 63(1)(h), 63(1)(p), 89, 175 and 227 of the Constitution. A law that confers immunity and terminates pending criminal and accountability proceedings for a selected class and period, without an intelligible differentia, offends equality before law, and the executive or legislature cannot take over the courts' power to end proceedings. Everything done under such a law is of no legal effect.",
+  "arguments": [
+   "For the petitioners: section 7 amounted to a legislative judgment intruding into judicial power contrary to Article 175; the Ordinance was period- and purpose-specific and not based on intelligible differentia, so it violated Article 25; it made Articles 62 and 63 ineffective for a chosen class; the new sub-sections of section 494 Cr.P.C. transferred the court's power to consent to withdrawal to executive Review Boards; and the President could only pardon after sentence under Article 45, not grant blanket indemnity."
+  ],
+  "key_passages": [
+   {
+    "para": "48",
+    "text": "the NRO, 2007 was not promulgated for `national reconciliation' but for achieving the objectives, which absolutely have no nexus with the `national reconciliation' because the nation of Pakistan, as a whole, has not derived any benefit from the same."
+   },
+   {
+    "para": "171",
+    "text": "the NRO, 2007 as a whole, particularly its Sections 2, 6 and 7, is declared void ab initio being ultra vires and violative of Articles 4, 8,. 12, 13, 25, 62(f), 63(1)(h), 63(1)(p), 89, 175, 227 of the Constitution"
+   },
+   {
+    "para": "139",
+    "text": "The Constitution remains supreme and the primary reason for striking down the NRO, 2007 has been its being ultra vires the express and stated provisions of the Constitution."
+   }
+  ],
+  "precedents": [
+   "Government of Balochistan v. Azizullah Memon (PLD 1993 SC 341)",
+   "Fazlul Quader Chowdhry v. Muhammad Abdul Haque (PLD 1963 SC 486)",
+   "Muhammad Mubeen-us-Salam v. Federation of Pakistan (PLD 2006 SC 602)",
+   "Syed Zafar Ali Shah v. Pervez Musharraf (PLD 2000 SC 869)",
+   "Mahmood Khan Achakzai v. Federation of Pakistan (PLD 1997 SC 426)",
+   "Khan Asfandyar Wali v. Federation of Pakistan (PLD 2001 SC 607)"
+  ]
  },
  {
   "case": "Muhammad Asif Awan v. Dawood Khan and others",
@@ -599,11 +691,46 @@
    "review",
    "hostile work environment"
   ],
-  "facts": "In review, the petitioners challenged an earlier Supreme Court judgment that read harassment under the Protection against Harassment of Women at the Workplace Act 2010 as limited to conduct of a sexual nature.",
+  "facts": [
+   "Nadia Naz complained to the Federal Ombudsperson under the 2010 Act, which decided the complaint on 16-10-2017. The President decided her representation on 5-1-2018, and the Islamabad High Court upheld that order by judgment dated 11-10-2019.",
+   "By judgment dated 5-7-2021 the Supreme Court held that the Act covered only harassment of a sexual nature, so the complainant had to prove the alleged harasser's sexual intention or overture. Review petitions were filed against that judgment, and the Attorney General argued in support of review."
+  ],
   "issue": "Whether harassment under section 2(h) of the 2010 Act covers gender-based discrimination that is not sexual in nature.",
   "law": "Sections 2(h), 4 and 8, Protection against Harassment of Women at the Workplace Act 2010 (and the 2022 amendment); section 509 PPC.",
-  "holding": "Yes. The earlier judgment wrongly read sexual narrowly. The word also means relating to sex or gender, so harassment includes sex-based discrimination, a hostile work environment and demeaning attitudes rooted in gender. The Act aims at a safe and dignified workplace for all employees.",
-  "order": "Review petitions allowed; earlier judgment set aside and the matter remanded for fresh decision."
+  "holding": [
+   "The Act does not define 'sexual', although the word appears four times in section 2(h), and the judgment under review did not examine its meaning. Read with its dictionary meaning relating to gender, harassment includes sex-based discrimination at the workplace and is not merely conduct of a sexual nature.",
+   "Relying on Catharine MacKinnon's writings, Vishaka, Apparel Export Promotion Council and Janzen v. Platy Enterprises, the Court held that sexual harassment is a form of gender-based discrimination that creates a hostile work environment and offends dignity and equality. Harassment laws aim to address gender-based discrimination at work and are not confined to sexual forms of harassment. The judgment's reading also ignored the definitions of complainant and employee and would make the Act redundant for men.",
+   "Because the Court had not taken a conscious decision on the meaning of 'sexual', there was an error apparent on the face of the judgment that affected the result, so review was maintainable. The President and the High Court had likewise decided Nadia Naz's case on the narrow view and had not assessed the injury from her perspective, applying the standard of a reasonable woman."
+  ],
+  "order": "Review petitions allowed. The Supreme Court judgment dated 05-07-2021, the Islamabad High Court judgment dated 11-10-2019 and the President's order dated 05-01-2018 were set aside, and the matter was remanded to the President to decide the representation against the Ombudsperson's order dated 16-10-2017.",
+  "case_no": "Civil Review Petitions Nos. 255 and 570 of 2021",
+  "bench": "Yahya Afridi, Muhammad Ali Mazhar and Ayesha A. Malik, JJ. (Yahya Afridi, J. adding a concurring note)",
+  "principle": "'Harassment' under section 2(h) of the Protection against Harassment of Women at the Workplace Act, 2010 is not limited to conduct of a sexual nature. The word 'sexual' also means relating to gender, so the definition covers gender-based discrimination and hostile work environments. In assessing harassment, the victim's perspective and the standard of a reasonable woman are relevant. A judgment that overlooks a material meaning of a statutory word and so reaches a different conclusion has an error apparent on the face of the record that justifies review.",
+  "arguments": [
+   "For the review petitioners (Attorney General): the judgment had adopted only one dictionary meaning of 'sexual' (physical or sexual-intimacy conduct), overlooking its second meaning relating to gender; the restrictive reading curtailed the Act contrary to its preamble, Statement of Objects and parliamentary debates, and the error changed the outcome. For the respondents: the judgment was correct and no new interpretation was needed."
+  ],
+  "key_passages": [
+   {
+    "para": "12",
+    "text": "the purpose of harassment laws is to address gender-based discrimination at the workplace and not to limit it to sexual forms of harassm ent."
+   },
+   {
+    "para": "14",
+    "text": "In cases of harassm ent, the victim's perspective is relevant as against the notion of acceptable behaviour. The standard of a reasonable woman should be considered to determine whether there was harassm ent"
+   },
+   {
+    "para": "13",
+    "text": "the interpretation of harassment as given in the judgment, if taken at face value, makes the Act redundant for men."
+   }
+  ],
+  "precedents": [
+   "Pakistan Bar Council v. Federal Government (2018 SCMR 1891)",
+   "Sikandar Hayat v. The State (PLD 2020 SC 559)",
+   "Abdul Ghaffar Abdul Rehman v. Asghar Ali (PLD 1998 SC 363)",
+   "Vishaka v. State of Rajasthan (Indian Supreme Court)",
+   "Apparel Export Promotion Council v. A.K. Chopra (Indian Supreme Court)",
+   "Janzen v. Platy Enterprises Ltd. [1989] 1 SCR 1252 (Supreme Court of Canada)"
+  ]
  },
  {
   "case": "Raja Tanveer Safdar v. Mrs. Tehmina Yasmeen and others",
@@ -620,10 +747,45 @@
    "PEEDA",
    "compulsory retirement"
   ],
-  "facts": "A government officer made false allegations of sexual misconduct against a female teacher. He faced departmental action under PEEDA, a defamation suit and a harassment complaint under the 2010 Act, which led to his compulsory retirement. The Lahore High Court upheld the retirement.",
+  "facts": [
+   "The petitioner, District Officer Social Welfare, Chakwal, wrote a letter dated 3-6-2016 alleging that respondent No.1, a special education teacher and then headmistress, had sexually abused a blind daily-wage teacher; she was exonerated on 21-8-2017. She sued for defamation and was decreed Rs.1,000,000 damages on 10-4-2019. On her complaint under PEEDA, the petitioner was found guilty of misconduct for false allegations and penalised with forfeiture of two years' past service on 22-12-2017.",
+   "She also complained to the Ombudsperson, Punjab under the 2010 Act that the petitioner came to her office unnecessarily on various pretexts. On 4-9-2018 he was found guilty of harassment and compulsorily retired; the Governor Punjab dismissed his representation on 18-11-2019, and the Lahore High Court, Rawalpindi Bench dismissed his writ petition on 27-10-2020."
+  ],
   "issue": "Whether separate penalties under PEEDA, the Defamation Ordinance and the harassment law for the same conduct amount to double jeopardy under Article 13(a).",
   "law": "Article 13(a), Constitution of Pakistan 1973; sections 4 and 8, Protection against Harassment of Women at the Workplace Act 2010; Defamation Ordinance 2002; Punjab Employees Efficiency, Discipline and Accountability Act 2006.",
-  "holding": "No. Double jeopardy bars a second prosecution and punishment for the same offence with the same ingredients. The three laws have different purposes and causes of action, so parallel proceedings are not double jeopardy. High Courts should not disturb findings of specialised forums in constitutional jurisdiction unless they are perverse.",
-  "order": "Petition dismissed; compulsory retirement upheld."
+  "holding": [
+   "Article 13(a) protects against a second prosecution and punishment for the same offence. Following Muhammad Ashraf, the test is whether the former offence and the one now charged have the same ingredients, not whether the facts relied on are the same. Proceedings that differ in substance and law are not double jeopardy.",
+   "Defamation under section 3 of the 2002 Ordinance, harassment under section 2(h) of the 2010 Act (gender-based harassment and discrimination, following Nadia Naz) and misconduct under PEEDA each operate within their own domain for a specific purpose. The causes of action were separate, before different forums, with distinct penal consequences, so the double jeopardy plea failed. A defamation decree does not oust the 2010 Act, which protects dignity at the workplace under Article 14 in line with Articles 37 and 38.",
+   "The Ombudsperson and the Governor are forums of fact, and the Governor's order is final on facts; it cannot be challenged in constitutional jurisdiction as a second appeal. The petitioner's grounds were factual and concerned appreciation of evidence, and the Court relied on Article 10A to hold that litigation should be brought to a close."
+  ],
+  "order": "Civil petition dismissed; leave refused.",
+  "case_no": "Civil Petition No.3644 of 2020",
+  "bench": "Ayesha A. Malik, Shahid Waheed and Munib Akhtar, JJ.",
+  "principle": "Article 13(a) bars a second prosecution and punishment only for the same offence, tested by whether the two offences have the same ingredients. Proceedings under PEEDA, the Defamation Ordinance, 2002 and the Protection against Harassment of Women at the Workplace Act, 2010 involve separate causes of action under distinct special laws, so penalties under each do not amount to double jeopardy, even between the same parties. Findings of fact by the Ombudsperson and the Governor are final on facts, and the High Court may interfere in constitutional jurisdiction only for perversity or jurisdictional or procedural defect.",
+  "arguments": [
+   "For the petitioner: being proceeded against and penalised under PEEDA, the 2010 Act and the Defamation Ordinance on the same allegations was double jeopardy under Article 13(a), and no harassment had been proved."
+  ],
+  "key_passages": [
+   {
+    "para": "7",
+    "text": "[T]he test is whether the former offence and the offence now charged have the same ingredients in the sense that the facts constituting the one are sufficient to justify a conviction of the other"
+   },
+   {
+    "para": "11",
+    "text": "Even though the parties are the same, the cause of action is separate in each case before different forums with distinct penal consequences emanating out of its respective statutory laws."
+   },
+   {
+    "para": "12",
+    "text": "the Order of the Governor will be the final order on the factual side, which cannot be then challenged before the High Court in constitutional jurisdiction in the form and substance of a second appeal on the facts of the case."
+   }
+  ],
+  "precedents": [
+   "Muhammad Ashraf v. The State (1995 SCMR 626)",
+   "Sohail Ahmad v. Government of Pakistan (2022 SCMR 1387)",
+   "Muhammad Tufail v. Assistant Commissioner/Collector (1989 SCMR 316)",
+   "Nadia Naz v. President of Islamic Republic of Pakistan (PLD 2023 SC 588)",
+   "Uzma Naveed Chaudhary v. Federation of Pakistan (PLD 2022 SC 783)",
+   "M. Hammad Hassan v. Mst. Isma Bukhari (2023 SCMR 1434)"
+  ]
  }
 ]

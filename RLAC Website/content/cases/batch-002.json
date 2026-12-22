@@ -63,12 +63,40 @@
    "identification in dark",
    "302 PPC"
   ],
-  "facts": "The appellant was convicted of murder; the Lahore High Court maintained the conviction but converted the death sentence to life imprisonment. The same related eyewitnesses had been disbelieved against co-accused, who were acquitted, and their presence at the scene appeared unnatural.",
+  "facts": [
+   "The deceased's mother lodged the FIR, alleging that on 2.6.2003 at about 8.30 pm two friends took her son out of the house; she and her husband followed, and near a saw machine the appellant, armed with a dagger, stabbed him once in the chest while his two brothers held the deceased. The stated motive was an earlier quarrel that had been settled.",
+   "Investigation found the two brothers innocent, but they were tried and acquitted by the trial court on 31.5.2004 on the same evidence. The appellant was sentenced to death and Rs. 200,000 compensation.",
+   "On 12.03.2010 the Lahore High Court upheld the conviction but reduced the sentence to life imprisonment, because only one stab wound was attributed and the motive was not proved. Leave was granted on 6.2.2012."
+  ],
   "issue": "Whether related and interested eyewitnesses disbelieved against co-accused can be relied on to convict another accused without independent corroboration.",
   "law": "Section 302 PPC; principles of appraisal of evidence.",
-  "holding": "No. Once witnesses are disbelieved for some accused, they cannot be believed against another without strong independent corroboration. The case also suffered from the unnatural conduct of the witnesses, withholding of independent witnesses, doubtful identification in darkness, an unproved motive, inconclusive serology of the blood-stained weapon, and conflict between medical and ocular evidence on the time of death.",
-  "order": "Appeal allowed. Conviction and sentence set aside; appellant acquitted.",
-  "source": "https://pakistancaselaw.com/case/214050"
+  "holding": [
+   "The presence of the parents at the scene was doubtful. No plausible reason was given why an elderly mother and 70-year-old father would follow their son and his friends at night, and they did not intervene. Their conduct ran counter to normal human behaviour.",
+   "The two friends who were with the deceased, the best independent witnesses, were dropped as 'unnecessary'. An adverse inference arises that they would not have supported the prosecution.",
+   "Having been disbelieved against the two acquitted brothers, the same witnesses could not be relied on against the appellant without unimpeachable independent corroboration (Ghulam Sikandar). Identification of the appellant and a dagger from 20 feet on a dark night was doubtful; the medical evidence put death earlier than the alleged time; the father joined the investigation a month later; the motive was weak and unproved.",
+   "The dagger's recovery from a locked shop not shown to be in the appellant's exclusive possession was unconvincing. Sending blood-stained weapons to the serologist without the victim's clothes or blood-stained earth for group matching gives only an inconclusive report, which cannot corroborate."
+  ],
+  "order": [
+   "Appeal allowed. Conviction and sentence set aside and the appellant acquitted of all charges (short order dated 18.1.2017, reasons given later).",
+   "A copy of the judgment was sent to the Prosecutor General Punjab and the head of investigation, Punjab Police, to issue instructions on sending the victim's blood samples with crime weapons for serological matching."
+  ],
+  "source": "https://pakistancaselaw.com/case/214050",
+  "case_no": "Criminal Appeal No. 176 of 2012",
+  "bench": "Dost Muhammad Khan, Qazi Faez Isa and Faisal Arab, JJ.",
+  "principle": "Witnesses disbelieved against co-accused cannot be relied on against another accused unless corroborated by unimpeachable independent evidence. Withholding the best independent witnesses invites an adverse inference, and a serologist's report on a weapon is no corroboration unless blood groups are matched with the victim's blood.",
+  "key_passages": [
+   {
+    "para": "11",
+    "text": "It is a trite principle of law and justice that once prosecution witnesses are disbelieved with respect to a co-accused then, they cannot be relied upon with regard to the other co accused unless they are corroborated by corroboratory evidence coming from independent source and shall be unimpeachable in nature..."
+   },
+   {
+    "para": "9",
+    "text": "In this way, the best evidence, independent in nature, was withheld from the court for obvious reasons."
+   }
+  ],
+  "precedents": [
+   "Ghulam Sikandar v. Mamaraz Khan, PLD 1985 SC 11"
+  ]
  },
  {
   "case": "Hashim Qasim v. The State",

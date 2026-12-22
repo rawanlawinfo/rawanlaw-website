@@ -55,17 +55,40 @@
    "kidnapping for ransom"
   ],
   "facts": [
-   "The petitioners were convicted under section 365-A PPC and section 7 of the Anti-Terrorism Act 1997 for abduction for ransom. The Lahore High Court maintained the convictions but reduced the death sentence to imprisonment for life.",
-   "The FIR had been lodged after an inordinate and unexplained delay, eyewitnesses exonerated a co-accused at trial, and the recoveries of ransom money and weapons were made without complying with section 103 CrPC."
+   "The prosecution alleged that on 8.5.2002 the complainant's 14-year-old son was abducted at gunpoint from outside their house by three known accused on two motorcycles. A ransom of Rs. 400,000 was demanded by phone, and the boy was released on 17.5.2002 after the money was handed over at Pul Saim, Chak No. 153/G.B.",
+   "The matter was reported to the police about six months later, in FIR No. 309, Police Station Langrana, District Jhang, under section 365-A PPC. The police later claimed recovery of parts of the ransom and of weapons from the accused.",
+   "The trial court convicted the three petitioners under section 365-A PPC and section 7 of the Anti-Terrorism Act 1997 and sentenced them to death; seven others named in the FIR were acquitted. On 1.3.2006 a Division Bench of the Lahore High Court maintained the convictions but reduced the death sentences to life imprisonment."
   ],
   "issue": "Whether convictions can be sustained where the FIR was delayed without explanation, the ocular account was contradictory and partly exonerated a co-accused, and recoveries were effected in breach of section 103 CrPC.",
   "law": "Section 365-A PPC; section 7, Anti-Terrorism Act 1997; sections 103, 161, 340(2) and 342 CrPC; the principle of benefit of doubt.",
   "holding": [
-   "No. Unexplained delay in the FIR, material contradictions, the eyewitnesses exonerating a co-accused, recoveries made without independent witnesses as section 103 CrPC requires, and the absence of corroboration together cast serious doubt on the prosecution case.",
-   "The Court reaffirmed that even a single circumstance creating reasonable doubt in a prudent mind entitles the accused to acquittal as of right."
+   "The only explanation for the six-month delay was fear of the accused, but nothing explained what ended that fear, especially after the boy had already been recovered. A father whose son was taken by known men would normally go to the police at once. No independent witness from the locality supported the abduction. The delay and the complainant's conduct cast heavy doubt on the FIR.",
+   "Akram was specifically named in the FIR with his parentage and address, yet at trial all three eyewitnesses said the Akram in court was not the man involved, while one of them also said the ransom was paid to Akram. If the witnesses could falsely involve Akram, their evidence against the others could not be relied on without strong independent corroboration. There was no evidence of how the ransom was raised.",
+   "The recoveries were not witnessed by respectable inhabitants of the locality, in breach of section 103 CrPC. The cash was put in the pocket of the sub-inspector who counted it, and the notes had not been marked or their numbers recorded. The weapons were never sent to an expert, and the recovery memos were not signed by the witnesses produced. No evidence connected the accused to the mobile number named in the FIR."
   ],
-  "order": "Appeals allowed. Convictions and sentences set aside; the accused acquitted.",
-  "source": "https://pakistancaselaw.com/case/213770"
+  "order": "Petitions converted into appeals and allowed. Judgments of the courts below set aside; the appellants acquitted of all charges and ordered to be released forthwith if not required in any other case.",
+  "source": "https://pakistancaselaw.com/case/213770",
+  "case_no": "Criminal Petition No. 169-L of 2006 and Jail Petition No. 126 of 2006",
+  "bench": "Syed Jamshed Ali and Muhammad Farrukh Mahmud, JJ.",
+  "principle": "Unexplained delay in lodging the FIR, eyewitnesses who exonerate a named accused at trial, and recoveries made in breach of section 103 CrPC together leave the prosecution case doubtful; one reasonable doubt entitles the accused to acquittal as of right.",
+  "arguments": [
+   "For Muhammad Akram: all the prosecution witnesses exonerated him at trial.",
+   "For the other two: inordinate delay in the FIR, no independent witness, dishonest improvements and material contradictions, and doubtful evidence on the ransom demand and recoveries.",
+   "For the State: the Deputy Prosecutor-General conceded the case against Akram but argued that the case against the other two was proved by three eyewitnesses with no enmity, supported by recoveries, and that the delay was explained by threats."
+  ],
+  "key_passages": [
+   {
+    "para": "8",
+    "text": "The inordinate delay in lodging the F.I.R. and the conduct of the complainant after the abduction, as noted above, cast heavy doubt on the veracity of the F.I.R."
+   },
+   {
+    "para": "10",
+    "text": "If the P.Ws. could involve Muhammad Akram in a false case, then their statements qua the other accused could not be relied upon in the absence of very strong independent and corroboratory evidence against them."
+   }
+  ],
+  "precedents": [
+   "Tariq Pervez v. State, 1995 SCMR 1345"
+  ]
  },
  {
   "case": "Tariq Bashir and others v. The State",
@@ -106,15 +129,44 @@
    "recovery of weapon",
    "302 PPC"
   ],
-  "facts": "The appellant was convicted of murder. The Lahore High Court altered his conviction from section 302(b) to 302(c) PPC and reduced the sentence to ten years. The trial court had acquitted three co-accused, and the High Court acquitted another because the eyewitnesses had made dishonest improvements to bring their statements in line with the medical evidence.",
+  "facts": [
+   "FIR No. 328 of 2009 was registered on 29.11.2009 at Police Station Ahmed Yar, District Pakpattan, for the murder of Abdul Majeed. The appellant was alleged to have fired a .12 bore shot that hit the deceased's right shin, while four co-accused were given roles with a hatchet, sotas and another gun. The complainant later filed a private complaint, changing some roles, and the trial proceeded on it.",
+   "On 31.10.2013 the trial court convicted the appellant and co-accused Nazik Farid under section 302(b)/34 PPC (life imprisonment, Rs. 200,000 compensation each) and acquitted the other three.",
+   "On 02.02.2016 the Lahore High Court acquitted Nazik Farid, finding that the eyewitnesses had made dishonest improvements to match the medical evidence, but kept the appellant's conviction, altered it to section 302(c) PPC and reduced the sentence to 10 years. Leave was granted on 24.8.2017, the Court noting the clash between calling the witnesses dishonest and relying on them."
+  ],
   "issue": "Whether an accused can be convicted on eyewitness evidence that was disbelieved against co-accused, without strong independent corroboration, and whether medical evidence or an unmatched weapon recovery can provide that corroboration.",
   "law": "Sections 302(b) and 302(c), 324, 148 and 149 PPC; sections 382-B and 544-A CrPC; principles of appraisal of evidence.",
   "holding": [
-   "No. Witnesses who make dishonest improvements are untrustworthy. Evidence disbelieved against some accused cannot be relied on against another without strong independent corroboration.",
-   "Medical evidence only shows the seat, nature and cause of injuries; it does not identify the assailant. Recovery of a weapon is not corroboration where no crime empty was recovered or matched to it."
+   "The High Court itself found that the eyewitnesses had made dishonest improvements regarding the light at the scene and the number and location of injuries, to bring their account in line with the medical evidence. Such testimony is not worthy of credence.",
+   "The roles of the acquitted co-accused were also supported by the medical evidence. Having disbelieved the same witnesses against them, the courts could not convict the appellant on the same evidence without independent corroboration, which was absent.",
+   "The High Court sought corroboration from the medical evidence and the recovered carbine. Medical evidence can show the seat of injury, weapon type, time and cause of death, but never the identity of the assailant. A recovered weapon is not corroboration without a positive Forensic Science Laboratory report linking it to crime empties; here no crime empty was matched, so the recovery was inconsequential."
   ],
-  "order": "Appeal allowed. Conviction and sentence set aside; appellant acquitted.",
-  "source": "https://pakistancaselaw.com/case/214077"
+  "order": "Appeal allowed. Conviction and sentence set aside; the appellant, already on bail, acquitted and his surety bonds discharged.",
+  "source": "https://pakistancaselaw.com/case/214077",
+  "case_no": "Criminal Appeal No. 316 of 2017",
+  "bench": "Manzoor Ahmad Malik and Sardar Tariq Masood, JJ.",
+  "principle": "Once eyewitnesses are found to have made dishonest improvements, and their evidence has been disbelieved against co-accused, an accused cannot be convicted on that same evidence without independent corroboration. Medical evidence does not identify the assailant, and recovery of a weapon without a matching crime empty and positive forensic report is not corroboration.",
+  "key_passages": [
+   {
+    "para": "3",
+    "text": "Once the Court comes to the conclusion that the eye-witnesses had made dishonest improvements in their statements then it is not safe to place reliance on their statements."
+   },
+   {
+    "para": "4",
+    "text": "It is based on the maxim, \"it is better that ten guilty persons be acquitted rather than one innocent person be convicted\"."
+   }
+  ],
+  "precedents": [
+   "Akhtar Ali v. State, 2008 SCMR 6",
+   "Sardar Bibi v. Munir Ahmad, 2017 SCMR 344",
+   "Ghulam Sikandar v. Mamaraz Khan, PLD 1985 SC 11",
+   "Mst. Sughra Begum v. Qaiser Pervez, 2015 SCMR 1142",
+   "Hashim Qasim v. State, 2017 SCMR 986",
+   "Zahoor Ahmad v. State, 2017 SCMR 1662",
+   "Tariq Pervez v. State, 1995 SCMR 1345",
+   "Muhammad Akram v. State, 2009 SCMR 230",
+   "Muhammad Zaman v. State, 2014 SCMR 749"
+  ]
  },
  {
   "case": "The State through Regional Director ANF v. Imam Bakhsh and others",

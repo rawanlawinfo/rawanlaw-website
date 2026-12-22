@@ -43,6 +43,8 @@ def build_daily_law():
         e = _h.escape
         title, cat = e(d["title"]), e(d["cat"])
         facts = "".join(f"<p>{e(p)}</p>" for p in d["facts"])
+        img = f"assets/img/daily/Day{d['day']:03d}.jpg"
+        pic = f'<img src="{img}" alt="{title}" width="864" height="1080" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-bottom:1em">' if (OUT / img).is_file() else ""
         newer = live[k - 1] if k > 0 else None
         older = live[k + 1] if k + 1 < len(live) else None
         nav = "".join(x for x in [
@@ -64,7 +66,7 @@ def build_daily_law():
    <p class="disc">General information, not legal advice. Case summaries are for education; check the official report. For advice on your own situation, <a href="contact.html">contact us</a>.</p>
    <div class="btns">{nav}</div>
   </div>
-  <aside class="card"><h3>Questions about this?</h3><p>Message us on WhatsApp or book a consultation.</p>
+  <aside class="card">{pic}<h3>Questions about this?</h3><p>Message us on WhatsApp or book a consultation.</p>
    <div class="btns"><a class="btn" href="{WA}" target="_blank" rel="noopener">{WA_SVG}WhatsApp us</a></div>
    <p style="margin-top:1em"><a href="law-of-the-day.html">All cases &rarr;</a><br><a href="legal-help.html">Find your legal problem &rarr;</a></p></aside>
  </div>

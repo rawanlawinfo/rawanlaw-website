@@ -452,14 +452,43 @@
    "delay in FIR",
    "standard of proof"
   ],
-  "facts": "The appellant was convicted under section 295-C PPC and sentenced to death; the Lahore High Court upheld the conviction. The FIR was lodged after a significant unexplained delay, the prosecution witnesses contradicted each other, and the alleged extra-judicial confession was said to have been made before a gathering.",
+  "facts": [
+   "The appellant, a Christian farm labourer, was accused of making derogatory remarks about the Holy Prophet (pbuh) on 14.6.2009 while picking falsa fruit in a field in District Nankana Sahib with 25 to 30 other women, after two Muslim women refused water from her hands. The complainant, a prayer leader, said he learned of it on 16.6.2009 and, after his own inquiries and a public gathering at which she allegedly confessed, lodged the FIR on 19.6.2009.",
+   "She denied the charge under section 342 CrPC, saying the two sisters had falsely implicated her after a quarrel over water, and that she had offered to swear on the Bible. On 8.11.2010 the trial court convicted her under section 295-C and sentenced her to death; the Lahore High Court dismissed her appeal and confirmed the sentence. Leave was granted on 22.7.2015 to reappraise the evidence."
+  ],
   "issue": "Whether the prosecution proved the charge beyond reasonable doubt, and whether an extra-judicial confession made in an intimidating setting can support a capital conviction.",
   "law": "Sections 295-A and 295-C PPC; sections 156-A, 342 and 340(2) CrPC; Article 37, Qanun-e-Shahadat Order 1984; Articles 4 and 37, Constitution.",
   "holding": [
-   "No. The contradictions, the delay in the FIR and the unreliable extra-judicial confession, made in a coercive environment, left the case short of proof. Suspicion, however strong, cannot take the place of proof, and the burden lies entirely on the prosecution.",
-   "The Court also stressed that false accusations of such grave offences are equally condemnable and must be prevented by the State."
+   "The delay in filing the appeal was condoned because a death sentence was involved. Section 196 CrPC sanction applies to section 295-A, not 295-C; the section 156-A defect was cured when an SP later took over the investigation.",
+   "The five-day delay was not plausibly explained: an FIR lodged after an inquiry loses its evidentiary value, and the complainant admitted an unnamed advocate drafted the complaint. Of 25 to 30 women present, only the two sisters testified, and a third named witness was given up.",
+   "The witnesses contradicted each other on the size, place and timing of the public gathering and on who brought the appellant there. A confession allegedly made alone before a crowd of potentially hundreds, in an intimidating atmosphere, was not voluntary and could not support a capital conviction.",
+   "The High Court erred in treating the lack of cross-examination as an admission; the defence had in fact put its case of a prior quarrel, which the Court witness confirmed. Presumption of innocence and proof beyond reasonable doubt are 'forever intertwined'; Khosa, J. added that the contradictions were 'glaring and stark'."
   ],
-  "order": "Appeal allowed. Convictions and sentences set aside; appellant acquitted and ordered to be released."
+  "order": "Appeal allowed; judgments of the High Court and trial court reversed, conviction and death sentence set aside, and the appellant acquitted and ordered to be released forthwith if not required in any other case.",
+  "case_no": "Criminal Appeal No. 39-L of 2015",
+  "bench": "Mian Saqib Nisar, C.J., Asif Saeed Khan Khosa and Mazhar Alam Khan Miankhel, JJ. (separate concurring opinion by Asif Saeed Khan Khosa, J.)",
+  "principle": "Blasphemy under section 295-C PPC is among the gravest offences, but the prosecution must still prove it beyond reasonable doubt. An FIR lodged after five days of unexplained 'inquiry' and drafted by an unnamed advocate, material contradictions among witnesses, a prior quarrel with the accusers, and an alleged confession made before a hostile crowd require acquittal. An un-rebutted part of a witness's statement is not an admission in a criminal case.",
+  "arguments": [
+   "For the appellant: the FIR was delayed five days and concocted after consultation; the witnesses were inimical because of the water quarrel; the confession before a mob was coerced; the investigation began with an officer below the rank required by section 156-A CrPC.",
+   "For the complainant and State: the appeal was 11 days time-barred; the delay was explained by the gravity of the allegation; the eye-witnesses were not cross-examined on the blasphemy itself."
+  ],
+  "key_passages": [
+   {
+    "para": "44",
+    "text": "...the alleged extra-judicial confession made by the appellant, even if presumed to have been made by her before such public gathering, cannot be termed as a voluntary action..."
+   },
+   {
+    "para": "48",
+    "text": "If the presumption of innocence is a golden thread to criminal jurisprudence, then proof beyond reasonable doubt is silver..."
+   }
+  ],
+  "precedents": [
+   "Ayub Masih v. State, PLD 2002 SC 1048",
+   "Iftikhar Hussain v. State, 2004 SCMR 1185",
+   "Nadeem Ramzan v. State, 2018 SCMR 149",
+   "Muhammad Ashraf v. State, 2016 SCMR 1617",
+   "State v. Rab Nawaz, PLD 1974 SC 87"
+  ]
  },
  {
   "case": "Mohtarma Benazir Bhutto v. Federation of Pakistan",
@@ -476,14 +505,39 @@
    "Article 270-A",
    "registration"
   ],
-  "facts": "A petition under Article 184(3) challenged amendments made after July 1977 to the Political Parties Act 1962, including compulsory registration of political parties as a condition for contesting elections, as violating Articles 17 and 25 of the Constitution.",
+  "facts": [
+   "After the 1977 martial law, the Political Parties Act, 1962 was amended by a series of Ordinances. Section 3-A required parties to submit accounts to audit, section 3-B made registration with the Election Commission compulsory (an unregistered party could not contest elections), section 3-C made special provision for the 1979 elections, and section 6(1) let the Federal Government dissolve a party on publication of a declaration, before any reference to the Supreme Court.",
+   "Benazir Bhutto, co-chairperson of the Pakistan People's Party, petitioned the Supreme Court directly under Article 184(3), seeking a declaration that the post-July 1977 amendments were void as violating Articles 17 and 25."
+  ],
   "issue": "Whether laws validated by Article 270-A are immune from challenge for inconsistency with fundamental rights, and whether compulsory registration and related restrictions on political parties are valid under Article 17(2).",
   "law": "Articles 8, 17, 25, 184(3) and 270-A, Constitution of Pakistan 1973; sections 3-A, 3-B and 3-C, Political Parties Act 1962.",
   "holding": [
-   "Article 270-A validates such laws as to legislative competence, but does not shield them from being tested against fundamental rights once revived. The right to form a political party includes the right to operate it, propagate its views and contest elections.",
-   "Compulsory registration (section 3-B) and related restrictions going beyond the grounds in Article 17(2), namely sovereignty or integrity of Pakistan, are void. Dissolution of a party requires a final decision of the Supreme Court on a reference."
+   "Article 184(3) originates in Article 22 of the 1956 Constitution and is exercisable on its own terms; the trappings of Article 199, including the 'aggrieved person' requirement, are not read into it. Where a class of persons whose rights are violated cannot seek redress, the traditional rule of locus standi can be dispensed with on a bona fide petition.",
+   "A law that on its face violates Fundamental Rights may be challenged without waiting for an executive order. Article 270-A validates laws made during the martial law period as to competence, but does not shield them from being tested against Fundamental Rights once the Constitution is revived.",
+   "The right to form a political party carries the right to operate it and take part in elections. Under Article 17(2) the power to dissolve a party for acting against the sovereignty or integrity of Pakistan rests finally with the Supreme Court, not the Government."
   ],
-  "order": "Petition accepted; the offending provisions declared void."
+  "order": "Petition allowed with costs. Section 3-B declared void in its entirety; section 3(1) void so far as it includes 'security of Pakistan'; section 6(1) void so far as it refers to 'security of Pakistan' and contravention of section 3-A, and so far as it dissolves a party on publication of the Government's declaration; section 3-C held to have outlived its purpose; the remaining provisions upheld as explained in the judgment.",
+  "case_no": "Constitutional Petition No. 2-R of 1987",
+  "bench": "Eleven-member Bench: Muhammad Haleem, C.J., Aslam Riaz Hussain, Muhammad Afzal Zullah, Nasim Hasan Shah, Abdul Kadir Shaikh, Shafiur Rahman, Zaffar Hussain Mirza, Javid Iqbal, Saad Saood Jan, Ali Hussain Qazilbash and Usman Ali Shah, JJ. (lead judgment by Muhammad Haleem, C.J.; concurring notes by several Judges)",
+  "principle": "Article 184(3) is an independent jurisdiction: it does not require the petitioner to be an 'aggrieved person', and where a question of public importance about the enforcement of Fundamental Rights arises the Court may relax locus standi and follow public interest procedure. The right to form a political party under Article 17(2) includes the right to function and contest elections; restrictions beyond those the Constitution permits, and any power to dissolve a party not vested in the Supreme Court, are void.",
+  "arguments": [
+   "For the petitioner: Article 184(3) needs no 'aggrieved person'; the laws on their face invade the right of association, so no prejudicial order was needed; compulsory registration and executive dissolution breach Article 17(2).",
+   "For the Federation: the petition was not maintainable without an adverse order; Article 270-A validated all martial law legislation; registration and audit were reasonable restrictions."
+  ],
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "...the traditional rule of locus standi can be dispensed with, and the procedure available in public interest litigation can be made use of, if it is brought to the notice of the Court by the person acting bona fide."
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "Article 184(3) therefore, provides abundant scope for the enforcement of the Fundamental Rights of an individual or a group or class of persons in the event of their infraction."
+   }
+  ],
+  "precedents": [
+   "Abdul Wali Khan's case on dissolution of the National Awami Party (reference under section 6)",
+   "K.K. Kochunni v. State of Madras, AIR 1959 SC 725"
+  ]
  },
  {
   "case": "Mehram Ali and others v. Federation of Pakistan",

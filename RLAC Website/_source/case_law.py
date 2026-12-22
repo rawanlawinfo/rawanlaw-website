@@ -62,7 +62,7 @@ def build_case_law():
             f'<blockquote style="border-left:3px solid #C29E5C;margin:0 0 1em;padding:.4em 1em;font-style:italic">{e(q.get("text", ""))}'
             f'<br><small style="font-style:normal">Para {e(str(q.get("para", "")))}</small></blockquote>' for q in kp if isinstance(q, dict))) if kp else ""
         prec = ('<h2>Precedents relied on</h2><ul>' + "".join(f"<li>{e(x)}</li>" for x in c["precedents"]) + "</ul>") if c.get("precedents") else ""
-        src = f'<p><a href="{e(c["source"])}" target="_blank" rel="noopener nofollow">Read the full judgment &rarr;</a></p>' if str(c.get("source", "")).startswith("https://") else ""
+        src = f'<p><b>Citation:</b> {e(c["citation"])} ({e(c["court"])}). For the full text, refer to the reported judgment in the law report cited.</p>'
         related = [x for x in cases if x.get("area") == c.get("area") and x is not c][:5]
         rel = "".join(f'<li><a href="{x["_slug"]}.html">{e(x["case"])}</a><br><small>{e(x["citation"])}</small></li>' for x in related)
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110], "about": c.get("area", ""),

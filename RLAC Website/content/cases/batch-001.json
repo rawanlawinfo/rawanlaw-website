@@ -486,14 +486,39 @@
    "statutory corporation",
    "Article 199"
   ],
-  "facts": "An employee of the Pakistan International Airlines Corporation was reverted without being heard. Her constitutional petition was dismissed on the basis that PIAC had no statutory service rules and the relationship was that of master and servant.",
+  "facts": [
+   "The appellant, holding an M.A. in International Relations, was offered the post of Public Relations Officer in PIAC in Pay Group VI on 19.11.1989. After a representation and interview with the Chairman she was placed in Group VII on 7.12.1989 and later confirmed.",
+   "On 6.8.1991, after a committee reviewed 'irregular appointments' made during a ban, she was redesignated Marketing Officer and reverted to Group VI with re-fixed salary, without notice or hearing. On 28.11.1991 a Division Bench of the Sindh High Court dismissed her Constitutional Petition No. 1103 of 1991 in limine, because without statutory rules the relationship was master and servant. Leave was granted with reference to Pakistan v. Public at Large (PLD 1987 SC 304)."
+  ],
   "issue": "Whether the principles of natural justice apply to an employee of a statutory corporation without statutory service rules, and whether a writ lies for their breach.",
   "law": "Sections 29 and 31, P.I.A.C. Act 1956; Article 199, Constitution of Pakistan 1973.",
   "holding": [
-   "Yes. The rule audi alteram partem (hear the other side) applies to judicial and non-judicial proceedings alike and is to be read into every statute unless expressly excluded. A breach of natural justice amounts to a breach of law, so a writ lies.",
-   "The master and servant rule does not displace the requirement of a hearing; an order adversely affecting an employee's rights passed without a hearing is void."
+   "The PIAC Rules 1958 under section 29 of the PIAC Act 1956 govern the Board's working, not service matters; PIAC has no statutory service rules (Raziuddin, PLD 1992 SC 531). So the relationship is master and servant, and a writ lies only for breach of law or statutory rules.",
+   "Audi alteram partem extends to all proceedings, by whomever held, that affect a person's rights (Dina Sohrab Katrak, PLD 1959 SC 45; University of Dacca v. Zakir Ahmed, PLD 1965 SC 90). It is read into every statute that does not expressly provide a hearing, and the Shariat Appellate Bench has held that employees of statutory corporations, like civil servants, may not be condemned unheard.",
+   "PIAC admitted that no show-cause notice or hearing preceded the reversion. That breach of natural justice is equal to a breach of law and attracts Article 199. The master-and-servant rule only means that, absent breach of law, the employee's remedy for wrongful dismissal is damages, not reinstatement."
   ],
-  "order": "Appeal accepted. Reversion order declared to be without lawful authority."
+  "order": "Appeal allowed. The reversion order of 6.8.1991 declared without lawful authority, leaving PIAC free to take fresh action after hearing the appellant according to law. No order as to costs.",
+  "case_no": "Civil Appeal No. 238-K of 1992",
+  "bench": "Ajmal Mian, Sajjad Ali Shah and Saleem Akhtar, JJ.",
+  "principle": "The rule audi alteram partem applies to judicial and non-judicial proceedings alike and is read into every statute that does not expressly provide a hearing. Its breach is equivalent to a breach of law, so a constitutional petition lies even against a statutory corporation without statutory service rules; the master-and-servant rule does not exclude it.",
+  "arguments": [
+   "For the appellant: PIAC had statutory rules; in any case the master-and-servant principle was misapplied, since natural justice has nothing to do with that relationship.",
+   "For PIAC: the PIAC Rules 1958 relate to the Board's powers, not service; natural justice cannot be invoked in a master-and-servant relationship."
+  ],
+  "key_passages": [
+   {
+    "para": "7",
+    "text": "From the above stated cases, it is evident that there is judicial consensus that the Maxim audi alteram partem is applicable to judicial as well as to non-judicial proceedings. The above Maxim will be read into as a part of every statute if the right of hearing has not been expressly provided therein."
+   }
+  ],
+  "precedents": [
+   "Chief Commissioner Karachi v. Mrs. Dina Sohrab Katrak, PLD 1959 SC 45",
+   "University of Dacca v. Zakir Ahmed, PLD 1965 SC 90",
+   "Pakistan v. Public at Large, PLD 1987 SC 304",
+   "Mst. Maryam Yunus v. Director of Education, PLD 1990 SC 666",
+   "Raziuddin v. Chairman PIAC, PLD 1992 SC 531",
+   "Muhammad Yousuf Shah v. PIAC, PLD 1981 SC 224"
+  ]
  },
  {
   "case": "Ms. Shehla Zia and others v. WAPDA",

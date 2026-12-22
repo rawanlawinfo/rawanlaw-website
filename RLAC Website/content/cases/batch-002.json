@@ -383,14 +383,42 @@
    "Order XVII Rule 3 CPC",
    "precedent"
   ],
-  "facts": "In a suit for specific performance, the trial court directed the plaintiff to deposit the balance sale price within a set time. The Lahore High Court non-suited him for failing to deposit within that time.",
+  "facts": [
+   "The appellant claimed an agreement of 19.11.2013 to buy 7 acres 7 marlas at Rs. 2,700,000 per acre, paying Rs. 1,000,000 as token money, and sued for specific performance on 28.11.2014. The vendor denied the agreement as forged.",
+   "On the vendor's application, the trial court on 15.7.2018 directed the appellant to deposit the balance price by 6.9.2018 to show bona fides. The District Judge in revision extended time to 12.10.2018; the trial court then extended it to 31.10.2018, and the appellant deposited on 29.10.2018. The District Judge upheld that extension, but the Lahore High Court in writ jurisdiction set it aside and non-suited the appellant, relying on Hamood Mehmood v. Mst. Shabana Ishaque (2017 SCMR 2022)."
+  ],
   "issue": "Whether a buyer must deposit the balance price when filing a suit for specific performance, and whether failure to deposit within the time first fixed leads automatically to dismissal.",
   "law": "Section 24(b), Specific Relief Act 1877; section 24, Pre-emption Act; Order XVII Rule 3 CPC.",
   "holding": [
-   "Unlike pre-emption laws, the Specific Relief Act has no provision requiring deposit at the time of filing. Courts may order a deposit to test the buyer's bona fides and readiness, but where the order carries no penal consequence and the suit is pending, the court can extend time.",
-   "A leave-refusing order is not a binding statement of law. Dismissal under Order XVII Rule 3 CPC was misconceived."
+   "No provision of the Specific Relief Act requires a deposit on institution. Because specific performance is equitable and discretionary, the court may put the vendee to terms at any stage to test bona fides. Under section 24(b) the vendee must plead and prove readiness and willingness, and may be asked to deposit to demonstrate capacity.",
+   "The Court called for the record in Hamood Mehmood and found that the deposit there was by consent, with vacation of a status quo order as the consequence, not dismissal. It was a leave-refusing order, without discussion of law, and so not a binding judgment (Haji Formanullah, 2015 SCMR 1708).",
+   "The 15.7.2018 order stated no penal consequence and fixed the case for evidence, so dismissal under Order XVII Rule 3 was misconceived; that rule is permissive. Where the suit is still alive, the court keeps jurisdiction to extend time for deposit; it is different where the deposit is ordered in a decree that ends the lis, when the court becomes functus officio."
   ],
-  "order": "Appeal allowed; the suit restored."
+  "order": "Appeal allowed (by oral pronouncement, reasons recorded later); the High Court's order non-suiting the appellant set aside and the suit restored. No order as to costs.",
+  "case_no": "Civil Appeal No. 1767 of 2019",
+  "bench": "Umar Ata Bandial, Sajjad Ali Shah and Munib Akhtar, JJ.",
+  "principle": "The Specific Relief Act 1877, unlike section 24 of the Pre-emption Act, does not require the vendee to deposit the balance price on filing suit. The court may direct a deposit to test bona fides and readiness under section 24(b), and while the suit is pending it can extend time; a deposit order without stated consequences cannot ground dismissal under Order XVII Rule 3 CPC. A leave-refusing order is not a binding enunciation of law.",
+  "arguments": [
+   "For the appellant: given the vendor's outright denial, the deposit order was harsh; it stated no consequence; and Hamood Mehmood concerned a vendee who failed to deposit after a decree, while he deposited during the suit, 18 days late, within extended time.",
+   "For the vendor: under Hamood Mehmood the vendee had to deposit on the first date of hearing, so he was rightly non-suited."
+  ],
+  "key_passages": [
+   {
+    "para": "7",
+    "text": "...since the law of Specific Relief is based on the principles of equity and further that the relief of specific performance is discretionary and cannot be claimed as a matter of right, therefore, the Court in order to ensure the bona fide of the vendee at any stage of the proceedings may put him to terms."
+   },
+   {
+    "para": "11",
+    "text": "...the case of Hamood Mehmood (supra) is a leave refusing order and cannot be held to be an enunciation of law by this Court..."
+   }
+  ],
+  "precedents": [
+   "Hamood Mehmood v. Mst. Shabana Ishaque, 2017 SCMR 2022 (explained)",
+   "Abdul Hamid v. Abbas Bhai Abdul Hussain, PLD 1959 (W.P.) Karachi 629",
+   "Haji Formanullah v. Latifur Rehman, 2015 SCMR 1708",
+   "Rana Tanveer Khan v. Naseeruddin, 2015 SCMR 1401",
+   "Khairullah v. Sultan Muhammad, 1997 SCMR 906"
+  ]
  },
  {
   "case": "Mir Muhammad Khan v. Haider and others",

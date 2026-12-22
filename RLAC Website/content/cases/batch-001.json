@@ -553,14 +553,32 @@
    "confession before police",
    "trial in absentia"
   ],
-  "facts": "Constitutional petitions under Article 184(3) and petitions for leave challenged the validity of the Anti-Terrorism Act 1997 and the trial and conviction of Mehram Ali by a Special Court under it.",
+  "facts": [
+   "The Anti-Terrorism Act 1997 set up Special Courts to try terrorism and scheduled offences, with appeals to an Appellate Tribunal instead of the High Court. It also allowed firing on the mere likelihood of an offence, searches without recorded reasons, trial in absentia after an accused was removed for misbehaviour, admission of confessions made to a police officer of DSP rank, and rule-making by the Government.",
+   "Constitution petitions under Article 184(3) challenged the vires of the Act, and Mehram Ali sought leave to appeal against his trial and conviction by a Special Court under it."
+  ],
   "issue": "Whether the special courts and appellate tribunals created by the Anti-Terrorism Act 1997, and its provisions on police confessions, search without reasons, trial in absentia and rule-making, are consistent with the Constitution.",
   "law": "Articles 9, 10, 13(b), 25, 175, 184(3), 202 and 203, Constitution of Pakistan 1973; sections 5(2)(i), 10, 14, 19(10)(b), 24 to 28, 30, 34, 35 and 37, Anti-Terrorism Act 1997.",
   "holding": [
-   "The Constitution does not allow courts or tribunals parallel to, and outside the supervision of, the High Courts. Appeals must lie to the High Court, not to a separate Appellate Tribunal, and Judges of special courts need security of tenure.",
-   "Sections 5(2)(i), 10, 19(10)(b), 24, 25, 26 (confession before police), 27, 28, 30, 35 and 37 were held invalid in their present form. Section 34 was upheld, but offences added to the Schedule must have a nexus with sections 6, 7 and 8. Concluded trials were not affected."
+   "Separation of the judiciary from the executive under Article 175 extends to the lower judiciary, and the High Court's supervision and control under Article 203 is exclusive. Where the Constitution wanted forums outside that scheme, it said so expressly, as in Article 212.",
+   "Held invalid in their present form: section 5(2)(i) (firing on likelihood of an offence); section 10 (search without recorded reasons); section 19(10)(b) (trial in absentia); sections 24, 25, 27, 28, 30 and 37, where 'High Court' must replace 'Appellate Tribunal'; section 26 (confession before a police officer); and section 35, since rule-making should rest with the High Court. Section 14 must be amended to secure the judges' tenure.",
+   "Section 34, which lets offences be added to the Schedule, is not ultra vires, but any added offence must have a nexus with the objects of sections 6, 7 and 8. The declaration does not affect trials already concluded, and pending trials may continue; Mehram Ali's plea that his trial was vitiated failed."
   ],
-  "order": "Petitions disposed of in terms of the short order; Mehram Ali's challenge to his own trial rejected."
+  "order": "Petitions disposed of in terms of the short order: the listed provisions declared invalid in their present form and to be amended accordingly; concluded trials and convictions unaffected; Mehram Ali's challenge to his trial rejected.",
+  "case_no": "Civil Petition No. 251 of 1998 and connected Constitution Petitions under Article 184(3)",
+  "bench": "Ajmal Mian, C.J., Saiduzzaman Siddiqui, Irshad Hasan Khan, Raja Afrasiab Khan and Muhammad Bashir Jehangiri, JJ.",
+  "principle": "The Constitution does not allow a parallel system of courts or tribunals outside the judicial review, supervision and control of the High Court (Articles 175, 202 and 203). Special courts under the Anti-Terrorism Act 1997 are valid only if they sit within that framework, with appeals to the High Court, secure tenure for the judges, and fair-trial safeguards.",
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "...the constitutional framework relating to judiciary does not admit/permit the establishment of a parallel system of the Courts or Tribunals, which are not under the judicial review and administrative control and supervision of the High Court."
+   }
+  ],
+  "precedents": [
+   "Imran v. Presiding Officer, Punjab Special Court No. VI, Multan, PLD 1996 Lah 542",
+   "Government of Sindh v. Sharaf Faridi, PLD 1994 SC 105",
+   "Al-Jehad Trust v. Federation of Pakistan, PLD 1996 SC 324"
+  ]
  },
  {
   "case": "Al-Jehad Trust v. Federation of Pakistan",
@@ -577,14 +595,30 @@
    "independence of judiciary",
    "acting Chief Justice"
   ],
-  "facts": "A petition under Article 184(3), with a connected appeal, challenged appointments, transfers, non-confirmations and acting arrangements in the superior judiciary.",
+  "facts": [
+   "Al-Jehad Trust challenged, under Article 184(3), a series of appointments, transfers, non-confirmations and acting arrangements in the superior judiciary: Acting Chief Justices kept in place for long periods, Additional Judges not confirmed against the Chief Justices' recommendations, ad hoc judges appointed to the Supreme Court while permanent seats were vacant, and High Court Judges transferred to the Federal Shariat Court. A connected civil appeal from the High Court was heard with it."
+  ],
   "issue": "What is the meaning and effect of consultation with the Chief Justices under Articles 177 and 193 for appointment of Judges, and are acting Chief Justices, ad hoc appointments against permanent vacancies and non-consensual transfers to the Federal Shariat Court lawful?",
   "law": "Articles 2A, 175, 177, 182, 193, 203-C and 209, Constitution of Pakistan 1973.",
   "holding": [
-   "Consultation is mandatory, effective and meaningful. The opinion of the Chief Justice of Pakistan and the Chief Justice of the High Court has primacy and can be departed from only for sound, recorded and justiciable reasons.",
-   "Permanent vacancies should be filled promptly; an acting Chief Justice is not a consultee; ad hoc Judges cannot be appointed against permanent vacancies; the senior-most Judge has a legitimate expectation to be appointed Chief Justice; and transfer of a High Court Judge to the Federal Shariat Court without consent offends the tenure protection in Article 209."
+   "The power to appoint judges is a sacred trust tied to the independence of the judiciary. Consultation under Articles 177 and 193 is a participatory process; the Chief Justices are best placed to judge a candidate's ability and suitability, and appointing someone they find unfit is not a proper exercise of power.",
+   "Permanent vacancies should ordinarily be filled within 30 days, and at most 90 days. An Acting Chief Justice is not a valid consultee. The senior-most Judge of a High Court has a legitimate expectation of appointment as Chief Justice unless concrete reasons are recorded, and Additional Judges recommended by the Chief Justices have a legitimate expectation of confirmation.",
+   "Ad hoc judges cannot be appointed to the Supreme Court under Article 182 while permanent vacancies exist. Transferring a High Court Judge to the Federal Shariat Court under Article 203-C without consent undermines the security of tenure protected by Article 209."
   ],
-  "order": "Orders accordingly, in terms of the short order."
+  "order": "Orders accordingly: the conclusions in the short order declared, and the Government directed to regularise appointments in conformity with them.",
+  "case_no": "Constitutional Petition No. 29 of 1995 and Civil Appeal No. 805 of 1995",
+  "bench": "Sajjad Ali Shah, C.J., Ajmal Mian, Fazal Ilahi Khan, Manzoor Hussain Sial and Mir Hazar Khan Khoso, JJ.",
+  "principle": "'After consultation' in Articles 177 and 193 means consultation that is effective, meaningful, purposive and consensus-oriented. The opinion of the Chief Justice of Pakistan and of the High Court Chief Justice on a candidate's fitness is to be accepted unless the executive records very sound reasons for not doing so.",
+  "key_passages": [
+   {
+    "para": "(short order, conclusion i)",
+    "text": "The words \"after consultation\" employed inter alia in Articles 177 and 193 of the Constitution connote that the consultation should be effective, meaningful, purposive, consensus-oriented, leaving no room for complaint of arbitrariness or unfair play."
+   }
+  ],
+  "precedents": [
+   "Government of Sindh v. Sharaf Faridi, PLD 1994 SC 105",
+   "S.P. Gupta v. Union of India, AIR 1982 SC 149"
+  ]
  },
  {
   "case": "Muhammad Zaman v. The State and others",
@@ -692,11 +726,33 @@
    "public interest litigation",
    "Article 184(3)"
   ],
-  "facts": "Residents of a residential area in Islamabad objected to WAPDA building a grid station there, saying electromagnetic fields from high-voltage lines endangered their health. They approached the Supreme Court in its human rights jurisdiction.",
+  "facts": [
+   "Residents of a residential sector of Islamabad objected to WAPDA's construction of a grid station and high-voltage transmission lines next to their homes, fearing health hazards from electromagnetic fields. Their letter to the Supreme Court was treated as a human rights petition under Article 184(3)."
+  ],
   "issue": "Whether the right to life under Article 9 includes the right to a healthy environment, and whether the Court can intervene under Article 184(3) where the health risk is scientifically uncertain.",
   "law": "Articles 9, 14 and 184(3), Constitution of Pakistan 1973; the precautionary principle.",
-  "holding": "Yes. Life in Article 9 includes quality of life, dignity and a clean and healthy environment. Where scientific evidence of harm is inconclusive, the precautionary principle requires authorities to lean towards public safety.",
-  "order": "Order accordingly: an expert commission appointed to examine the project, and WAPDA directed to give public notice and hear objections before future projects of this kind."
+  "holding": [
+   "'Life' covers all facets of human existence and the amenities a person in a free country is entitled to enjoy with dignity. A person is entitled to protection of law from exposure to hazards such as electromagnetic fields from installations like grid stations; constitutional rights stand higher than rights at common law.",
+   "Because people living near such installations may suffer silently without knowing the risk, and many cannot complain through ignorance, poverty or disability, the Court can act under Article 184(3) at the instance of conscientious citizens.",
+   "Where the evidence on a health hazard is inconclusive, authorities should apply the precautionary principle and favour public safety and sustainable development. The Court appointed an expert commissioner to examine the plan and directed that future projects of this kind give public notice and hear objections before construction."
+  ],
+  "order": "Order accordingly: a commissioner appointed to study and report on the grid station plan; WAPDA directed to adopt public notice and hearing procedures for future grid stations and transmission lines.",
+  "case_no": "Human Rights Case No. 15-K of 1992",
+  "bench": "Nasim Hasan Shah, C.J., Saleem Akhtar and Manzoor Hussain Sial, JJ. (judgment by Saleem Akhtar, J.)",
+  "principle": "The right to 'life' under Article 9 is not mere existence; it includes the right to a clean and healthy environment and to live with dignity. Where science is uncertain about a serious health risk, the precautionary principle applies, and Article 184(3) can be invoked for the many citizens who cannot complain for themselves.",
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "The word `life' is very significant as it covers all facts of human existence."
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "Life includes all such amenities and facilities which a person born in a free country, is entitled to enjoy with dignity, legally and constitutionally."
+   }
+  ],
+  "precedents": [
+   "Rio Declaration on Environment and Development, 1992 (referred to)"
+  ]
  },
  {
   "case": "Mst. Ghazala v. The State and another",

@@ -59,14 +59,38 @@
    "sales tax notifications",
    "Rule 16(2)"
   ],
-  "facts": "Sales tax notifications changing tax rates and withdrawing exemptions were issued by the Revenue Division with the approval of the Secretary and the Adviser to the Prime Minister, without the Federal Cabinet's approval. Importers challenged them.",
+  "facts": [
+   "Sales tax notifications under the Sales Tax Act, 1990 altered rates and withdrew exemptions. They were issued by the Revenue Division with the approval of the Secretary and the Adviser to the Prime Minister on Finance, without the matter going to the Cabinet. The appellant importers challenged them; the High Court dismissed their petitions and they appealed."
+  ],
   "issue": "What is the Federal Government under Article 90 of the Constitution, and can the Prime Minister, a Minister or a Secretary alone exercise statutory powers given to the Federal Government?",
   "law": "Articles 90, 91, 97 and 99, Constitution of Pakistan 1973; Rules of Business 1973 (including Rule 16(2)); sections 3, 8, 13 and 71, Sales Tax Act 1990.",
   "holding": [
-   "The Federal Government means the Federal Cabinet, that is the Prime Minister and Federal Ministers acting collectively. The Prime Minister, a Minister or a Secretary cannot alone exercise powers vested in the Federal Government, especially in fiscal matters.",
-   "The Rules of Business are mandatory. Rule 16(2), which let the Prime Minister bypass the Cabinet, was struck down. Notifications issued without Cabinet approval were without lawful authority."
+   "Article 90 defines the Federal Government as the Prime Minister and Federal Ministers, i.e. the Cabinet; the President is Head of State and not part of it. The Prime Minister cannot by himself act as the Federal Government.",
+   "The Rules of Business are framed under Article 99 and are mandatory. Rule 16(2), which allowed the Prime Minister to bypass the Cabinet, is ultra vires. Fiscal decisions, including levying or exempting tax and discretionary spending, must be taken by the Cabinet.",
+   "Notifications issued without Cabinet approval were without lawful authority, and the impugned notifications could not stand."
   ],
-  "order": "Appeals allowed; impugned notifications declared invalid."
+  "order": "Appeals allowed; the impugned notifications declared to be without lawful authority, and Rule 16(2) of the Rules of Business 1973 struck down.",
+  "case_no": "Civil Appeals Nos. 1428 to 1436 of 2016",
+  "bench": "Mian Saqib Nisar, Iqbal Hameedur Rahman and Maqbool Baqar, JJ.",
+  "principle": "Under Article 90 the 'Federal Government' means the Prime Minister and Federal Ministers acting collectively as the Cabinet. A power that statute gives to the Federal Government, including on taxation, exemptions and spending, cannot be exercised by the Prime Minister, a Minister, an Adviser or a Secretary alone; the Rules of Business 1973 are mandatory.",
+  "arguments": [
+   "For the appellants: only the Federal Government, i.e. the Cabinet, could act under section 3 of the Act; the Adviser had no power to approve; Rule 16 of the Rules of Business requires tax proposals to go to the Cabinet.",
+   "For the Federation: the Federal Government includes the President with the Cabinet; tax exemptions are subordinate legislation allocated to the Revenue Division under the Rules of Business."
+  ],
+  "key_passages": [
+   {
+    "para": "54",
+    "text": "Article 90 states categorically what the Federal Government is; it consists of the Prime Minister and the Federal Ministers (i.e. the Cabinet) and not the President who is not mentioned therein..."
+   },
+   {
+    "para": "79",
+    "text": "...the constitutional definition of Federal Government under Article 90 is absolutely clear in its scope and ambit - it means the Prime Minister and the Federal Ministers, which, in turn, means the Cabinet."
+   }
+  ],
+  "precedents": [
+   "Watan Party v. Federation of Pakistan, PLD 2011 SC 997",
+   "Collector of Customs v. Sanghar Sugar Mills, PLD 2007 SC 517"
+  ]
  },
  {
   "case": "Muhammad Asif v. The State",
@@ -224,14 +248,33 @@
    "Article 10A",
    "fair trial"
   ],
-  "facts": "The petitioners were convicted of multiple murders, house trespass and robbery and sentenced to death. The case rested on circumstantial evidence: last-seen evidence and recoveries of a motorcycle, stolen property, blood-stained weapons and mobile phones.",
+  "facts": [
+   "The petitioners were convicted under sections 302(b), 392 and 452 PPC for the murder of five persons in a house, with robbery, and sentenced to death. There was no eye-witness; the case rested on last-seen evidence, recovery of a motorcycle, stolen articles and mobile phones, and bloodstained knives. The High Court dismissed their appeals and confirmed the death sentences, and they filed a jail petition."
+  ],
   "issue": "What is the High Court's duty when deciding a death reference, and was the circumstantial evidence enough to convict?",
   "law": "Sections 302(b), 392, 452 and 34 PPC; sections 374, 375, 376 and 423 CrPC; Articles 9, 10A and 14, Constitution.",
   "holding": [
-   "In a death reference under sections 374 to 376 CrPC, the High Court must independently reappraise the whole evidence, which it failed to do.",
-   "Circumstantial evidence must form a complete chain that excludes every hypothesis of innocence. Material improvements by witnesses, recovered property never identified beforehand and blood-stained weapons without forensic matching made the evidence insufficient. The gravity of the crime cannot override the right to a fair trial or the benefit of doubt."
+   "The High Court failed in its duty under sections 374 to 376 CrPC to reappraise all the evidence independently before confirming death sentences.",
+   "On reappraisal: the last-seen witness made material improvements; the recovered articles were never identified beforehand or shown to belong to the deceased; the knives had no forensic report matching the blood with any deceased; and medical evidence only shows how death occurred, not who caused it.",
+   "The gruesome nature of an offence may matter at sentencing but not when evaluating guilt. The courts below had filled the missing links with surmise, influenced by the heinous charges."
   ],
-  "order": "Convictions and death sentences set aside; petitioners acquitted."
+  "order": "Petition converted into appeal and allowed; the judgments of the courts below set aside and the petitioners acquitted and ordered released forthwith if not required in any other case.",
+  "case_no": "Jail Petition No. 147 of 2016",
+  "bench": "Manzoor Ahmad Malik, Mazhar Alam Khan Miankhel and Syed Mansoor Ali Shah, JJ. (judgment by Syed Mansoor Ali Shah, J.)",
+  "principle": "In a death reference the High Court must reappraise the whole evidence itself, not merely check the trial court's reasons. Circumstantial evidence must form an unbroken chain that excludes every hypothesis of innocence, and the heinous nature of a crime is irrelevant when deciding guilt: Article 10A guarantees a fair trial however grave the charge.",
+  "key_passages": [
+   {
+    "para": "10",
+    "text": "...the frightful nature of crime should not blur the eyes of justice..."
+   },
+   {
+    "para": "34",
+    "text": "The circumstantial evidence tendered by the prosecution is not found to be like a well-knit chain, one end of which can touch the dead body of the deceased persons and the other the neck of the petitioners."
+   }
+  ],
+  "precedents": [
+   "Article 10A, Constitution of Pakistan (fair trial)"
+  ]
  },
  {
   "case": "Mst. Sughra Begum and another v. Qaiser Pervez and others",

@@ -1,0 +1,2011 @@
+[
+ {
+  "case": "Ghulam Hussain v. The State",
+  "citation": "PLD 2020 SC 61",
+  "court": "Supreme Court of Pakistan",
+  "year": 2019,
+  "area": "Criminal law",
+  "judge": "Asif Saeed Khan Khosa, C.J.",
+  "case_no": "Criminal Appeals No. 95 and 96 of 2019, Civil Appeal No. 10-L of 2017 and Criminal Appeal No. 63 of 2013",
+  "bench": "Asif Saeed Khan Khosa, C.J., Mushir Alam, Manzoor Ahmad Malik, Sardar Tariq Masood, Ijaz ul Ahsan, Mazhar Alam Khan Miankhel and Syed Mansoor Ali Shah, JJ.",
+  "keywords": [
+   "definition of terrorism",
+   "section 6 ATA",
+   "personal enmity",
+   "design or purpose",
+   "nexus principle",
+   "larger bench",
+   "section 7 ATA"
+  ],
+  "principle": "An action is terrorism under section 6 of the Anti-Terrorism Act 1997 only if it falls within subsection (2) and its use or threat is designed to achieve an objective in clause (b), or made for a purpose in clause (c), of subsection (1). An offence, however brutal or shocking, committed in furtherance of personal enmity or private vendetta is not terrorism.",
+  "facts": [
+   "A seven-member Larger Bench was constituted because the Supreme Court's own decisions on the meaning of 'terrorism' under section 6 ATA had divided. Four matters were heard together. In Ghulam Hussain's appeal the appellant had been sentenced to death for killing two minors under section 302(b) PPC and also under section 7(a) ATA, and the High Court had confirmed. In Muhammad Azeem's appeal convictions under section 302(b) PPC and section 7(a) ATA had been upheld, with some death sentences reduced to life imprisonment.",
+   "In Tanvir's civil appeal the police had deleted section 7 ATA and the Anti-Terrorism Court had refused to treat the case as terrorism, but the High Court in writ jurisdiction ordered transfer to the Anti-Terrorism Court. A fourth appeal (Sikandar Hayat) involved a conviction under section 302(b)/149 PPC. Leave was granted to examine whether the ATA was attracted."
+  ],
+  "issue": "Whether a grave or gruesome offence that causes fear or insecurity in society is terrorism under section 6 ATA by reason of its effect, or whether the action must be accompanied by the design or purpose specified in section 6(1)(b) or (c).",
+  "law": "Sections 6, 7, 8, 12 and 23, Anti-Terrorism Act 1997; section 302(b) PPC; Suppression of Terrorist Activities (Special Courts) Act 1975.",
+  "arguments": [
+   "For the parties and all law officers except the Attorney-General: an act of terrorism is not to be confused with an ordinary crime committed out of personal enmity; only an action under section 6(2) committed with a design or purpose in section 6(1)(b) or (c) is terrorism.",
+   "Attorney-General (written submissions): under section 6(3) any section 6(2) action involving firearms or explosives may be registered as terrorism, but conviction requires proof at trial of the design or purpose under section 6(1)."
+  ],
+  "holding": [
+   "The Court traced the legislative history from the 1975 Act to the 2001 amendment. The original 'terrorist act' definition focused on the effect of an act (striking terror or creating fear); the amended definition of 'terrorism' shifted the focus to the design or purpose behind the act. Cases that had treated grave private crimes as terrorism because of their likely effect on society had not noticed this change and had moved away from the nexus principle laid down in Mehram Ali.",
+   "Mere gravity or brutality does not make an offence terrorism. Creating fear or insecurity is terrorism only where that is the motive itself, not where fear is a by-product of a private crime. Otherwise every serious offence would land in a Special Court and the ordinary courts would become substantially redundant.",
+   "The Court declared that the action must fall in section 6(2) and its use or threat must be designed to achieve an objective in section 6(1)(b) or made for a purpose in section 6(1)(c); actions taken in furtherance of personal enmity or private vendetta do not qualify as terrorism.",
+   "The Court recommended that Parliament adopt a more succinct definition focused on violence aimed at political, ideological or religious objectives, and remove from the Third Schedule offences having no nexus with terrorism."
+  ],
+  "key_passages": [
+   {
+    "para": "16",
+    "text": "any action constituting an offence, howsoever grave, shocking, brutal, gruesome or horrifying, does not qualify to be termed as terrorism if it is not committed with the design or purpose specified or mentioned in clauses (b) or (c) of subsection (1) of section 6"
+   },
+   {
+    "para": "16",
+    "text": "the actions specified in subsection (2) of section 6 of that Act do not qualify to be labeled or characterized as terrorism if such actions are taken in furtherance of personal enmity or private vendetta."
+   }
+  ],
+  "precedents": [
+   "Mehram Ali v. Federation of Pakistan (PLD 1998 SC 1445)",
+   "Jamat-i-Islami Pakistan v. Federation of Pakistan (PLD 2000 SC 111)",
+   "Ch. Bashir Ahmad v. Naveed Iqbal (PLD 2001 SC 521)",
+   "Mohabbat Ali v. State (2007 SCMR 142)",
+   "Bashir Ahmed v. M. Siddique (PLD 2009 SC 11)",
+   "Ahmad Jan v. Nasrullah (2012 SCMR 59)",
+   "Mumtaz Ali Khan Rajban v. Federation of Pakistan (PLD 2001 SC 169)"
+  ],
+  "order": "Legal position declared; the office was directed to fix the appeals before appropriate Benches for decision in terms of the declared law."
+ },
+ {
+  "case": "Kashif Ali v. Judge, Anti-Terrorism Court No. II, Lahore",
+  "citation": "PLD 2016 SC 951",
+  "court": "Supreme Court of Pakistan",
+  "year": 2016,
+  "area": "Criminal law",
+  "judge": "Amir Hani Muslim, J.",
+  "case_no": "Civil Petition No. 2067 of 2010",
+  "bench": "Anwar Zaheer Jamali, C.J., Mian Saqib Nisar, Amir Hani Muslim and Mushir Alam, JJ.",
+  "keywords": [
+   "section 23 ATA transfer",
+   "design section 6",
+   "election candidate murder",
+   "personal enmity terrorism",
+   "supplementary statement",
+   "Anti-Terrorism Court jurisdiction"
+  ],
+  "principle": "The word 'design' in section 6 ATA means a plan conceived in the mind for later execution. A pre-planned killing carried out in a setting where fear in society was an inevitable consequence falls within section 6 even if personal enmity also existed. A supplementary statement recorded more than a month after the FIR cannot be used to contradict it.",
+  "facts": [
+   "On the night before the 18 February 2008 polling day, a Provincial Assembly candidate and his companions were chased and fired upon near a water tank in Township, Lahore, after leaving his election office. Four persons died and five were injured. The FIR was registered under sections 302/324/34 PPC read with section 7 ATA.",
+   "On 22.03.2008 the complainant made a supplementary statement attributing the murder to political rivals over a property dispute and implicating respondent No. 2. The challan went to the Anti-Terrorism Court, which dismissed respondent No. 2's application under section 23 ATA for transfer. The Lahore High Court allowed his writ petition, relying on Bashir Ahmed (PLD 2009 SC 11) and Basharat Ali (PLD 2004 Lahore 199). The complainant sought leave."
+  ],
+  "issue": "Whether a murder motivated by personal enmity can fall within section 6 ATA where it was pre-planned and executed in circumstances designed to, or bound to, create fear or insecurity in society.",
+  "law": "Sections 6(1)(b), 6(2), 7 and 23, Anti-Terrorism Act 1997; sections 302, 324 and 34 PPC; section 173 CrPC.",
+  "arguments": [
+   "For the petitioner: the killing of a candidate on polling eve in a public place was planned to terrorise voters; the High Court relied on a leave-refusing order and on Basharat Ali, which had been overruled in Mirza Shaukat Baig (PLD 2005 SC 530).",
+   "For respondent No. 2: a design to kill differs from a design to create terror; cases of personal vendetta fall outside section 6 after the 1999 amendment; the place was deserted and the supplementary statement disclosed a property dispute."
+  ],
+  "holding": [
+   "Relying on a dictionary definition, the Court held that 'design' means a plan or scheme conceived in the mind and intended for subsequent execution, and that its use in section 6 widened the Act's scope. Jurisdiction is determined by looking at the FIR, the investigation material and the surrounding circumstances.",
+   "The FIR showed a pre-planned scheme to disrupt the electoral process: the assailants chased the vehicles and fired indiscriminately in a public place where supporters were present, and the crowd fled. The killing was a message to voters and its effect on them was foreseeable and inevitable. Personal enmity did not take the case outside section 6.",
+   "The supplementary statement, recorded after more than a month, had no legal value and could not contradict the FIR. Basharat Ali had been overruled in Mirza Shaukat Baig, which states the correct law. The Court added that no hard and fast rule can be laid down and that its observations were tentative for trial purposes."
+  ],
+  "key_passages": [
+   {
+    "para": "12",
+    "text": "it means a plan or scheme conceived in mind and, intended for subsequent execution."
+   },
+   {
+    "para": "17",
+    "text": "we cannot simply rule out from the ambit of Section 6 an individual's action which is implemented in a setting where a creation of feeling of fear in the society was an inevitable consequence of the said act."
+   }
+  ],
+  "precedents": [
+   "Mirza Shaukat Baig v. Shahid Jamil (PLD 2005 SC 530)",
+   "State v. Muhammad Shafiq (PLD 2003 SC 224)",
+   "Mehram Ali v. Federation of Pakistan (PLD 1998 SC 1445)",
+   "Syed Saeed Muhammad Shah v. The State (1993 SCMR 550)",
+   "Tahir Abbas v. The State (2003 SCMR 426)"
+  ],
+  "order": "Petition converted into appeal and allowed; High Court judgment set aside and the case transferred to the Anti-Terrorism Court with a direction to expedite the trial."
+ },
+ {
+  "case": "Waris Ali v. The State",
+  "citation": "2017 SCMR 1572",
+  "court": "Supreme Court of Pakistan",
+  "year": 2017,
+  "area": "Criminal law",
+  "judge": "Dost Muhammad Khan, J.",
+  "case_no": "Criminal Appeal No. 104 of 2010",
+  "bench": "Ejaz Afzal Khan, Dost Muhammad Khan and Maqbool Baqar, JJ.",
+  "keywords": [
+   "blood feud terrorism",
+   "section 7(a) ATA",
+   "mens rea terrorism",
+   "strict construction penal statute",
+   "qisas and diyat ATA",
+   "conversion to 302(b)"
+  ],
+  "principle": "Crimes committed out of personal vengeance or blood feud, however gruesome, are not terrorism under sections 6 and 7 ATA unless the object is to create fear or insecurity in society. A harsh penal statute must be narrowly construed, and wrongly applying the ATA also defeats the heirs' rights of qisas and diyat.",
+  "facts": [
+   "On 24.4.2001 in village Behroop Garh, District Gujranwala, four persons including an 8/9-year-old child were killed and eight others, including small children, injured by firearms. The FIR was registered under sections 302/324/452/436/148/149 PPC, and sections 6 and 7(a) ATA were added later.",
+   "On 25.4.2006 the Anti-Terrorism Court sentenced all six appellants to death under section 7(a) ATA, with further sentences under section 7(c) ATA and section 449 PPC. The Lahore High Court dismissed their appeals and confirmed the death sentences. Leave was granted."
+  ],
+  "issue": "Whether multiple murders committed to take revenge in a long-standing blood feud fall within the definition of terrorism under sections 6 and 7 ATA.",
+  "law": "Sections 2(x), 6, 7(a), 7(c) and 34 and Third Schedule, Anti-Terrorism Act 1997; sections 302, 324, 337-A, 337-E, 449 and 452 PPC; section 544-A CrPC; Articles 4, 175, 227, Constitution.",
+  "holding": [
+   "The Court noted infirmities: the FIR was lodged after more than two hours by a complainant who bypassed the injured witnesses, the injured were kept at the spot, and the complainant, the prime target of the motive, was unharmed.",
+   "In terrorism the mens rea is twofold: to commit the crime, and to create fear, insecurity and instability in society or destabilise the State. In crimes of personal vengeance the second element is missing. The gruesome manner of a crime or use of automatic weapons does not by itself make it terrorism; the Third Schedule makes such offences triable by the Special Court but does not require punishment under section 7.",
+   "Penal statutes, especially harsh ones, must be strictly construed in favour of the accused. Bringing private crimes within the ATA would deprive heirs of qisas and diyat and victims of arsh and daman, since fines under the Act go to the exchequer. Shahbaz Khan (PLD 2016 SC 1) and Kashif Ali (PLD 2016 SC 951) rested on different facts.",
+   "Here the parties had a long blood feud and the object was revenge, so no element of terrorism was involved. Given doubts about the prosecution case, the death sentences were reduced."
+  ],
+  "key_passages": [
+   {
+    "para": "11",
+    "text": "the crimes committed due to private revenge or to say traditional crimes, cannot be dragged into the fold of terrorism and terrorists activities."
+   },
+   {
+    "para": "12",
+    "text": "The mere fact that the crimes for personal motive are committed in a gruesome or detestable manner, by itself would not be sufficient to bring the acts within the meaning of terrorism or terrorist activities."
+   }
+  ],
+  "precedents": [
+   "The State v. Syed Qaim Ali Shah (1992 SCMR 2192)",
+   "Brig. (Retd.) F.B. Ali v. The State (PLD 1975 SC 506)",
+   "Shahbaz Khan alias Tippu v. Special Judge ATC (PLD 2016 SC 1) (distinguished)",
+   "Kashif Ali v. Judge ATC No. II, Lahore (PLD 2016 SC 951) (distinguished)"
+  ],
+  "order": "Appeal partly allowed; convictions under sections 6/7 ATA set aside and converted to section 302(b) PPC, death sentences reduced to life imprisonment; injury convictions converted to sections 324/337 PPC with fines converted to daman; sentences concurrent with benefit of section 382-B CrPC."
+ },
+ {
+  "case": "Ali Gohar v. Pervaiz Ahmed",
+  "citation": "PLD 2020 SC 427",
+  "court": "Supreme Court of Pakistan",
+  "year": 2020,
+  "area": "Criminal law",
+  "judge": "Yahya Afridi, J.",
+  "case_no": "Criminal Petition No. 230 of 2019",
+  "bench": "Mushir Alam, Mazhar Alam Khan Miankhel and Yahya Afridi, JJ.",
+  "keywords": [
+   "section 23 ATA transfer",
+   "cognizance by ATC",
+   "section 561-A CrPC",
+   "revision section 435 CrPC",
+   "tribal dispute terrorism",
+   "Ghulam Hussain applied"
+  ],
+  "principle": "An Anti-Terrorism Court takes 'cognizance of the case' for section 23 ATA when, on receiving the challan, it takes any step indicating that trial is to follow, and may then transfer the case to an ordinary court at any time before judgment. A transfer order is revisable by the High Court under section 435 CrPC, so section 561-A CrPC cannot be invoked. A triple murder arising from a tribal chiefdom dispute is not terrorism.",
+  "facts": [
+   "On 18.01.2018 the complainant reported that his father and two brothers were murdered in Mehar, District Dadu, by the petitioners at the instigation of persons connected with the Sardar of the Chandio tribe, the motive being the deceased's challenge to the Sardar's authority through a council of elders. The FIR was registered under sections 302/504/109/114/148/149 PPC read with sections 6 and 7 ATA.",
+   "After an earlier consent order of the Supreme Court remitting all pending matters to the ATC, the ATC supplied documents under section 265-C CrPC and, on 13.11.2018, held the offence was not terrorism and transferred the case under section 23 ATA. On 21.02.2019 the Sindh High Court, on a section 561-A CrPC application by the complainant, set the order aside, holding the killings sent a message to the Chandio community. The accused sought leave."
+  ],
+  "issue": "Whether the High Court could interfere under section 561-A CrPC; whether the ATC had taken cognizance so as to transfer the case under section 23 ATA; and whether a tribal dispute killing is terrorism under section 6 ATA.",
+  "law": "Sections 6, 7, 13, 19, 23 and 25, Anti-Terrorism Act 1997; sections 190, 265-C, 435, 439 and 561-A CrPC; section 302 PPC; Articles 4 and 199, Constitution.",
+  "arguments": [
+   "For the petitioners (supported by the Prosecutor General Sindh): section 561-A was unavailable; the High Court misapplied section 6 as explained in recent precedent; the accused had a right under Article 4 to trial under the ordinary law.",
+   "For the complainant: the case was political or ideological terrorism; the ATC had not taken cognizance and could not transfer; the jurisdiction question should await evidence."
+  ],
+  "holding": [
+   "Section 25 ATA gives an appeal only against a final judgment. A section 23 transfer order is passed in 'proceedings' before a judicially inferior criminal court and the ATA does not bar revision, so revision under section 435 CrPC was available. Inherent jurisdiction under section 561-A, being curative, could not be used as a substitute; no conversion was sought.",
+   "Cognizance is not the start of trial. The ATC had received the challan, summoned the accused, supplied documents under section 265-C and heard the parties, which showed conscious application of mind to proceed. The transfer was therefore not premature.",
+   "Applying Ghulam Hussain (PLD 2020 SC 61), the crime, though shocking and brutal, arose from a private rivalry over tribal chiefdom between families related by marriage, and fell outside section 6. The High Court misapplied the law. Once the ATC had sufficient material, there was no reason to defer the question until evidence was recorded."
+  ],
+  "key_passages": [
+   {
+    "para": "33",
+    "text": "The words \"cognizance of the case\" employed in section 23 of the Act simply means, when the ATC on receipt of the challan takes any step indicative of proceeding with the trial."
+   },
+   {
+    "para": "14",
+    "text": "the inherent jurisdiction of the High Court under section 561-A. Cr.P.C. is curative in nature and would only be available, if no other remedy provided under Cr.P.C is attracted in a given case."
+   }
+  ],
+  "precedents": [
+   "Ghulam Hussain v. The State (PLD 2020 SC 61)",
+   "Haq Nawaz v. The State (2000 SCMR 785)",
+   "Muhammad Farooq v. Ahmed Nawaz Jagirani (PLD 2016 SC 55)",
+   "Shahnaz Begum v. Judges of the High Court of Sindh and Balochistan (PLD 1971 SC 677)",
+   "The State v. Naeemullah Khan (2001 SCMR 1461)",
+   "Muhammad Jawad Hamid v. Mian Muhammad Nawaz Sharif (PLD 2018 Lahore 836)"
+  ],
+  "order": "Petition converted into appeal and allowed; High Court judgment set aside and the ATC's transfer order of 13.11.2018 restored."
+ },
+ {
+  "case": "Province of Punjab v. Muhammad Rafique",
+  "citation": "PLD 2018 SC 178",
+  "court": "Supreme Court of Pakistan",
+  "year": 2018,
+  "area": "Criminal law",
+  "judge": "Sardar Tariq Masood, J.",
+  "case_no": "Civil Appeals Nos. 955 and 956 of 2014",
+  "bench": "Mian Saqib Nisar, C.J., Sardar Tariq Masood and Faisal Arab, JJ.",
+  "keywords": [
+   "land dispute terrorism",
+   "section 23 ATA",
+   "JIT report evidence",
+   "leave refusing order precedent",
+   "penal statute favour accused",
+   "section 7 ATA"
+  ],
+  "principle": "A crime arising from a private land dispute, without a design to create terror or insecurity in the public, is not triable by an Anti-Terrorism Court; jurisdiction is decided on the FIR, the investigation material and the surrounding circumstances. A Joint Investigation Team report is opinion, akin to a section 173 CrPC report, and not evidence. Leave-refusing orders are not binding declarations of law.",
+  "facts": [
+   "During a civil dispute over a plot, a local commission visited the site on the complainant's contempt application. The complainant's wife was shot in the legs by five accused and later died. The FIR, first under sections 324/427/147 PPC, alleged that 26 persons fired indiscriminately to create fear; section 302 PPC and section 7 ATA were later added.",
+   "On 23.11.2012 the ATC, Rawalpindi allowed the accused's section 23 ATA application and transferred the case. The Lahore High Court dismissed the writ petitions of the State and the complainant on 16.04.2014. Leave was granted to consider whether the courts had ignored the JIT report and the surrounding circumstances."
+  ],
+  "issue": "Whether an occurrence arising from a land dispute, with alleged indiscriminate firing in the presence of a court-appointed commission, was terrorism triable by an Anti-Terrorism Court.",
+  "law": "Sections 6, 7 and 23, Anti-Terrorism Act 1997; sections 147, 302, 324 and 427 PPC; sections 173 and 342 CrPC; Article 4(1), Constitution.",
+  "arguments": [
+   "For the appellants: 26 persons fired indiscriminately to frustrate the administration of justice and created fear in society; personal motive does not exclude section 7.",
+   "For the respondents: there was a land dispute; no empties were recovered and no one else was hurt; the JIT report is inadmissible; the trial before the Sessions Court was nearly over."
+  ],
+  "holding": [
+   "Terrorism requires a mens rea to overawe the State or terrorise society; crimes of personal revenge cannot be dragged into terrorism. Courts must assess the manner, time and place of the incident and the material collected, case by case.",
+   "The leave-refusing orders cited were not conclusive declarations of law, and the decisions relied on by the appellants involved killings with no personal motive or a clear terrorising effect, unlike this case.",
+   "The occurrence was triggered by the contempt application in the civil suit. The allegation of indiscriminate firing by 26 persons was unsupported: no empties were recovered, no one else was hurt, and no bullet hit the plot walls. The bailiff and police guards were not obstructed or fired upon.",
+   "The JIT report is at most a section 173 CrPC report, inadmissible in evidence. Under Article 4(1), a person triable under the ordinary law cannot be subjected to a special law not clearly applicable, and a penal statute must be construed in the accused's favour. Since the ordinary court had recorded all evidence, a de novo trial would prejudice both sides."
+  ],
+  "key_passages": [
+   {
+    "para": "13",
+    "text": "the said report is an opinion of the members of JIT, and it can be considered, at the most as a report under Section 173 Cr.P.C."
+   },
+   {
+    "para": "14",
+    "text": "If any person is triable under the ordinary penal law then treating him. under special law, not clearly applicable to him, would be a violation of the command of the Constitution."
+   }
+  ],
+  "precedents": [
+   "Mehram Ali v. Federation of Pakistan (PLD 1998 SC 1445)",
+   "Kashif Ali v. Judge ATC No. II, Lahore (PLD 2016 SC 951)",
+   "Syed Saeed Muhammad Shah v. The State (1993 SCMR 550)",
+   "Cantonment Board, Rawalpindi v. Lt. Col. (Retd.) Allah Dad Khan (2015 SCMR 832)",
+   "Muhammad Mushtaq v. Muhammad Ashiq (PLD 2002 SC 841) (distinguished)",
+   "Shahbaz Khan alias Tippu v. Special Judge ATC No. 3, Lahore (PLD 2016 SC 1) (distinguished)"
+  ],
+  "order": "Appeals dismissed; the transfer of the case to the ordinary court upheld."
+ },
+ {
+  "case": "Shahbaz Khan alias Tippu v. Special Judge, Anti-Terrorism Court No. 3, Lahore",
+  "citation": "PLD 2016 SC 1",
+  "court": "Supreme Court of Pakistan",
+  "year": 2016,
+  "area": "Criminal law",
+  "judge": "Umar Ata Bandial, J.",
+  "case_no": "Civil Appeal No. 69 of 2015",
+  "bench": "Anwar Zaheer Jamali, C.J., Mushir Alam and Umar Ata Bandial, JJ.",
+  "keywords": [
+   "ATC jurisdiction",
+   "natural and inevitable consequences",
+   "indiscriminate firing public street",
+   "hired gunmen",
+   "section 23 ATA double jeopardy",
+   "motive in FIR"
+  ],
+  "principle": "ATC jurisdiction is determined tentatively from the police report and investigation material, not mechanically from the motive stated in the FIR. The design required by section 6(1)(b) ATA may be inferred from overt acts, the manner of the crime and surrounding circumstances, an accused being deemed to intend the natural and inevitable consequences of his acts. Transfer under section 23 ATA does not cause a retrial.",
+  "facts": [
+   "On 25.3.2014 in Harbanspura, Lahore, during a dispute over possession of a family house, two named gunmen and four unknown armed men accompanying the accused party opened indiscriminate fire after reconciliation talks broke down. Four members of the complainant party and one member of the accused party were killed at different spots on a public residential street, and two were injured. The FIR was registered under sections 302/324/148/149 PPC read with section 7 ATA.",
+   "On 2.7.2014 the ATC returned the case to the Sessions Court for ordinary trial, relying on the private motive. On 28.8.2014 the Lahore High Court, in writ jurisdiction, reversed this. Leave was granted on whether the High Court could interfere and whether it followed Bashir Ahmed (PLD 2009 SC 11) and Ahmed Jan (2012 SCMR 59)."
+  ],
+  "issue": "Whether ATC jurisdiction is decided solely by the private motive stated in the FIR or also by the overt acts and surrounding circumstances, and whether the design under section 6(1)(b) ATA can be inferred from the natural consequences of the acts.",
+  "law": "Sections 6(1)(a)-(b), 6(2)(a)-(b), 7, 12 and 23, Anti-Terrorism Act 1997; sections 148, 149, 302 and 324 PPC; section 173 CrPC; Article 13, Constitution.",
+  "arguments": [
+   "For the appellants: the occurrence was triggered by a civil dispute, both sides suffered losses, and fear in society was only a by-product (Bashir Ahmed); deciding jurisdiction after evidence would expose them to double jeopardy.",
+   "For the complainant and State: five unarmed persons were killed by hired gunmen firing randomly in a public street in sight and hearing of residents, which naturally instilled fear."
+  ],
+  "holding": [
+   "The Court identified three ingredients: an action under section 6(2), committed with design or mens rea, having the impact of intimidation or fear in the public. Here the killings were spread over a public street lined with houses, the firing was random (even killing a member of the accused side), the gunmen had no personal motive, and the occurrence took place within the sight and hearing of residents.",
+   "Bashir Ahmed and Mehram Ali require a design but do not confine the court to the motive in the FIR. Intention cannot be proved directly and is gathered from overt acts and their consequences. Where wanton acts lead to horrendous consequences, the FIR motive merely indicates the background; the family dispute was only the spark.",
+   "The High Court was justified in looking at the overt acts and circumstances. Under section 23 ATA a transferee court proceeds as if it had taken cognizance, so trial resumes from the stage of transfer and no double jeopardy arises."
+  ],
+  "key_passages": [
+   {
+    "para": "13",
+    "text": "When wanton overt acts committed by an accused lead to horrendous consequences then the motive given in the FIR merely indicates the background."
+   },
+   {
+    "para": "14",
+    "text": "the motive of a domestic family property dispute is merely the spark that triggered the occurrence, or, metaphorically, the fire."
+   }
+  ],
+  "precedents": [
+   "Mehram Ali v. Federation of Pakistan (PLD 1998 SC 1445)",
+   "Bashir Ahmed v. Muhammad Siddique (PLD 2009 SC 11)",
+   "Ahmed Jan v. Nasrullah (2012 SCMR 59)",
+   "Muhammad Mushtaq v. Muhammad Ashiq (PLD 2002 SC 841)",
+   "State v. Ataullah Khan Mangal (PLD 1967 SC 78)",
+   "Zahid Imran v. The State (PLD 2006 SC 109)"
+  ],
+  "order": "Appeal dismissed; the High Court's order for trial by the Anti-Terrorism Court upheld."
+ },
+ {
+  "case": "Farzand Ali v. Khuda Bakhsh",
+  "citation": "PLD 2015 SC 187",
+  "court": "Supreme Court of Pakistan",
+  "year": 2015,
+  "area": "Civil and property law",
+  "judge": "Mian Saqib Nisar, J.",
+  "case_no": "Civil Appeal No. 261-L of 2014",
+  "bench": "Mian Saqib Nisar, Ijaz Ahmad Chaudhry, JJ.",
+  "keywords": [
+   "agreement to sell",
+   "Article 79 Qanun-e-Shahadat",
+   "two attesting witnesses",
+   "scribe not attesting witness",
+   "unsigned agreement",
+   "consensus ad idem",
+   "specific performance discretion"
+  ],
+  "principle": "An agreement to sell immovable property falls under Article 17(2) of the Qanun-e-Shahadat Order 1984 and, when its execution is denied, must be proved by examining two attesting witnesses under Article 79; a scribe is no substitute. An agreement not signed by the vendee lacks consensus ad idem and is not enforceable, and an admission by a co-defendant does not bind another defendant.",
+  "facts": [
+   "The vendors owned 54 kanals 1 marla in Lahore Cantt. The respondent sued them for specific performance of an agreement dated 7-6-1988. While that suit was pending, the appellants sued the vendors and the respondent on a rival agreement dated 18-6-1988, on which only Rs.30,000 of Rs.2,60,000 had been paid. The vendors compromised with the respondent; a consent decree was passed on 22-2-1990 and a sale deed was registered in his favour.",
+   "After a remand under section 12(2) CPC the suits were consolidated. The trial court dismissed the respondent's suit and, while upholding the appellants' agreement, refused them specific performance and awarded double the earnest money. The appellate court decreed the appellants' suit. After an earlier remand by the Supreme Court, the High Court allowed the respondent's revision and dismissed the appellants' suit, leading to this appeal."
+  ],
+  "issue": "Whether the appellants proved a valid and enforceable agreement to sell, given that they had not signed it and examined only one attesting witness, and whether they were entitled to specific performance in preference to the respondent.",
+  "law": "Articles 17(2), 79 and 140, Qanun-e-Shahadat Order 1984; section 22, Specific Relief Act 1877; section 12(2) CPC; Article 185(2)(d), Constitution.",
+  "arguments": [
+   "For the appellants: the vendors admitted the agreement in their written statement so it needed no proof; the scribe and one attesting witness were enough; an unsigned agreement acted upon is valid (Jamal Jute Baling); the respondent's sale deed was hit by lis pendens."
+  ],
+  "holding": [
+   "Specific performance is discretionary under section 22. This was in substance a contest between two rival vendees, and the appellants' conduct weighed against them: they did not show readiness and willingness, withdrew their impleadment application in the respondent's suit, sought no injunction and never tendered the balance.",
+   "An agreement to sell is a contract, not a deed poll; the absence of the vendees' signatures meant there was no consensus ad idem, following Mst. Gulshan Hamid v. Kh. Abdul Rehman. The vendors' admission did not help because the respondent had denied the agreement and an admission by one co-defendant does not bind another. Jamal Jute Baling was distinguished as the agreement had neither been accepted by the real contestant nor acted upon.",
+   "Because execution was denied and an issue framed, Article 79 required two attesting witnesses. The scribe was not an attesting witness and the second attesting witness was never produced without explanation, which was fatal under Hafiz Tassaduq Hussain. Lis pendens could only operate if the appellants succeeded on their own case, which they did not."
+  ],
+  "key_passages": [
+   {
+    "para": "10",
+    "text": "a scribe of an agreement to sell immovable property is not a substitute for an attesting witness, and does not legally qualify to be so, therefore, his evidence may have a supportive value, but is neither in line with the mandate of law nor does it meet the test of Article 79 ibid."
+   },
+   {
+    "para": "9",
+    "text": "an agreement to sell immovable property is not a \"deed poll\", unlike e.g. a power of attorney which is only executed by the principal and the agents execution is neither required nor expedient."
+   }
+  ],
+  "precedents": [
+   "Hafiz Tassaduq Hussain v. Muhammad Din (PLD 2011 SC 241)",
+   "Mst. Gulshan Hamid v. Kh. Abdul Rehman (2010 SCMR 334)",
+   "Liaqat Ali Khan v. Falak Sher (PLD 2014 SC 506)",
+   "Mst. Mehmooda Begum v. Syed Hassan Sajjad (PLD 2010 SC 952)",
+   "Shah Muhammad v. Dulla (2000 SCMR 1588)",
+   "Messrs Jamal Jute Baling & Co. v. Messrs M. Sarkies & Sons (PLD 1971 SC 784) (distinguished)"
+  ],
+  "order": "Appeal dismissed; High Court judgment dismissing the appellants' suit for specific performance upheld."
+ },
+ {
+  "case": "Sheikh Muhammad Muneer v. Mst. Feezan",
+  "citation": "PLD 2021 SC 538",
+  "court": "Supreme Court of Pakistan",
+  "year": 2021,
+  "area": "Civil and property law",
+  "judge": "Qazi Faez Isa, J.",
+  "case_no": "Civil Petition No. 962 of 2016",
+  "bench": "Qazi Faez Isa, Yahya Afridi, JJ.",
+  "keywords": [
+   "scribe as attesting witness",
+   "Article 79",
+   "Article 17(2)(a)",
+   "Article 80 witness cannot be found",
+   "agreement to sell denied",
+   "financial or future obligations"
+  ],
+  "principle": "A scribe is an attesting witness only if the document names him as such. Where execution of an agreement creating financial or future obligations is denied, it must be proved by at least two attesting witnesses under Articles 17(2)(a) and 79 of the Qanun-e-Shahadat Order 1984; a party who says a witness cannot be found must prove that under Article 80.",
+  "facts": [
+   "On 8 March 1999 the petitioner sued for specific performance of an agreement dated 3 August 1998 to buy the respondent's house for Rs.350,000, of which Rs.150,000 was said to have been paid. The agreement named three witnesses: the respondent's husband Muhammad Ali, Allah Ditta and Muhammad Nawaz. The respondent denied executing it.",
+   "The petitioner did not produce the husband, fearing he would deny attestation, said Allah Ditta could not be found, and examined Muhammad Nawaz (PW-8) and the scribe (PW-7). The trial court, appellate court and High Court dismissed the suit for want of two attesting witnesses, and the petitioner sought leave to appeal."
+  ],
+  "issue": "Whether a scribe not named as a witness in the agreement can count as the second attesting witness for the purposes of Article 79 of the Qanun-e-Shahadat Order 1984.",
+  "law": "Articles 17, 35, 70, 79 and 80, Qanun-e-Shahadat Order 1984; section 3, Transfer of Property Act 1882; Verse 282, Surah Al-Baqarah.",
+  "arguments": [
+   "For the petitioner: reading Article 79 with the definition of 'attested' in section 3 of the Transfer of Property Act, a scribe can be an attesting witness, so the testimony of PW-7 and PW-8 satisfied Article 79."
+  ],
+  "holding": [
+   "Once execution was denied, Article 79 had to be complied with. A scribe may be an attesting witness only where the agreement itself nominates him as such; here three other persons were named, so treating the scribe as a witness would contradict the document. Following Hafiz Tassaduq Hussain, the scribe's evidence can only corroborate. No permission was sought to lead secondary evidence, so oral evidence against the document's contents was barred by Articles 70 and 35.",
+   "The agreement concerned financial and future obligations and so attracted Article 17(2)(a), which, read with Verse 282 of Al-Baqarah, requires two men or one man and two women. Only one attesting witness was examined.",
+   "A witness's relationship to a party does not stop him being a witness; an unwilling witness can be summoned through the court. The burden of showing that Allah Ditta had died or could not be found lay on the petitioner under Article 80 and was not discharged by mere assertion. The Court also noted the Quranic recognition of a woman's right to own property and contract independently."
+  ],
+  "key_passages": [
+   {
+    "para": "5",
+    "text": "A scribe may be an attesting witness provided the agreement itself mentions/nominates him as such."
+   },
+   {
+    "para": "15",
+    "text": "Simply alleging that a witness cannot be found did not assuage the burden to locate and produce him."
+   },
+   {
+    "para": "13",
+    "text": "An attesting witness remains a witness irrespective of his or her relationship to the parties to an agreement. If a witness does not agree to testify he/she can be summoned through the court."
+   }
+  ],
+  "precedents": [
+   "Hafiz Tassaduq Hussain v. Muhammad Din (PLD 2011 SC 241)",
+   "Nazir Ahmed v. Muzaffar Hussain (2008 SCMR 1639)",
+   "Maqsood Ahmad v. Salman Ali (PLD 2003 SC 31)",
+   "Fawad Ishaq v. Mehreen Mansoor (PLD 2020 SC 269)"
+  ],
+  "order": "Leave to appeal declined and petition dismissed; dismissal of the suit for specific performance maintained."
+ },
+ {
+  "case": "Hafiz Tassaduq Hussain v. Muhammad Din",
+  "citation": "PLD 2011 SC 241",
+  "court": "Supreme Court of Pakistan",
+  "year": 2011,
+  "area": "Civil and property law",
+  "judge": "Mian Saqib Nisar, J.",
+  "case_no": "Civil Appeal No. 1-L of 2009",
+  "bench": "M. A. Shahid Siddiqui, Mian Saqib Nisar, JJ.",
+  "keywords": [
+   "agreement to sell future obligation",
+   "Article 17(2)(a)",
+   "Article 79 mandatory",
+   "scribe not attesting witness",
+   "animo attestandi",
+   "document admitted without objection"
+  ],
+  "principle": "An agreement to sell immovable property is an instrument pertaining to future obligations under Article 17(2)(a) of the Qanun-e-Shahadat Order 1984 and must be attested by two witnesses; under Article 79 it cannot be used in evidence until two attesting witnesses are examined. A scribe counts only if he signed as an attesting witness, and absence of objection when the document is tendered does not cure non-compliance.",
+  "facts": [
+   "The appellant's suit for specific performance of an agreement to sell dated 17-2-1986 was dismissed by the trial court on 12-10-2000, as the evidence was not confidence-inspiring and the two marginal witnesses had not been examined. Only the scribe and one marginal witness testified; the second marginal witness, the vendor's son, was not produced. The appeal and civil revision failed.",
+   "Leave was granted to consider whether a scribe can assume the role of an attesting witness and whether one marginal witness suffices in light of Abdul Wali Khan v. Muhammad Saleh (1998 SCMR 760)."
+  ],
+  "issue": "Whether an agreement to sell immovable property requires attestation under Article 17(2)(a) and proof by two attesting witnesses under Article 79, and whether the scribe can stand in for an attesting witness.",
+  "law": "Articles 17(2)(a) and 79, Qanun-e-Shahadat Order 1984; section 54, Transfer of Property Act 1882; sections 68 and 134, Evidence Act 1872.",
+  "arguments": [
+   "For the appellant: the scribe was present at execution and was in effect a marginal witness; the vendor's son could not safely be produced; the document was received without objection, amounting to waiver; and an agreement to sell is outside Article 17."
+  ],
+  "holding": [
+   "The concurrent findings that the scribe and the single marginal witness were not credible were not shown to involve misreading, which alone justified dismissal. On the law, an agreement to sell is a written instrument and, being a contract to be performed in future under section 54 TPA, pertains to future obligations; it falls within Article 17(2)(a).",
+   "Article 17(2)(a) goes both to the validity of the instrument and, read with Article 79, to its proof. Article 79's negative words 'shall not be used as evidence' make it mandatory; omission to call the required attesting witnesses is fatal to admissibility.",
+   "Attestation requires signing with intent to attest. A scribe who signs only as writer may corroborate but cannot substitute for marginal witnesses. The agreement had only been marked, not exhibited, and the no-objection rule cannot override Article 79. Fear that a witness may turn hostile does not excuse compliance. Abdul Wali related to a pre-1984 document and was not relevant."
+  ],
+  "key_passages": [
+   {
+    "para": "8",
+    "text": "The provisions of this Article are most uncompromising, so long as there is an attesting witness alive capable of giving evidence and subject to the process of the Court, no document which is required by law to be attested can be used in evidence until such witness has been called"
+   },
+   {
+    "para": "10",
+    "text": "a scribe of a document can only be a competent witness in terms of Articles 17 and 79 of the Qanun-eShahadat Order, 1984 if he has fixed his signature as an attesting witness of the document and not otherwise"
+   }
+  ],
+  "precedents": [
+   "Nazir Ahmad v. M. Muzaffar Hussain (2008 SCMR 1639)",
+   "Abdul Wali Khan v. Muhammad Saleh (1998 SCMR 760) (distinguished)",
+   "Qasim Ali v. Khadim Hussain (PLD 2005 Lahore 654)",
+   "Maqsood Ali Khan v. M. Tehseen Khan (2003 YLR 1866)"
+  ],
+  "order": "Appeal dismissed; no order as to costs."
+ },
+ {
+  "case": "Farid Bakhsh v. Jind Wadda",
+  "citation": "2015 SCMR 1044",
+  "court": "Supreme Court of Pakistan",
+  "year": 2015,
+  "area": "Civil and property law",
+  "judge": "Ejaz Afzal Khan, J.",
+  "case_no": "Civil Appeal No. 1797 of 2005",
+  "bench": "Ejaz Afzal Khan, Umar Ata Bandial, JJ.",
+  "keywords": [
+   "Article 79 substantive not procedural",
+   "two attesting witnesses at least",
+   "Article 129(g) adverse presumption",
+   "scribe corroboration only",
+   "agreement to sell",
+   "revisional jurisdiction"
+  ],
+  "principle": "Article 79 of the Qanun-e-Shahadat Order 1984 is mandatory and substantive: an agreement to sell involving a financial obligation cannot be used as evidence unless at least two attesting witnesses, if alive and capable, are called. Failure to call the second witness without plausible explanation raises an adverse presumption under Article 129(g), and a scribe's testimony is only corroborative.",
+  "facts": [
+   "On 22-4-1988 the appellant sued the heirs of Muhammad alias Bhoori for specific performance of an agreement dated 28-11-1986, claiming the deceased had agreed to sell him 99 kanals for Rs.90,000, received the full price and handed over possession; the deceased in fact owned only 48 kanals 6 marlas. The deceased, a diabetic, had been living with the appellant and died issueless; the land was mutated in favour of the heirs, who denied the agreement.",
+   "The Civil Judge dismissed the suit on 12-2-1990; the Additional District Judge, Rajanpur decreed it on 3-9-1991. On 26-9-2005 the Lahore High Court, Multan Bench allowed the heirs' revision and restored the trial court's decree. The appellant came in appeal."
+  ],
+  "issue": "Whether an agreement to sell proved through one attesting witness and the scribe satisfies Article 79, and whether the High Court could interfere in revision with the first appellate court's findings.",
+  "law": "Articles 17, 79 and 129(g), Qanun-e-Shahadat Order 1984; Registration Act 1908; section 115 CPC.",
+  "arguments": [
+   "For the appellant: the document was proved by preponderant evidence, the scribe supported the attesting witness, non-examination of the second witness was a procedural lapse, the document was admitted without objection, and the High Court could not reverse the final court of fact in revision.",
+   "For the respondents: the agreement was not proved under Article 79, and if the full price had been paid nothing prevented registration; the story was devised to grab the deceased's property."
+  ],
+  "holding": [
+   "The Court doubted the transaction: if the whole price was paid and possession delivered, no reason was shown why the sale was not registered. Only one of two attesting witnesses was examined.",
+   "The words 'shall not be used as evidence' and 'two attesting witnesses at least' make two witnesses a bare minimum; reading the Article as procedural or equating the scribe with an attesting witness would reduce its re-enactment to a farce. Nazir Ahmed v. Muhammad Rafiq (1993 CLC 257) was per incuriam. Scribe and witness sign in different capacities and states of mind.",
+   "The no-objection argument failed because the cross-examining counsel cannot foresee that the second witness will not be called. The appellant's own admission about the executant's illness at the time bound him. The appellate court had ignored material evidence and law, so revisional interference was proper."
+  ],
+  "key_passages": [
+   {
+    "para": "8",
+    "text": "Construing the requirement of the Article as being procedural rather than substantive and equating the testimony of a Scribe with that of an attesting witness would not only defeat the letter and spirit of the Article but reduce the whole exercise of re-enacting it to a farce."
+   },
+   {
+    "para": "11",
+    "text": "the counsel cross- examining the witness producing and exhibiting the document, cannot foresee or anticipate that the other attesting witness is not going to be called."
+   }
+  ],
+  "precedents": [
+   "Hafiz Tassaduq Hussain v. Muhammad Din (PLD 2011 SC 241)",
+   "Nazir Ahmed v. Muhammad Rafiq (1993 CLC 257) (held per incuriam)",
+   "Dil Murad v. Akbar Shah (1986 SCMR 306) (distinguished)",
+   "Shamshad Ali Shah v. Syed Hassan Shah (PLD 1964 SC 143)",
+   "Rehmat Ali v. Mst. Karam Bibi (2006 SCMR 940)"
+  ],
+  "order": "Appeal dismissed with no order as to costs; High Court judgment restoring the trial court's dismissal of the suit upheld."
+ },
+ {
+  "case": "Mst. Shahnaz Akhtar v. Syed Ehsan Ur Rehman",
+  "citation": "2022 SCMR 1398",
+  "court": "Supreme Court of Pakistan",
+  "year": 2022,
+  "area": "Civil and property law",
+  "judge": "Muhammad Ali Mazhar, J.",
+  "case_no": "Civil Petition No. 1077 of 2018",
+  "bench": "Sajjad Ali Shah, Muhammad Ali Mazhar, JJ.",
+  "keywords": [
+   "irrevocable power of attorney",
+   "section 202 Contract Act",
+   "attorney sale to relative",
+   "surrender of rights",
+   "registered power of attorney presumption",
+   "Article 95 Qanun-e-Shahadat",
+   "delay laches"
+  ],
+  "principle": "A registered power of attorney carries a presumption of genuineness and, where execution is admitted, needs no attesting witnesses under Article 79. Where an irrevocable power of attorney given for consideration confers an express power to sell and the attorney has funded the property, it may amount in substance to a surrender of rights, so the rule requiring the principal's special permission for a sale to the attorney's relative does not apply.",
+  "facts": [
+   "The plaintiff, a retired KESC Superintending Engineer, was accepted by CDA in 1993 for a residential plot in Sector I-16, Islamabad. He executed an irrevocable general power of attorney, registered on 28-3-1996, in favour of petitioner No.1, his maternal cousin, who transferred the plot to her brother, petitioner No.2, on 9-11-1997; it was later transferred three more times to third parties.",
+   "In 2009 the plaintiff sued for declaration, cancellation and injunction, alleging fraud and that the power of sale had been inserted later. The petitioners said they had bought his right for Rs.100,000 and paid all CDA dues. The trial court dismissed the suit on 14-12-2013; the Additional District Judge decreed it on 23-2-2015 and the Islamabad High Court dismissed the revision on 21-12-2017."
+  ],
+  "issue": "Whether an irrevocable general power of attorney executed for consideration and containing an express power of sale could be repudiated by the principal 12 years after the attorney sold the property to her brother without his separate permission.",
+  "law": "Articles 79, 95, 117 and 129, Qanun-e-Shahadat Order 1984; sections 32 and 33, Registration Act 1908; section 2, Power of Attorney Act 1882; section 202, Contract Act 1872.",
+  "holding": [
+   "Under Article 117 the plaintiff bore the burden. Clause 12 of the admitted deed expressly conferred power to sell. He sued nearly 12 years after the transfer with no explanation, never revoked the deed, and showed no payment or refund of the attorney's outlays to CDA. The appellate court wrongly doubted the deed because one stamp paper bore a different issue date and blanks were filled by hand; it was duly registered and signed on every page.",
+   "A registered document carries a presumption of truth; Article 95 and section 33(4) of the Registration Act support the registered power of attorney, and since execution was admitted no attesting witness was required under the Article 79 proviso.",
+   "The Court accepted the rule in Fida Muhammad, Muhammad Taj and Naila Kausar that an attorney dealing with property for himself or close relatives needs the principal's informed consent. But in pith and substance this deed, protected by section 202 and coupled with the attorney's funding of the plot and her nomination in the application form, amounted to a surrender of rights, and third-party interests had arisen."
+  ],
+  "key_passages": [
+   {
+    "para": "7",
+    "text": "The documentary evidence, particularly for a registered document, enfolds a presumption of truth and genuineness and such presumption of truth is attached to the registered power of attorney"
+   },
+   {
+    "para": "11",
+    "text": "neither the principal ever cancelled or revoked the power of attorney , nor denied to have executed the wide-ranging power of attorney which indenture in its pith and substance was tantamount to a sort of a surrender of rights and release in favour of the attorney ."
+   }
+  ],
+  "precedents": [
+   "Fida Muhammad v. Pir Muhammad Khan (PLD 1985 SC 341)",
+   "Muhammad Taj v. Arshad Mehmood (2009 SCMR 114)",
+   "Mst. Naila Kausar v. Sardar Muhammad Bakhsh (2016 SCMR 1781)",
+   "Muhammad Ashraf v. Muhammad Malik (PLJ 2008 SC 368)",
+   "Mst. Shumal Begum v. Mst. Gulzar Begum (1994 SCMR 818)",
+   "Nisar Ahmad v. Naveed-ud-Din (2004 SCMR 619)"
+  ],
+  "order": "Petition converted into appeal and allowed; appellate and High Court judgments set aside and the trial court's dismissal of the suit restored."
+ },
+ {
+  "case": "Muhammad Humayun v. Shafqat Ali Nisar",
+  "citation": "2026 SCMR 1332",
+  "court": "Supreme Court of Pakistan",
+  "year": 2026,
+  "area": "Civil and property law",
+  "judge": "Shahid Bilal Hassan, J.",
+  "case_no": "C.P.L.A. Nos. 1035 and 1104 of 2022",
+  "bench": "Yahya Afridi, C.J., Shahid Bilal Hassan, J.",
+  "keywords": [
+   "marginal witnesses not produced",
+   "Articles 17 and 79",
+   "Article 129(g) adverse presumption",
+   "power of attorney financial obligation",
+   "specific performance discretionary",
+   "concurrent findings set aside"
+  ],
+  "principle": "Where execution of an agreement to sell is denied, it must be proved through its attesting witnesses under Articles 17 and 79 of the Qanun-e-Shahadat Order 1984 unless their absence is satisfactorily explained; unexplained non-production renders the document unproved, raises an adverse presumption under Article 129(g) and defeats specific performance, even after concurrent decrees.",
+  "facts": [
+   "The respondent-plaintiff claimed that Mst. Taj Bibi agreed on 22-9-2000 to sell him Plot No. 1060, Sector E-12/3, Islamabad for Rs.600,000, fully paid, and executed three general powers of attorney the same day because the plot was then not transferable. He sued for specific performance, possession and injunction on 21-3-2005.",
+   "The petitioners said the agreement was forged and that the plot had passed through a lawful chain: Shahid Mehmood Kiani bought it from Taj Bibi on 19-5-2004, and CDA transferred it to defendant No.5 on 8-6-2004. The trial court decreed the suit on 30-1-2013, the appeal was dismissed on 15-5-2015 and the Islamabad High Court dismissed the revision on 26-1-2022."
+  ],
+  "issue": "Whether an agreement to sell whose execution was denied could found a decree for specific performance when none of its marginal witnesses was produced and no explanation was given.",
+  "law": "Articles 17(2)(a), 79 and 129(g), Qanun-e-Shahadat Order 1984; Specific Relief Act 1877.",
+  "arguments": [
+   "For the petitioners: the agreement was not proved under Articles 17 and 79 as its marginal witnesses were neither produced nor accounted for.",
+   "For the respondent: the agreement was proved by oral and documentary evidence, the courts below concurrently found it genuine, the full price was paid and he was always ready and willing."
+  ],
+  "holding": [
+   "A decree for specific performance first requires the contract to be proved in accordance with law. Rafaqat Ali v. Mst. Jamshed Bibi and Ainuddin v. Abdullah make production of attesting witnesses mandatory. Execution was specifically denied, yet no marginal witness was produced and no reason given, which struck at the root of the claim, as in Hajyani Bar Bibi.",
+   "The agreement and the powers of attorney were instruments creating financial obligations over immovable property within Article 17(2)(a), as held in Maqsood Ahmad v. Salman Ali. Specific performance is in any case discretionary.",
+   "An adverse presumption arose under Article 129(g) that the witnesses would not have supported the plaintiff, and third-party rights had been created through a CDA-recognised transfer. The courts below failed to apply the mandatory evidentiary rules."
+  ],
+  "key_passages": [
+   {
+    "para": "6",
+    "text": "The first and foremost requirement for granting a decree for specific performance is that the contract itself must be proved in accordance with law."
+   },
+   {
+    "para": "10",
+    "text": "adverse presumption as per Article 129(g) of Qanun-e-Shahadat Order, 1984 would arise against the respondent No.1/plaintiff that had he produced the marginal witnesses, they would not have supported his stance."
+   }
+  ],
+  "precedents": [
+   "Rafaqat Ali v. Mst. Jamshed Bibi (2007 SCMR 1076)",
+   "Ainuddin v. Abdullah (2019 SCMR 880)",
+   "Mst. Hajyani Bar Bibi v. Mrs. Rehana Afzal Ali Khan (PLD 2014 SC 794)",
+   "Maqsood Ahmad v. Salman Ali (PLD 2003 SC 31)",
+   "Liaqat Ali Khan v. Falak Sher (PLD 2014 SC 506)",
+   "Hafiz Tassaduq Hussain v. Muhammad Din (PLD 2011 SC 241)"
+  ],
+  "order": "Petition converted into appeal and allowed; judgments of the trial court, appellate court and Islamabad High Court set aside and the suit dismissed, parties to bear their own costs."
+ },
+ {
+  "case": "Kh. Muhammad Fazil v. Mumtaz Munnawar Khan Niazi",
+  "citation": "2024 SCMR 1059",
+  "court": "Supreme Court of Pakistan",
+  "year": 2023,
+  "judge": "Muhammad Ali Mazhar, J.",
+  "case_no": "Civil Petition No. 2351 of 2019",
+  "bench": "Muhammad Ali Mazhar, Yahya Afridi and Sayyed Muhammad Mazahar Ali, JJ.",
+  "keywords": [
+   "deficient court fee",
+   "section 148 CPC",
+   "section 149 CPC",
+   "conditional order",
+   "functus officio",
+   "Order VII Rule 13 fresh plaint"
+  ],
+  "principle": "Where a court allows time under section 149 CPC to make good deficient court fee with a rider that the plaint shall be deemed rejected on default, non-compliance results in automatic rejection and the court becomes functus officio; it cannot later enlarge time under section 148 CPC on its own motion. Such conditional orders are deprecated, and rejection for non-payment of court fee does not bar a fresh plaint within limitation under Order VII Rule 13 CPC.",
+  "facts": [
+   "The petitioner filed a suit for declaration on 25.07.2007. The defendant applied under Order VII Rule 11 CPC for rejection of the plaint for non-payment of the requisite court fee. On 27.04.2010 the trial court ordered the petitioner to pay court fee of Rs.7500 by the next date, failing which the plaint would be deemed rejected, and fixed the case for 13.05.2010.",
+   "On 13.05.2010, with the fee unpaid and no request made, the trial court granted a 'last opportunity' without fixing any time and settled issues. The Revisional Court on 11.02.2011 set that order aside and rejected the plaint; the Lahore High Court, Multan Bench dismissed the writ petition on 10.04.2019. The petitioner sought leave to appeal."
+  ],
+  "issue": "Whether a trial court, having made a conditional order deeming the plaint rejected on non-payment of court fee, could on its own motion enlarge the time after the deadline had passed.",
+  "law": "Sections 148 and 149, Order VII Rules 11 and 13, Code of Civil Procedure 1908; sections 4 and 6, Court Fees Act 1870.",
+  "arguments": [
+   "For the petitioner: the court retained power under section 148 CPC to enlarge time; illness prevented contact with counsel, and the fee was deposited on 24.05.2010 after the extension.",
+   "For the respondent: no application for extension was ever made; the conditional order had attained finality; the petitioner could still file a fresh suit under Order VII Rule 13 CPC subject to limitation."
+  ],
+  "holding": [
+   "Section 149 CPC is an exception to sections 4 and 6 of the Court Fees Act and allows time to pay deficient fee at any stage on plausible reasons, while section 148 governs enlargement of a period fixed by the court. Discretion under section 148 must be exercised judiciously, not arbitrarily or capriciously.",
+   "The order of 27.04.2010 carried a deeming clause; once the fee was not paid by 13.05.2010 the plaint stood rejected and the court was functus officio, following Muhammad Wahid v. Nasrullah and Shujat Ali v. Muhammad Riasat. The extension was granted without any oral or written request or cause shown, and without a time frame, in a 'slipshod manner'.",
+   "By passing a conditional order the court surrendered its own section 148 jurisdiction; such orders are against the spirit of the Code and should be deprecated. The proper course is to take up the matter when the period expires and, on a request showing sufficient cause, consider enlargement.",
+   "Because the plaint was rejected for non-payment of court fee and not for limitation or on merits, the petitioner could have presented a fresh plaint within limitation under Order VII Rule 13 CPC rather than litigating up to the Supreme Court."
+  ],
+  "key_passages": [
+   {
+    "para": "13",
+    "text": "The practice and tendency of passing such conditional orders must be deprecated"
+   },
+   {
+    "para": "13",
+    "text": "once a conditional order is passed, the Court fastens its own hands and gives up the jurisdiction so conferred under Section 148, CPC and virtually becomes functus officio."
+   }
+  ],
+  "precedents": [
+   "Sardar Muhammad Kazim Ziauddin Durrani v. Sardar Muhammad Asim Fakhuruddin Durrani, 2001 SCMR 148",
+   "Siddique Khan v. Abdul Shakur Khan, PLD 1984 SC 289",
+   "Muhammad Wahid v. Nasrullah, 2016 SCMR 179",
+   "Shujat Ali v. Muhammad Riasat, PLD 2006 SC 140",
+   "Abdul Hamid v. Dilawar Hussain, 2007 SCMR 945",
+   "Muhammad Ali v. Province of Punjab, 2009 SCMR 1079"
+  ],
+  "order": "Petition dismissed and leave refused; concurrent findings of the Revisional Court and High Court maintained.",
+  "area": "Civil and property law"
+ },
+ {
+  "case": "Ch. Riaz Ahmed Khan v. Muhammad Anwar Khan",
+  "citation": "PLD 2003 SC 484",
+  "court": "Supreme Court of Pakistan",
+  "year": 2003,
+  "judge": "Abdul Hameed Dogar, J.",
+  "case_no": "Civil Petition No. 464 of 2002",
+  "bench": "Syed Deedar Hussain Shah and Abdul Hameed Dogar, JJ.",
+  "keywords": [
+   "res judicata",
+   "section 11 CPC",
+   "successive suits",
+   "rejection of plaint",
+   "Order VII Rule 11",
+   "same parties same property"
+  ],
+  "principle": "A party who has repeatedly failed in litigation over the same property against the same defendants cannot reopen the matter by a fresh suit that reframes the share or basis of claim; where the matter directly and substantially in issue has already been adjudicated, the suit is barred by section 11 CPC and the plaint may be rejected under Order VII Rule 11 CPC.",
+  "facts": [
+   "In 1981 the petitioner's father sued for a declaration that he owned a one-third share in 104 kanals 5 marlas in Mauza Chakwal by inheritance. The suit was dismissed on 20.11.1988, the appeal on 21.2.1993 and the civil revision on 9.12.1998; the Supreme Court refused leave on 25.2.1999. A parallel suit by the petitioner claiming the same land by adverse possession also failed at every level, and the Revenue hierarchy, upheld by the High Court, ordered his ejectment as a tenant-at-will.",
+   "In 1999 the petitioner filed a third suit claiming a two-thirds share on the basis of inheritance and purchases and challenging old revenue entries and mutations. The trial court rejected the plaint under Order VII Rule 11 CPC as barred by res judicata on 30.5.2001, and the Lahore High Court, Rawalpindi Bench dismissed the regular first appeal on 6.2.2002."
+  ],
+  "issue": "Whether a fresh suit claiming a different share in the same property against the same parties, after earlier suits had failed, was barred by res judicata and liable to rejection under Order VII Rule 11 CPC.",
+  "law": "Section 11 and Order VII Rule 11, Code of Civil Procedure 1908; sections 5(10) and 38, Punjab Tenancy Act 1952.",
+  "arguments": [
+   "For the petitioner: the new suit was based on a different claim, a two-thirds share in his own right under sale-deeds from co-sharers, whereas his father had sought only a one-third share, so the matter was never in issue earlier."
+  ],
+  "holding": [
+   "The petitioner and his father had filed successive suits since 1981 claiming ownership of the same property against the same respondents and had failed. The parties and the property were the same in all suits, and the present suit was a third round of litigation.",
+   "The petitioner had in addition been declared a tenant of the respondents by the Revenue hierarchy, and those orders had attained finality after the High Court upheld them.",
+   "The matter directly and substantially in issue in the earlier suits and in the present suit was the same, so the suit was hit by section 11 CPC and barred by law; the plaint was rightly rejected. The authorities cited for the petitioner turned on different facts."
+  ],
+  "key_passages": [
+   {
+    "para": "13",
+    "text": "the instant litigation was third in number and the petitioner having failed to succeed in the earlier rounds attempted to succeed through the third round of litigation, thus rightly rejected the plaint under Order VII, Rule 11, C.P.C."
+   },
+   {
+    "para": "15",
+    "text": "the matter directly or substantially in issue in the subsequent suits as well as in the instant suit was the same and thus clearly hit by the provisions of section 11 of the C.P.C. And was barred by law."
+   }
+  ],
+  "order": "Petition dismissed and leave to appeal refused; judgment of the High Court maintained.",
+  "area": "Civil and property law"
+ },
+ {
+  "case": "Amanul Mulk v. Mian Ghafoor ur Rehman",
+  "citation": "1997 SCMR 1796",
+  "court": "Supreme Court of Pakistan",
+  "year": 1997,
+  "judge": "Muhammad Bashir Khan Jehangiri, J.",
+  "case_no": "Civil Petition arising from C.R. No. 110 of 1996",
+  "bench": "Fazal Ilahi Khan and Muhammad Bashir Khan Jehangiri, JJ.",
+  "keywords": [
+   "constructive res judicata",
+   "Explanation IV section 11 CPC",
+   "redemption of mortgage",
+   "gift deed",
+   "grounds of attack and defence"
+  ],
+  "principle": "Constructive res judicata under Explanation IV to section 11 CPC requires parties to bring their whole case before the court; a ground of attack or defence that was available but not raised in a former suit is deemed to have been raised and decided, and cannot found a second suit.",
+  "facts": [
+   "The property had been mortgaged in 1918 and sub-mortgaged in 1920 to Islahuddin, predecessor of the defendants. In 1974 Mian Anwar-ud-Din purchased the equity of redemption by registered sale-deed. Islahuddin's daughter, Mst. Sherin Sultan, claimed the property under a registered gift of 12.5.1972 from her father.",
+   "An earlier suit by Anwar-ud-Din, to which the petitioner Amanul Mulk was also a party, challenged the gift as made during marz-ul-maut; it was dismissed and the gift upheld, and the dismissal was maintained in appeal and, on 14.1.1987, in revision. The petitioner then sued for possession by redemption. The trial and appellate courts held the suit barred by res judicata, and the Peshawar High Court dismissed his civil revision on 22.1.1996 on the ground of constructive res judicata."
+  ],
+  "issue": "Whether a suit for possession by redemption, founded on title, was barred by constructive res judicata where the title to the same property had been adjudicated in an earlier suit between substantially the same parties.",
+  "law": "Section 11 and Explanation IV, Code of Civil Procedure 1908.",
+  "arguments": [
+   "For the petitioner: the causes of action and claims in the two suits differed, the parties did not litigate under the same title, and the mortgagor-mortgagee relationship was never decided."
+  ],
+  "holding": [
+   "Constructive res judicata, embodied in Explanation IV to section 11 CPC, is an essential part of the doctrine and makes it fully effective. Parties cannot reserve grounds available to them for a second suit; by legal fiction such grounds are treated as heard and decided.",
+   "The petitioner knew of the earlier adjudication upholding the gift to Mst. Sherin Sultan, yet made no reference to it during his suit. The parties in both suits were substantially the same.",
+   "Although the relief now claimed was redemption, it was founded on the petitioner's title, and title had already been adjudicated in favour of Mst. Sherin Sultan. There was no reason to interfere with the concurrent findings of the three courts below."
+  ],
+  "key_passages": [
+   {
+    "para": "6",
+    "text": "By force of this doctrine, the parties have to bring their whole case to the Court and cannot reserve for the purpose of a second suit grounds available to them in support of their case."
+   }
+  ],
+  "order": "Petition for leave to appeal dismissed; concurrent findings of the courts below maintained.",
+  "area": "Civil and property law"
+ },
+ {
+  "case": "Zakirullah v. Muhammad Rehman",
+  "citation": "2025 SCMR 430",
+  "court": "Supreme Court of Pakistan",
+  "year": 2024,
+  "judge": "Mazhar Alam Khan Miankhel, J.",
+  "case_no": "C.P.L.A. No. 159-P of 2014",
+  "bench": "Sardar Tariq Masood and Mazhar Alam Khan Miankhel, JJ.",
+  "keywords": [
+   "suit for partition",
+   "res judicata",
+   "Order II Rule 2 CPC",
+   "rejection of plaint",
+   "declaratory suit",
+   "joint property"
+  ],
+  "principle": "The right to partition one's share in joint property is an independent right. A suit for partition is not barred by res judicata or by Order II Rule 2 CPC merely because an earlier declaratory suit about the same property, not decided on merits, was dismissed or rejected, and its plaint cannot be rejected under Order VII Rule 11 CPC on that ground.",
+  "facts": [
+   "The petitioners sued for possession through partition of their share in joint property. The trial court rejected the plaint under Order VII Rule 11 CPC as barred by res judicata, because an earlier suit between the same parties regarding the same property had been dismissed. That earlier suit was a declaratory suit under section 42 of the Specific Relief Act 1877 challenging a registered deed of 23.04.1980 and mutation No. 499 attested on 26.05.1980, and it was not decided on merits.",
+   "The appellate court upheld the rejection, and the Peshawar High Court dismissed the civil revision on 18.11.2013. On 08.08.2024 the Supreme Court issued notice on whether dismissal or rejection of the earlier declaratory suit barred a later partition suit."
+  ],
+  "issue": "Whether the dismissal or rejection of an earlier declaratory suit about the same property bars a subsequent suit for partition of joint property under res judicata or Order II Rule 2 CPC.",
+  "law": "Section 11, Order II Rule 2 and Order VII Rule 11, Code of Civil Procedure 1908; section 42, Specific Relief Act 1877.",
+  "arguments": [
+   "For the petitioners: the earlier suit was for declaration against a deed and mutation and was not decided on merits; the present suit is simply for partition, as the two plaints show.",
+   "For the respondents: the suit was also barred by Order II Rule 2 CPC because partition should have been claimed in the earlier round."
+  ],
+  "holding": [
+   "The earlier suit was for declaration under section 42 of the Specific Relief Act and was admittedly not decided on merits; that would not bar the later suit for partition.",
+   "The right of partition is an independent right and a partition suit cannot be treated as barred by res judicata because of a previous suit, even one about the same property.",
+   "The Order II Rule 2 argument rested on a misconception of law, since the right of partition cannot be connected with any previous suit and cannot be declared barred under Order VII Rule 11 CPC."
+  ],
+  "key_passages": [
+   {
+    "para": "2",
+    "text": "The right of partition is an independent right and cannot be connected with any previous suit even with regard to the same property and cannot be declared as barred by Rule 11 of Order VII C.P.C."
+   }
+  ],
+  "order": "Petition converted into appeal and allowed; judgments and decrees of all three courts below set aside and the suit deemed pending before the trial court to proceed from the stage of rejection, with parties free to raise legal objections.",
+  "area": "Civil and property law"
+ },
+ {
+  "case": "Mst. Ghulam Bibi v. Sarsa Khan",
+  "citation": "PLD 1985 SC 345",
+  "court": "Supreme Court of Pakistan",
+  "year": 1985,
+  "judge": "Muhammad Afzal Zullah, J.",
+  "case_no": "Civil Appeal No. 21 of 1985",
+  "bench": "Muhammad Afzal Zullah, Muhammad Haleem and Shafi-ur-Rehman, JJ.",
+  "keywords": [
+   "amendment of plaint",
+   "Order VI Rule 17 CPC",
+   "at any stage of the proceedings",
+   "declaration to specific performance",
+   "delay in amendment",
+   "costs of amendment"
+  ],
+  "principle": "Amendment of pleadings under Order VI Rule 17 CPC is to be allowed liberally at any stage, including appeal up to the Supreme Court, so long as the cause of action and the nature of the suit are not changed; once the court finds an amendment necessary to determine the real question in controversy it is bound to allow it. Delay, expiry of limitation, higher court fee or change of forum are not by themselves grounds to refuse, and prejudice to the other side is met by costs.",
+  "facts": [
+   "Under an exchange agreement of 23.1.1969 the appellants' predecessor took 197 kanals in District Vehari in exchange for land in District Sargodha, paying Rs.40,000 of an equalising amount of Rs.48,000. Possession was exchanged but the other party died before mutation, and his heirs refused the exchange. The appellants' predecessor sued for a declaration of ownership and injunction. An issue on maintainability in that form was decided for him and the suit was decreed.",
+   "On the respondents' appeal the District Court held that the unregistered exchange conveyed no title and the proper suit was for specific performance, and dismissed the suit as not maintainable in its present form. In second appeal the Lahore High Court refused an application to amend the plaint into one for specific performance as belated, negligent and not bona fide, and dismissed the appeal on 13.6.1984. Leave was granted on whether the amendment should have been allowed."
+  ],
+  "issue": "Whether the plaintiffs should have been allowed at the second appeal stage to amend a suit for declaration of ownership into a suit for specific performance of the exchange contract.",
+  "law": "Order VI Rule 17 and Order II Rule 2, Code of Civil Procedure 1908.",
+  "arguments": [
+   "For the appellants: the amendment would change only the form of relief on the same facts, with an offer to pay the Rs.8,000 balance; amendment may be allowed at any stage including appeal.",
+   "For the respondents: amendment should not be allowed at a belated stage, particularly where it would make the suit time-barred."
+  ],
+  "holding": [
+   "Delay alone, expiry of limitation, increase in court fee or change of jurisdiction is not a ground to refuse amendment. The appellants were not negligent or mala fide: the maintainability issue had been decided in their favour at trial and it was the respondents who appealed.",
+   "'At any stage of the proceedings' includes the appellate stage up to the Supreme Court. Rule 17 has two parts: discretion to allow, and a duty to allow once the amendment is found necessary to determine the real question, always subject to the condition that the cause of action is not changed.",
+   "Here the bundle of facts constituting the cause of action would not materially change; only the heading and prayer would shift from declaration to specific performance. Where the cause of action is unchanged, limitation becomes a matter of form. Procedural rules exist to advance justice, and loss to the opposite party should be compensated by costs.",
+   "Refusing a genuine amendment could also expose the plaintiff to the bar of Order II Rule 2 CPC, which is a further reason for liberal leave."
+  ],
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "once the Court decides that the amendment is necessary for the said purpose of determining the real question, the Court is required by law to not only to allow an application made by a party in that behalf but is also bound to direct the amendment"
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "the rules of procedure are meant to advance justice and to preserve rights of litigants and they are not meant to entrap them into blind corner so as to frustrate the purpose of law and justice."
+   }
+  ],
+  "precedents": [
+   "Karamat Ali v. Muhammad Yunus Haji, PLD 1963 SC 191",
+   "Ahmad Din v. Muhammad Shafi, PLD 1971 SC 762",
+   "Syed Akhlaque Hussain v. WAPDA, 1977 SCMR 284",
+   "Dino Manekji Chinoy v. Muhammad Matin, PLD 1984 SC 1",
+   "National Shipping Corporation v. A.R. Muhammad Siddik, 1974 SCMR 131",
+   "Imtiaz Ahmad v. Ghulam Ali, PLD 1963 SC 382",
+   "Ghulam Nabi v. Sardar Nazir Ahmad, 1985 SCMR 824"
+  ],
+  "order": "Appeal allowed; High Court judgment set aside; amendment of plaint allowed subject to Rs.2,000 costs; case remanded to the trial court, with defendants allowed to amend their written statement if they ask; no order as to costs of the appeal.",
+  "area": "Civil and property law"
+ },
+ {
+  "case": "Mst. Sughran Bibi v. The State",
+  "citation": "PLD 2018 SC 595",
+  "court": "Supreme Court of Pakistan",
+  "year": 2018,
+  "area": "Criminal law",
+  "judge": "Asif Saeed Khan Khosa, A.C.J.",
+  "case_no": "Human Rights Case No.10842-P of 2018",
+  "bench": "Asif Saeed Khan Khosa, A.C.J., Mushir Alam, Maqbool Baqar, Manzoor Ahmad Malik, Sardar Tariq Masood, Mazhar Alam Khan Miankhel and Sajjad Ali Shah, JJ.",
+  "keywords": [
+   "second FIR",
+   "counter version",
+   "section 154 CrPC",
+   "section 161 CrPC",
+   "multiple FIRs same occurrence",
+   "arrest of nominated accused"
+  ],
+  "principle": "Only one FIR is to be registered for an incident involving a cognizable offence. Every later version of the same incident is recorded under section 161 CrPC in the same case, the investigating officer must probe all versions, and a person is not to be arrested merely because he is named in an FIR or a version.",
+  "facts": [
+   "On 21.03.2008 Mohsin Ali was killed by the police, and FIR No. 177 was lodged the same day at Police Station Shahdara Town, Lahore by a police sub-inspector under sections 324, 353 and 186 PPC read with section 34 PPC and section 13 of the Pakistan Arms Ordinance, alleging that the deceased and others had attacked a police party which fired back in self-defence. A challan was submitted after investigation.",
+   "On 12.01.2010 the deceased's mother filed a private complaint alleging a staged encounter and cold-blooded murder; an Additional Sessions Judge summoned 16 accused on 19.05.2010 and framed a charge on 18.06.2015, but the trial made no progress. She then petitioned the Supreme Court under Article 184(3) for a direction to register a separate FIR on her version. Because earlier Supreme Court judgments on multiple FIRs conflicted, a seven-member bench heard the matter."
+  ],
+  "issue": "Whether a separate FIR can be registered for every new version of the same incident when an FIR about the cognizable offence is already registered, and if not, how such a version is to be recorded and investigated.",
+  "law": "Sections 54, 154, 156, 157, 161, 169, 170, 173 and 202 CrPC; Rules 24.1, 25.1, 25.2 and 26.1 of the Police Rules, 1934; Article 184(3) of the Constitution.",
+  "arguments": [
+   "For the petitioner (in person): her son was murdered in a staged encounter, inquiries had found the police guilty, and justice required a separate FIR on her version and the arrest of the accused.",
+   "Attorney-General: the CrPC and Police Rules contemplate only one FIR per incident, with fresh versions recorded under section 161 CrPC; the amicus curiae argued there is no statutory bar to multiple FIRs where different versions disclose different offences against different accused."
+  ],
+  "holding": [
+   "An FIR under section 154 CrPC is only the first information to the police that a cognizable offence has been committed. The informant's account of how, by whom and why the offence was committed is only his version and is not to be accepted by the investigating officer as the whole truth.",
+   "Once an FIR is registered a criminal case comes into existence and keeps the same number until final decision. Any number of versions may be recorded under section 161 CrPC in that case, but no separate FIR is to be recorded for a new version. Under Rule 25.2(3) the investigating officer must find the truth, examine all versions and not commit himself prematurely for or against anyone.",
+   "A suspect is not to be arrested straightaway merely because he is nominated in the FIR or another version; unless the situation warrants, arrest is deferred until material prima facie supports the allegations. The section 173 report must rest on the facts actually discovered, irrespective of any party's version.",
+   "As an FIR already existed, a challan had been submitted and the petitioner's private complaint was under trial, a further FIR on her version was not legally warranted."
+  ],
+  "key_passages": [
+   {
+    "para": "27",
+    "text": "No separate FIR is to be recorded for any new version of the same incident brought to the notice of the investigating officer during the investigation of the case."
+   },
+   {
+    "para": "27",
+    "text": "Upon registration of an FIR a criminal \"case\" comes into existence and that case is to be assigned a number and such case carries the same number till the final decision of the matter."
+   }
+  ],
+  "precedents": [
+   "Jamshed Ahmad v. Muhammad Akram Khan (1975 SCMR 149)",
+   "Kaura v. The State (1983 SCMR 436)",
+   "Wajid Ali Khan Durani v. Government of Sindh (2001 SCMR 1556)",
+   "Mst. Anwar Begum v. Station House Officer, Police Station Kalri West, Karachi (PLD 2005 SC 297)",
+   "Ali Muhammad v. Syed Bibi (PLD 2016 SC 484)"
+  ],
+  "order": "Petition dismissed; legal position on registration of FIRs and new versions declared (recorded outcome: order accordingly)."
+ },
+ {
+  "case": "Model Customs Collectorate, Islamabad v. Aamir Mumtaz Qureshi",
+  "citation": "2022 SCMR 1861",
+  "court": "Supreme Court of Pakistan",
+  "year": 2022,
+  "area": "Criminal law",
+  "judge": "Sardar Tariq Masood, J.",
+  "case_no": "Criminal Petition No.209 of 2018",
+  "bench": "Amin-ud-Din Khan, Sardar Tariq Masood and Mazhar Alam Khan Miankhel, JJ.",
+  "keywords": [
+   "section 265-K CrPC",
+   "section 249-A CrPC",
+   "no probability of conviction",
+   "premature acquittal",
+   "double presumption of innocence",
+   "foreign currency smuggling"
+  ],
+  "principle": "An accused may be acquitted under section 249-A or 265-K CrPC only where there is no probability of conviction; if even a remote probability exists, the court must record evidence and decide on merits. Such intermediary acquittals do not carry the sanctity of an acquittal after full trial, and the double presumption of innocence does not attach to them.",
+  "facts": [
+   "The respondent, a Hajj tour operator, was apprehended at Benazir Bhutto International Airport, Islamabad while taking about 400,000 Saudi Riyals to Saudi Arabia, and FIR No.49/2016 was registered on 29.07.2016 under sections 2(s), 156(1), 8, 70 and 157 of the Customs Act, 1969 read with section 8 of the Foreign Exchange Regulation Act, 1947. Recovery from his possession was not denied.",
+   "On 28.04.2017 the Special Court (Customs, Taxation & Anti-Smuggling) acquitted him under section 265-K CrPC, and on 07.12.2017 the Islamabad High Court upheld the acquittal. The department sought leave to appeal, with an application for condonation of delay."
+  ],
+  "issue": "Whether the trial court could acquit the respondent under section 265-K CrPC without recording evidence when the material on record connected him with the offence.",
+  "law": "Sections 249-A, 265-K, 342, 340(2) and 561-A CrPC; Customs Act, 1969; section 8, Foreign Exchange Regulation Act, 1947.",
+  "arguments": [
+   "For the respondent: he had himself declared the currency, had applied to the State Bank for permission, and as a Hajj tour operator committed no offence.",
+   "For the petitioner department: the acquittal was patently illegal as the currency was recovered from him while leaving the country without permission."
+  ],
+  "holding": [
+   "Section 249-A allows a Magistrate to acquit where the charge is groundless or there is no probability of conviction; section 265-K allows the trial court to acquit where there is no probability of conviction. Applications may be made at any stage, but if there is even a slight probability of conviction the court must record evidence and decide on merits.",
+   "The respondent's pleas failed on the record: an application to the State Bank was not permission, and his claim of ignorance of the limit contradicted his claim to have applied. There was sufficient material connecting him with the crime, and the trial court acquitted him in a slipshod manner.",
+   "Acquittals at intermediary stages under sections 249-A or 265-K do not carry the sanctity of acquittals after full trial, so the principles governing concurrent findings of acquittal and the double presumption of innocence do not apply to them. The delay in filing was condoned because the orders were patently illegal."
+  ],
+  "key_passages": [
+   {
+    "para": "8",
+    "text": "If there is remote probability of conviction then of course courts are not empowered to invoke the said provisions i.e. 249-A and 265-K Cr.P.C."
+   },
+   {
+    "para": "9",
+    "text": "In appeal or revision proceedings, the order of acquittal of the accused under section 249-A or section 265-K of the Cr.P.C. would not have the same sanctity as orders of acquittal on merits."
+   }
+  ],
+  "precedents": [
+   "The State v. Raja Abdul Rehman (2005 SCMR 1544)",
+   "Bashir Ahmad v. Zafar ul Islam (PLD 2004 SC 298)",
+   "The State through Collector Customs and Excise, Quetta v. Azam Malik (PLD 2005 SC 686)",
+   "Muhammad Sharif v. The State (PLD 1999 SC 1063)",
+   "Ghulam Farooq Tarar v. Rizwan Ahmad (2008 SCMR 383)"
+  ],
+  "order": "Delay condoned; petition converted into appeal and allowed; orders of the trial court and High Court set aside and case remanded to the trial court to record evidence and decide on merits."
+ },
+ {
+  "case": "The State v. Raja Abdul Rehman",
+  "citation": "2005 SCMR 1544",
+  "court": "Supreme Court of Pakistan",
+  "year": 2005,
+  "area": "Criminal law",
+  "judge": "Saiyed Saeed Ashhad, J.",
+  "case_no": "Criminal Appeal No.227 of 1997",
+  "bench": "Sardar Muhammad Raza Khan, Muhammad Nawaz Abbasi and Saiyed Saeed Ashhad, JJ.",
+  "keywords": [
+   "section 249-A CrPC",
+   "repeated acquittal application",
+   "stage of application",
+   "acquittal after prosecution evidence",
+   "sanctity of acquittal",
+   "narcotics"
+  ],
+  "principle": "An application under section 249-A CrPC may be made at any stage, but the facts and stage of the case must be considered, and where the prosecution evidence is complete the case should ordinarily be decided on merits. Once an earlier 249-A application is dismissed on merits and attains finality, a repeated application is not maintainable.",
+  "facts": [
+   "On 11.03.1991 excise officials raided a compound in Landhi Industrial Area, Karachi and recovered a large quantity of charas from two men packing it. The respondent, later found to be connected with the plot, was joined as an accused and obtained pre-arrest bail; a challan was filed under Articles 3/4 of the Prohibition (Enforcement of Hadd) Order, 1979.",
+   "His first 249-A application was dismissed on 02.10.1993 and a second on 30.04.1994, the Magistrate holding that the evidence could be assessed only at the conclusion of trial; that order was not appealed. After the case was transferred, a third application was allowed by the Second Judicial Magistrate when the entire prosecution evidence had been recorded and the case was fixed for statements under section 342 CrPC. The Sindh High Court dismissed the State's acquittal appeal in limine; the Supreme Court granted leave."
+  ],
+  "issue": "Whether acquittal under section 249-A CrPC was proper when the prosecution evidence was complete and the case was fixed for section 342 statements, and whether a repeated 249-A application lay after an earlier one had been dismissed and attained finality.",
+  "law": "Sections 245, 249-A, 265-K, 340(2), 342, 417 and 561-A CrPC; Articles 3/4, Prohibition (Enforcement of Hadd) Order, 1979.",
+  "arguments": [
+   "For the State: the Magistrate acted in undue haste when the trial was ripe for decision, after earlier applications had been rejected, and the observations prejudiced the co-accused.",
+   "For the respondent: where a case is patently false or there is no probability of conviction, forcing the accused through a full trial causes needless hardship; the appeal was confined to the leave order."
+  ],
+  "holding": [
+   "Ordinarily arguments are confined to the leave-granting order, but the Court may examine other points in exceptional cases to do complete justice.",
+   "The words 'at any stage' permit an application before, during or after the recording of evidence, but the facts and stage must be weighed. A criminal case should usually be decided on merits after evidence, section 342 statements and arguments, and 249-A, 265-K and 561-A should not normally be pressed into service. Evidence that the respondent was a director of the company owning the premises, visited the place, and employed the co-accused required his explanation.",
+   "The order of 30.04.1994 attained finality when not appealed. Section 249-A makes no provision for repeated applications once one is decided on merits, so the third application was not maintainable and the acquittal on it was void.",
+   "Acquittals under 249-A or 265-K do not carry the sanctity of acquittals on merits, and the double-presumption principle does not apply; the High Court decided the appeal cursorily without adverting to this."
+  ],
+  "key_passages": [
+   {
+    "para": "13",
+    "text": "the words \"at any stage\" denote that the application under section 249-A, Cr.P.C. can be filed even before prosecution evidence had been recorded or while the exercise of recording of evidence is going or when the exercise is over."
+   },
+   {
+    "para": "18",
+    "text": "in appeal or revisional proceedings, the order of acquittal of the accused under section 249-A or section 265-K of the Cr.P.C. would not have the same sanctity as orders of acquittal on merits."
+   }
+  ],
+  "precedents": [
+   "Bashir Ahmad v. Zafar ul Islam (PLD 2004 SC 298)",
+   "Muhammad Sharif v. The State (PLD 1999 SC 1063)",
+   "Khushdil v. The State (PLD 1981 SC 582)",
+   "The State v. Muhammad Nawaz (2002 SCMR 634)"
+  ],
+  "order": "Appeal accepted; orders of the High Court and the Judicial Magistrate set aside; the respondent's case to proceed with the co-accused from the stage at which the 249-A application was decided, to be completed within sixty days."
+ },
+ {
+  "case": "Muhammad Farooq v. Ahmed Nawaz Jagirani",
+  "citation": "PLD 2016 SC 55",
+  "court": "Supreme Court of Pakistan",
+  "year": 2016,
+  "area": "Criminal law",
+  "judge": "Mushir Alam, J.",
+  "case_no": "Criminal Appeal No.10-K of 2015",
+  "bench": "Anwar Zaheer Jamali, C.J. and others (author Mushir Alam, J.)",
+  "keywords": [
+   "quashing of proceedings",
+   "section 561-A CrPC",
+   "alternate remedy section 249-A",
+   "private complaint cognizance",
+   "prima facie case",
+   "defective charge particulars"
+  ],
+  "principle": "The High Court's inherent jurisdiction under section 561-A CrPC, akin to Article 199, is not an alternative to the remedies under sections 249-A, 265-K or 435-439 CrPC and should be exercised only in extraordinary circumstances. Where courts have concurrent jurisdiction, the lower court should be approached first. At the cognizance stage of a complaint only a prima facie case is required.",
+  "facts": [
+   "The appellant owned industrial plots at SITE Kotri. He alleged that officials, in collusion with his tenant's partner, converted the green belt in front of his plots into a commercial plot on forged and manipulated record. He filed a private complaint before the Special Judge, Anti-Corruption (Provincial), Hyderabad under sections 420, 468, 471, 167 and 403 PPC read with section 5(2) of the Prevention of Corruption Act, 1947.",
+   "After recording the complainant's statement under section 200 CrPC and a preliminary inquiry, the Special Judge on 20.11.2014 found a prima facie case and issued bailable warrants. On 15.05.2015 the Sindh High Court quashed the proceedings under section 561-A CrPC because the complainant had produced no documents and the complaint lacked particulars of time and place required for a charge under section 222 CrPC. The complainant appealed by leave."
+  ],
+  "issue": "Whether the High Court could quash complaint proceedings under section 561-A CrPC, bypassing the remedy under section 249-A CrPC before the trial court, on grounds of insufficient documents and missing charge particulars.",
+  "law": "Sections 200, 202, 203, 204, 222, 221-240, 249-A, 265-K, 435, 439 and 561-A CrPC; Article 199 of the Constitution; sections 420, 468, 471 PPC; section 5(2), Prevention of Corruption Act, 1947.",
+  "arguments": [
+   "For the appellant and the Additional Prosecutor General: once cognizance was taken after a preliminary inquiry, the remedy was an application under section 249-A before the trial court, not section 561-A.",
+   "For the respondents: the allotment had been cancelled, the dispute was civil, and the High Court's inherent power cannot be taken away."
+  ],
+  "holding": [
+   "Orders under sections 203 and 204 CrPC are judicial orders. An accused who thinks the charge groundless may seek acquittal under 249-A or 265-K, and revisional powers are also available. Inherent jurisdiction under 561-A depends on the lack of an efficacious remedy or extraordinary circumstances, and is not to be exercised as a matter of course. Where jurisdiction is concurrent, propriety requires approaching the lower court first.",
+   "Applying Bashir Ahmed v. Zafar-ul-Islam, the trial must ordinarily take its regular course and 561-A is invoked only in exceptional cases for recorded reasons. No such circumstances were pleaded or considered by the High Court.",
+   "The High Court misread the complaint, which concerned a public green belt, not the appellant's own plot. For cognizance the complainant need only show a prima facie case; adequacy of evidence is examined after charge. Missing particulars of a charge not yet framed are curable under Chapter XIX CrPC and are no ground for quashing."
+  ],
+  "key_passages": [
+   {
+    "para": "11",
+    "text": "The remedy under Section 561-A, Cr.PC is not an alternate and or substitute for an express remedy as provided under the law in terms of Sections 435 to 439, Cr.P.C. and or Sections 249-A or 265-K, Cr.PC, as the case may be."
+   },
+   {
+    "para": "10",
+    "text": "where two Courts have coextensive or concurrent jurisdiction, than the propriety demands that jurisdiction of Court of the lower grade is to be invoked in the first instance."
+   }
+  ],
+  "precedents": [
+   "Bashir Ahmed v. Zafar-ul-Islam (PLD 2004 SC 298)",
+   "Maqbool Rehman v. State (2002 SCMR 1076)",
+   "Noor Muhammad v. State (PLD 2007 SC 9)",
+   "Miraj Khan v. Gul Ahmed (2000 SCMR 122) (distinguished)"
+  ],
+  "order": "Appeal allowed; High Court's order of 15.05.2015 set aside and the section 561-A application dismissed; the Special Judge to proceed with the complaint in accordance with law."
+ },
+ {
+  "case": "Muhammad Shamim Ali v. Mst. Asma Begum",
+  "citation": "2024 SCMR 1642",
+  "court": "Supreme Court of Pakistan",
+  "year": 2024,
+  "judge": "Irfan Saadat Khan, J.",
+  "case_no": "Civil Petition No. 263-K of 2024",
+  "bench": "Irfan Saadat Khan and Muhammad Ali Mazhar, JJ.",
+  "keywords": [
+   "dowry articles",
+   "list of dowry",
+   "Dowry and Bridal Gifts (Restriction) Act 1976",
+   "concurrent findings",
+   "Article 199 family cases",
+   "second appeal"
+  ],
+  "principle": "Gifts given to a bride at or after marriage vest absolutely in her and are recoverable before the Family Court. Whether a dowry list or receipts are genuine is a question of fact for the Family Court and the appellate court; the High Court under Article 199 and the Supreme Court under Article 185(3) will not reopen it absent perversity or grave miscarriage of justice.",
+  "facts": [
+   "The respondent wife filed a family suit in Karachi East for khula, recovery of dowry articles worth Rs. 1,025,000 and maintenance of Rs. 25,000 per month. After evidence, the Family Court on 16.08.2022 decreed the suit, awarding iddat maintenance at Rs. 10,000 per month and directing the husband to return all dowry articles in the list except gold ornaments, or pay their market value.",
+   "The husband's family appeal under section 14 of the Family Courts Act was dismissed by the Additional District Judge on 21.03.2023, and his writ petition was dismissed by the Sindh High Court on 28.02.2024, which held that gifts to the bride vest absolutely in her under sections 2(a) and 5 of the 1976 Act. He then sought leave from the Supreme Court."
+  ],
+  "issue": "Whether the husband could re-agitate, in writ and leave proceedings, concurrent findings decreeing recovery of dowry articles on the ground that the dowry list was fabricated and the receipts were ignored.",
+  "law": "Sections 5 and 14, West Pakistan Family Courts Act 1964 and its Schedule; sections 2(a) and 5, Dowry and Bridal Gifts (Restriction) Act 1976; Articles 185(3) and 199, Constitution of Pakistan 1973.",
+  "arguments": [
+   "For the petitioner: all three fora failed to consider the actual cost receipts of the dowry articles and wrongly relied on a fabricated list furnished by the wife. The respondent was not represented."
+  ],
+  "holding": [
+   "The Supreme Court is not a fact-finding court and under Article 185(3) does not go behind concurrent findings unless they are perverse, patently improbable or rest on misapplication of the principles of appreciating evidence.",
+   "The Family Courts Act was enacted to take family matters out of the ordinary regime and decide them quickly; the Schedule now expressly includes dowry and the personal property and belongings of the wife, within the Family Court's exclusive jurisdiction.",
+   "The allegation that the dowry receipts and list were fake was a factual inquiry already undertaken by the Family Court and the appellate court. The High Court rightly refused to redo it in writ jurisdiction, since a writ petition does not become an appeal merely because no second appeal is provided."
+  ],
+  "key_passages": [
+   {
+    "para": "8",
+    "text": "the learned Counsel for the Petitioner's assertions about supposedly fake and fabricated receipts or dowry articles is a factual inquiry, which was undertaken by the Family Court and the Appellate Court"
+   },
+   {
+    "para": "10",
+    "text": "The Family Courts Act, 1964 does not provide the right of second appeal to any party to the proceedings."
+   }
+  ],
+  "precedents": [
+   "Major Muhammad Khalid Karim v. Mst. Saadia Yaqub (PLD 2012 SC 66)",
+   "M. Hammad Hassan v. Mst. Isma Bukhari (2023 SCMR 1434)",
+   "Arif Fareed v. Bibi Sara (2023 SCMR 413)",
+   "Abdul Baqi v. Haji Khan Muhammad (PLD 2022 SC 546)",
+   "Gul Taiz Khan Marwat v. Registrar Peshawar High Court (PLD 2021 SC 391)"
+  ],
+  "order": "Leave to appeal refused and petition dismissed.",
+  "area": "Family law"
+ },
+ {
+  "case": "Ghulam Habib v. Mst. Shazia",
+  "citation": "2026 SCMR 1838",
+  "court": "Supreme Court of Pakistan",
+  "year": 2026,
+  "judge": "Shakeel Ahmad, J.",
+  "case_no": "Civil Petition No. 5432 of 2025",
+  "bench": "Yahya Afridi, C.J., Naeem Akhter Afghan and Shakeel Ahmad, JJ.",
+  "keywords": [
+   "gold ornaments",
+   "bridal gifts",
+   "personal property of wife",
+   "dowry recovery",
+   "Family Court jurisdiction",
+   "mother-in-law"
+  ],
+  "principle": "Property given to a bride at marriage by her parents, relatives, husband or in-laws for her exclusive use vests absolutely in her, whatever it is called (jahez, dowry, bridal gifts). Gold ornaments so given are 'personal property and belongings of a wife' under the Schedule to the Family Courts Act, and a suit to recover them lies in the Family Court even against the husband and mother-in-law jointly.",
+  "facts": [
+   "The wife sued for recovery of dowry articles or their market value, maintenance and gold ornaments, asserting that her parents had gifted her 87 tolas of gold for her exclusive use. On 18.11.2024 the trial court partly decreed the suit: the dowry claim was allowed (except certain listed items) to the extent of articles, maintenance was awarded at Rs. 20,000 per month to filing and Rs. 40,000 thereafter, and the gold was decreed as prayed.",
+   "On 17.09.2025 the appellate court partly allowed the husband's appeal, reducing the gold decree from 87 to 44 tolas. The Lahore High Court dismissed his constitutional petition on 27.10.2025, and he sought leave to appeal."
+  ],
+  "issue": "Whether gold ornaments gifted to a bride by her parents are her absolute property recoverable before the Family Court, including from the husband and mother-in-law jointly.",
+  "law": "Section 5 and Schedule, West Pakistan Family Courts Act 1964; Dowry and Bridal Gifts (Restriction) Act 1976.",
+  "arguments": [
+   "For the petitioner: reliance on Muhammad Sajid v. Shamsa Asghar (PLD 2025 SC 461) to argue the articles were not recoverable dowry."
+  ],
+  "holding": [
+   "Jewellery gifted to a bride often serves as financial security and economic autonomy. Ownership turns on the intention behind the transfer and the bride's exclusive entitlement, not on what the property is called; neither husband nor in-laws can claim dominion over it.",
+   "Listing 'dowry' and 'personal property and belongings of a wife' as separate entries in the Schedule shows the legislature meant to give women an effective and quick remedy. The expression is broad enough to cover jewellery, gold ornaments and bridal gifts.",
+   "Where the husband and mother-in-law are alleged to have jointly retained the ornaments, a suit against both is maintainable in the Family Court. Muhammad Sajid was distinguishable because it concerned articles presented to the groom's family, whereas these ornaments were given to the wife personally."
+  ],
+  "key_passages": [
+   {
+    "para": "4",
+    "text": "Ownership is not determined by nomenclature but by the intention underlying the transfer and the exclusive entitlement of the bride thereto."
+   },
+   {
+    "para": "5",
+    "text": "The expression personal property and belongings of a wife is necessarily broad enough to encompass jewellery, gold ornaments, bridal gifts, and all such articles exclusively belonging to the wife."
+   }
+  ],
+  "precedents": [
+   "Muhammad Sajid v. Shamsa Asghar (PLD 2025 SC 461) - distinguished"
+  ],
+  "order": "Petition dismissed and leave to appeal declined; no order as to costs.",
+  "area": "Family law"
+ },
+ {
+  "case": "Muhammad Sajid v. Mst. Shamsa Asghar",
+  "citation": "PLD 2025 SC 461",
+  "court": "Supreme Court of Pakistan",
+  "year": 2025,
+  "judge": "Syed Mansoor Ali Shah, J.",
+  "case_no": "C.P.L.A. No. 3284-L of 2022",
+  "bench": "Syed Mansoor Ali Shah and Aqeel Ahmed Abbasi, JJ.",
+  "keywords": [
+   "dowry",
+   "presents to groom's family",
+   "bridal gifts",
+   "section 5 Dowry Act vesting",
+   "recovery of dowry articles",
+   "section 2(e) present"
+  ],
+  "principle": "Under the Dowry and Bridal Gifts (Restriction) Act 1976, dowry, bridal gifts and presents given to the bride vest absolutely in her and are recoverable before the Family Court. Presents given to the groom or his relatives do not vest in the bride and cannot be decreed in her favour unless clearly shown to have been intended solely for her use or benefit.",
+  "facts": [
+   "The parties married on 05.02.2018 and had a daughter; the marriage ended in divorce. The wife sued for maintenance and dowry, relying on a dowry list (Exhibit P.2). On 10.03.2022 the trial court partly decreed the suit for dowry and maintenance.",
+   "On cross-appeals, the Additional District Judge, Sialkot, on 19.09.2022 enhanced the valuation of dowry (while discarding certain items) and dismissed the maintenance claim. The Lahore High Court dismissed the husband's civil revision on 17.10.2022, and he petitioned for leave."
+  ],
+  "issue": "Whether 'dowry' recoverable by a bride includes presents given to the groom or his family.",
+  "law": "Sections 2(a), 2(b), 2(e) and 5, Dowry and Bridal Gifts (Restriction) Act 1976; section 7 and Part I of the Schedule, Family Courts Act 1964; Articles 23, 24, 25 and 35, Constitution of Pakistan 1973.",
+  "holding": [
+   "The Act draws three categories: dowry (from the bride's parents to the bride), bridal gifts (from the groom or his parents to the bride) and presents (a residual category given to either party or their relatives). Section 5 vests dowry, bridal gifts and presents given to the bride absolutely in her, and that vesting survives separation or divorce.",
+   "A purposive reading confines recoverable property to what was intended for the bride. Items gifted to the groom or his relatives fall outside 'personal property and belongings of a wife' and are not recoverable, unless shown to be meant for her use or held in trust for her.",
+   "'Directly or indirectly' in section 2(b) covers dowry conveyed through intermediaries or informal channels, so long as it originates from the bride's parents, is linked to the marriage and the bride is the ultimate beneficiary. The Court added that the ruling is not an endorsement of dowry, and that gifts from the bride's family should be entirely voluntary.",
+   "Items at Sr. Nos. 65 to 72 of Exhibit P.2, given to the groom's family, were presents and could not be decreed; the decree for the remaining items was maintained."
+  ],
+  "key_passages": [
+   {
+    "para": "4",
+    "text": "This absolute vesting of rights in the bride remains unaffected by any subsequent separation or divorce, thereby reinforcing her enduring and independent entitlement to such property."
+   },
+   {
+    "para": "9",
+    "text": "\"presents\" given to the groom's family cannot be claimed by the bride under the Act unless it is clearly established that they were intended solely for her use or benefit."
+   }
+  ],
+  "precedents": [
+   "Fawad Ishaq v. Mrs. Mahreen Mansoor (PLD 2020 SC 269)",
+   "Muhammad Khalid Karim v. Saadia Yaqoob (PLD 2012 SC 66)",
+   "Syed Mukhtar Hussain v. Saba Imtiaz (PLD 2011 SC 260)",
+   "Farhan Aslam v. Nuzba Shaheen (2021 SCMR 179)",
+   "Haseen Ullah v. Naheed Begum (PLD 2022 SC 686)"
+  ],
+  "order": "Petition converted into appeal and allowed; High Court order set aside and decree modified to exclude items at Sr. Nos. 65 to 72 of Exhibit P.2, the decree for the remaining items being maintained.",
+  "area": "Family law"
+ },
+ {
+  "case": "Humayun Hassan v. Arslan Humayun",
+  "citation": "PLD 2013 SC 557",
+  "court": "Supreme Court of Pakistan",
+  "year": 2013,
+  "judge": "Mian Saqib Nisar, J.",
+  "case_no": "Civil Appeal No. 5-L of 2013",
+  "bench": "Mian Saqib Nisar, Asif Saeed Khan Khosa and Ijaz Ahmed Chaudhry, JJ.",
+  "keywords": [
+   "maintenance of adult son",
+   "son studying",
+   "section 370 Mulla",
+   "executing court cannot go beyond decree",
+   "majority",
+   "education abroad"
+  ],
+  "principle": "A father is ordinarily bound to maintain a son only until puberty/majority, unless the son is disabled by infirmity or disease. An adult son still completing basic education may claim maintenance as an exception, but only through a specific case before the court of original jurisdiction; an executing court cannot extend a minor's maintenance decree beyond majority.",
+  "facts": [
+   "The son, as a minor, sued his father for maintenance on 2-4-1999 and obtained a decree that attained finality up to the Supreme Court. During execution he turned 18 on 1-3-2011. The father applied to have execution closed; the executing court refused on 28-11-2011, holding that he must maintain his son until the son completed his education, relying on PLD 2005 SC 24.",
+   "The Lahore High Court upheld that order on 28-2-2012. Leave was granted to consider Arbab Mir Muhammad v. Mst. Iram Iltimas and Alaf Din v. Mst. Parveen Akhtar, whether an adult son is entitled to maintenance, and whether the executing court could compel payment after the son crossed 18. The son, then nearly 20, was studying in Australia, having been sent by his mother."
+  ],
+  "issue": "Whether a father is bound to maintain an adult son who is studying, and whether an executing court can enforce a minor's maintenance decree after the son attains majority.",
+  "law": "Sections 369 and 370, Mulla's Principles of Muhammadan Law; section 3, Majority Act 1875; section 4, Guardians and Wards Act 1890; West Pakistan Family Courts Act 1964; Article 189, Constitution of Pakistan 1973.",
+  "arguments": [
+   "For the appellant: Alaf Din holds a father is not bound to bear the study expenses of a major son; the son went abroad without the father's consent and kept no contact; the decree lapsed on majority.",
+   "For the respondent: the son, still studying and unable to maintain himself, must be maintained until he completes his education."
+  ],
+  "holding": [
+   "Maintenance is wider than food, raiment and lodging and includes education suited to the family's status, but commensurate with the father's means. Under section 370 of Mulla, the father's duty to a son ends at puberty unless the son is disabled by infirmity or disease.",
+   "Drawing on Baillie, Ameer Ali and others, the Court accepted that a father's duty to maintain an adult son who has not completed the basic education needed to earn a living may be recognised as an exception. But the son must bring a specific case before the court of original jurisdiction, which weighs his age, own resources, nature and stage of studies, results, the education needed to earn a livelihood, his conduct towards the father and the father's capacity. Higher studies, and education abroad undertaken without the father's promise, are excluded.",
+   "Arbab Mir Muhammad was a leave-refusing order that enunciated no law under Article 189. An executing court cannot go beyond the decree; since the decree contained no command extending it beyond majority, it lapsed automatically when the son turned 18. Khosa, J. added that only legal, not social or moral, obligations under Muslim personal law are enforceable."
+  ],
+  "key_passages": [
+   {
+    "para": "5",
+    "text": "a specific case has to be initiated and set out by the son, before the Court of original jurisdiction (competent jurisdiction)"
+   },
+   {
+    "para": "6",
+    "text": "the executing court, which under the settled law has no jurisdiction to go beyond the decree cannot require and direct the father (judgment debtor) to continue paying the maintenance to his adult son, only for the reason that he is yet studying."
+   }
+  ],
+  "precedents": [
+   "Alaf Din v. Mst. Parveen Akhtar (PLD 1970 SC 75)",
+   "Arbab Mir Muhammad v. Mst. Iram Iltimas (PLD 2005 SC 24) - explained as a leave-refusing order"
+  ],
+  "order": "Appeal allowed; impugned orders set aside and execution proceedings to end from the date the respondent attained 18 years.",
+  "area": "Family law"
+ },
+ {
+  "case": "Zulfiqar Ali v. Mst. Shazia Bibi",
+  "citation": "2009 SCMR 1037",
+  "court": "Supreme Court of Pakistan",
+  "year": 2009,
+  "judge": "Sheikh Hakim Ali, J.",
+  "case_no": "Civil Petition No. 1698-L of 2008",
+  "bench": "Mian Hamid Farooq, Syed Zawwar Hussain Jaffery and Sheikh Hakim Ali, JJ.",
+  "keywords": [
+   "past maintenance",
+   "Arbitration Council maintenance certificate",
+   "section 9 MFLO",
+   "parallel proceedings",
+   "limitation three years",
+   "divorced wife maintenance"
+  ],
+  "principle": "A wife who has already sued for maintenance in the Family Court cannot simultaneously seek the same relief from the Arbitration Council under section 9 MFLO. Past maintenance requires proof that the wife was not maintained, cannot exceed the limitation period, and cannot be awarded indefinitely to a divorced wife.",
+  "facts": [
+   "The parties married on 3-4-1999 and had three children. On 22-5-2006 the wife sued in the Family Court, Lahore, for maintenance for herself and the children. While that suit was pending she applied on 16-11-2006 to the Nazim/Chairman Arbitration Council under section 9(2) MFLO. The husband divorced her on 15-3-2007.",
+   "On 15-5-2007 the Chairman issued a certificate awarding her Rs. 5000 per month from 1999 onward, with no end date. The District Officer (Revenue) dismissed the husband's revision and the Lahore High Court dismissed his writ petition on 17-9-2008."
+  ],
+  "issue": "Whether the Arbitration Council could award maintenance while a maintenance suit was pending in the Family Court, and whether past and indefinite maintenance could be granted on the record.",
+  "law": "Section 9, Muslim Family Laws Ordinance 1961; Rule 7, West Pakistan Rules under the Muslim Family Laws Ordinance 1961; West Pakistan Family Courts Act 1964; law of limitation.",
+  "arguments": [
+   "For the petitioner: the wife could not seek the same relief in two forums; the certificate ignored the divorce; there was no proof she was unmaintained while living with him; the Council was not validly constituted.",
+   "For the respondent: the impugned orders were supported."
+  ],
+  "holding": [
+   "Although the Arbitration Council can award maintenance under section 9(2), the wife had first invoked the exclusive jurisdiction of the Family Court for the same relief. Parallel proceedings in two forums risk contradictory decisions, so her application to the Council was not competent.",
+   "The certificate was issued mechanically: it ignored the divorce of 15-3-2007 and awarded maintenance indefinitely, which cannot be given to a divorced wife.",
+   "Past maintenance from 1999 was illegal because there was no evidence that she was unmaintained during cohabitation, when children were born and she made no protest. In any event the Council could not grant maintenance for more than three years against the law of limitation.",
+   "No notice under rule 7(1) had been issued calling on the husband to nominate his representative, so the Council was not validly constituted."
+  ],
+  "key_passages": [
+   {
+    "para": "4",
+    "text": "both these proceedings cannot be allowed to proceed for the same prayer and relief, at one and the same time in two forums because these are to result into two contradictory and inconsistent decisions."
+   },
+   {
+    "para": "7",
+    "text": "The grant of maintenance for a period of more than three years was also illegal and unlawful as the Arbitration Council had no jurisdiction, power or authority to grant maintenance against the Law of Limitation."
+   }
+  ],
+  "precedents": [
+   "Muhammad Nawaz v. Mst. Khurshid Begum (PLD 1972 SC 302)",
+   "Controlling Authority/Collector, Sialkot v. Chairman, Arbitration Council (1989 MLD 145)"
+  ],
+  "order": "Petition converted into appeal and allowed; High Court order, revisional order and maintenance certificate set aside; the wife's pending Family Court suit to be decided without prejudice, preferably within three months.",
+  "area": "Family law"
+ },
+ {
+  "case": "Pak Telecom Mobile Limited v. Muhammad Atif Bilal",
+  "citation": "2024 SCMR 719",
+  "court": "Supreme Court of Pakistan",
+  "year": 2024,
+  "area": "Employment and harassment",
+  "judge": "Yahya Afridi, J.",
+  "case_no": "Civil Petition No. 34 of 2022",
+  "bench": "Yahya Afridi, J. and Ayesha A. Malik, J.",
+  "keywords": [
+   "NIRC jurisdiction",
+   "trans-provincial establishment",
+   "workman Standing Orders 1968",
+   "section 33 IRA 2012",
+   "burden of proof workman",
+   "reinstatement"
+  ],
+  "principle": "The NIRC is the forum for individual grievances of workers of trans-provincial establishments under section 33 of the Industrial Relations Act 2012. A claimant seeking reinstatement under Standing Order 12(3) must prove that he is a worker under the IRA 2012 and also a 'workman' doing manual or clerical work under section 2(i) of the Standing Orders Ordinance 1968; the initial burden is on him.",
+  "facts": [
+   "The respondent was employed as Senior Executive (Core Network Planning) in the technical department of the petitioner company. After five years' service he was terminated by order dated 01.11.2017, which gave no reason.",
+   "He filed a grievance petition before the Single Member NIRC, claiming to be a worker under the IRA 2012, and was ordered reinstated. The Full Bench of the NIRC and the Islamabad High Court (order dated 17.12.2021) maintained that decision, and the company petitioned the Supreme Court."
+  ],
+  "issue": "Whether a terminated employee of a trans-provincial establishment who invokes section 33 of the IRA 2012 to enforce Standing Order 12(3) must prove that he is a workman under both the IRA 2012 and the Standing Orders Ordinance 1968, and on whom the burden lies.",
+  "law": "Sections 2(xvi), 2(xxxiii), 33, 34 and 54(h), Industrial Relations Act 2012; section 2(i) and Standing Order 12(3), Industrial and Commercial Employment (Standing Orders) Ordinance 1968; sections 22-A and 25-A, Industrial Relations Ordinance 1969; Article 270-AA(6), Constitution.",
+  "arguments": [
+   "For the petitioner-company: the respondent could seek reinstatement only by pleading and proving that he was a workman under the Standing Orders of 1968, which he never did.",
+   "For the respondent: he pleaded and testified that he was a workman under the IRA 2012, so the onus shifted to the company to rebut his status, which it failed to do."
+  ],
+  "holding": [
+   "After tracing the legislative history from the 1968 Standing Orders and IRO 1969 through the 18th Amendment and the AIR League of PIAC Employees decision, the Court held that the IRA 2012 widened 'industrial dispute' so that a worker can enforce rights under any other law, including the Standing Orders. The NIRC is therefore the competent forum for a trans-provincial worker's grievance against termination, as section 54(h) confirms.",
+   "The two statutes define 'workman' differently. A claimant must first show he is a worker under section 2(xxxiii) of the IRA 2012 to make his section 33 petition maintainable, and then, to enforce Standing Order 12(3), must show he does skilled or unskilled manual or clerical work under section 2(i) of the 1968 Ordinance.",
+   "The initial onus lies on the person asserting workman status. The respondent pleaded only that he had no supervisory or managerial role and no power to hire and fire, which are IRA 2012 tests; he never asserted or proved manual or clerical duties. The company had nothing to rebut, and the forums below erred."
+  ],
+  "key_passages": [
+   {
+    "para": "19",
+    "text": "the initial onus was upon the aggrieved 'worker' - the respondent, to prove that he was a 'workman' under both statutes - Standing Orders of 1968 and IRA of 2012."
+   },
+   {
+    "para": "16",
+    "text": "the competent forum for the redressal of personal grievance of a 'worker/workman' of a tans-provincial establishment is NIRC"
+   }
+  ],
+  "precedents": [
+   "AIR League of PIAC Employees v. Federation of Pakistan (2011 SCMR 1254)",
+   "National Bank of Pakistan v. Punjab Labour Court (1993 SCMR 672)",
+   "National Bank of Pakistan v. Anwar Shah (2015 SCMR 434)",
+   "Shahi Bottlers (Pvt) Ltd. v. Punjab Labour Appellate Tribunal (1993 SCMR 1370)",
+   "Dilshad Khan Lodhi v. Allied Bank of Pakistan (2008 SCMR 1530)",
+   "MCB v. Rizwan Ali (C.P. No. 4980 of 2021)"
+  ],
+  "order": "Petition converted into appeal and allowed; the decisions of the NIRC and the High Court set aside and the respondent's grievance petition dismissed as not maintainable."
+ },
+ {
+  "case": "Syed Matloob Hassan v. Brooke Bond Pakistan Limited",
+  "citation": "1992 SCMR 227",
+  "court": "Supreme Court of Pakistan",
+  "year": 1992,
+  "area": "Employment and harassment",
+  "judge": "Ajmal Mian, J.",
+  "case_no": "Civil Appeal No. 380 of 1989",
+  "bench": "Nasim Hasan Shah, Actg. C.J., Abdul Shakurul Salam, Ajmal Mian, Muhammad Afzal Lone and Saleem Akhtar, JJ.",
+  "keywords": [
+   "salesman workman",
+   "Standing Orders 1968 section 2(i)",
+   "section 25-A IRO 1969",
+   "manual or clerical work",
+   "Standing Order 12(3)",
+   "dual definition workman"
+  ],
+  "principle": "A worker who invokes section 25-A of the IRO 1969 to enforce a right under another law that has its own definition of workman must also satisfy that definition. A claim for breach of Standing Orders 12 and 15 requires the claimant to be a workman doing manual or clerical work under section 2(i) of the Standing Orders Ordinance 1968; a salesman whose main duty is meeting customers and promoting sales is not.",
+  "facts": [
+   "The appellant, a salesman of the respondent company, was robbed of Rs. 71,090 of company cash on 19.6.1982 while taking it to the bank. He was charge-sheeted for negligence, found guilty in a domestic inquiry and dismissed on 23.6.1983.",
+   "His grievance petition under section 25-A IRO was dismissed by the Punjab Labour Court on the ground that he was not a workman; the Labour Appellate Tribunal and the Lahore High Court maintained that view. Leave was granted to consider whether Brooke Bond v. Conciliator (PLD 1977 SC 237), which held salesmen to be workmen under the IRO, applied."
+  ],
+  "issue": "Whether a salesman complaining of violation of the Standing Orders must fall within the definition of workman in section 2(i) of the Standing Orders Ordinance 1968, and whether the appellant did.",
+  "law": "Sections 2(xxviii) and 25-A, Industrial Relations Ordinance 1969; section 2(i) and Standing Orders 12(3) and 15, West Pakistan Industrial and Commercial Employment (Standing Orders) Ordinance 1968; section 2(s), Industrial Disputes Act 1947.",
+  "holding": [
+   "Standing Order 12(3) incorporates section 25-A by reference so that a workman as defined in the 1968 Ordinance can seek redress against termination. Where the right claimed comes from the IRO, an award or a settlement, the IRO definition suffices; where it rests on another law with its own definition, the claimant must also meet that definition.",
+   "Because the appellant alleged breach of Standing Orders 12 and 15, he had to show he was a workman under section 2(i). He admitted in cross-examination that a vanman did the stocking and delivery and that his main duty was to meet customers and promote sales. On that basis the labour forums could find his duties were not predominantly manual or clerical, following Pakistan Tobacco Co. v. Employees' Union (PLD 1961 SC 403).",
+   "Brooke Bond v. Conciliator (1977) construed only the wider IRO definition for collective bargaining purposes and did not decide coverage under the 1968 Ordinance, so it did not apply. Abdul Shakurul Salam, J. dissented, holding the appellant a workman and that the later IRO definition should prevail."
+  ],
+  "key_passages": [
+   {
+    "para": "9",
+    "text": "if a workman seeks the enforcement of the rights guaranteed under the various provisions of the Standing Orders Ordinance, he should also fall within the definition of the \"workman\" given in clause (i) of section 2 of the Ordinance."
+   }
+  ],
+  "precedents": [
+   "Pakistan Tobacco Company Ltd. v. Pakistan Tobacco Company Employees' Union, Dacca (PLD 1961 SC 403)",
+   "Brooke Bond (Pakistan) Ltd. v. Conciliator appointed by the Government of Sindh (PLD 1977 SC 237)"
+  ],
+  "order": "Appeal dismissed by majority (Abdul Shakurul Salam, J. dissenting), with no order as to costs."
+ },
+ {
+  "case": "Muslim Commercial Bank Limited v. Punjab Labour Appellate Tribunal",
+  "citation": "2025 SCMR 303",
+  "court": "Supreme Court of Pakistan",
+  "year": 2025,
+  "area": "Employment and harassment",
+  "judge": "Muhammad Ali Mazhar, J.",
+  "case_no": "Civil Petition No. 1866-L of 2023",
+  "bench": "Amin-ud-Din Khan, Muhammad Ali Mazhar and Irfan Saadat Khan, JJ.",
+  "keywords": [
+   "trans-provincial establishment",
+   "NIRC exclusive jurisdiction",
+   "section 57(5) IRA 2012",
+   "change of forum procedural",
+   "coram non judice",
+   "Labour Appellate Tribunal"
+  ],
+  "principle": "A change in the forum of appeal is procedural and operates retrospectively on pending matters. Once the Industrial Relations Act 2012 came into force, provincial Labour Courts and Labour Appellate Tribunals lost jurisdiction over trans-provincial establishments, and an appeal decided by a provincial tribunal after that date is coram non judice and a nullity.",
+  "facts": [
+   "A cashier of the petitioner bank was dismissed on 17.04.1982 after a domestic inquiry. The Punjab Labour Court allowed his grievance petition on 03.04.1985 and ordered reinstatement. The bank's writ petition was disposed of in 1996 with liberty to appeal to the Labour Appellate Tribunal with the benefit of section 14 of the Limitation Act.",
+   "The bank's appeal, filed on 18.12.1996, was dismissed by the Punjab Labour Appellate Tribunal on 13.03.2013 as time-barred, and the Lahore High Court dismissed the bank's writ petition on 21.02.2023. Meanwhile the employee died and his legal heirs sought implementation of the reinstatement order before the NIRC."
+  ],
+  "issue": "Whether the Punjab Labour Appellate Tribunal had jurisdiction on 13.03.2013 to decide an appeal concerning a trans-provincial establishment after the IRA 2012 came into force on 14.03.2012.",
+  "law": "Sections 2(xvi), 2(xxxii), 33, 54(h) and (i), 57(5) and 58, Industrial Relations Act 2012; National Industrial Relations Commission (Procedure and Functions) Regulations 2016; section 14, Limitation Act 1908; Article 143, Constitution.",
+  "arguments": [
+   "For the petitioner-bank: on promulgation of the IRA 2012 the Tribunal's jurisdiction over trans-provincial employees was ousted, and the memo of appeal should have been returned for presentation to the NIRC.",
+   "For the legal heirs: the appeal was time-barred and the Tribunal was bound to dismiss it; the heirs did not deny that they themselves had gone to the NIRC for implementation."
+  ],
+  "holding": [
+   "Section 54(i) gives the NIRC exclusive jurisdiction over establishments in Islamabad and trans-provincial establishments, and section 57(5) bars any Labour Court or Labour Appellate Tribunal from entertaining a matter within the Commission's jurisdiction. Under Article 143 the federal IRA prevails over provincial labour laws.",
+   "The right of appeal is substantive, but the forum of appeal is procedural. No litigant has a vested right in a forum, so the shift of original and appellate jurisdiction to the NIRC applied to pending appeals, following SSGC v. Federation (2018 SCMR 802) and Muhammad Shabbir v. Quaid-e-Azam University (2022 SCMR 487).",
+   "The Tribunal decided the appeal a year after the IRA took effect and, instead of returning the memo of appeal, dismissed it. That order was without jurisdiction and a nullity, and the High Court misconstrued the question of jurisdiction."
+  ],
+  "key_passages": [
+   {
+    "para": "9",
+    "text": "the mere change in the forum of appeal does not prejudice a vested right of appeal provided by any special or general law."
+   },
+   {
+    "para": "12",
+    "text": "Any order or decision passed without jurisdiction would be coram non judice and thus a nullity."
+   }
+  ],
+  "precedents": [
+   "Pakistan Telecommunication Company Ltd. v. Member NIRC (2014 SCMR 535)",
+   "Messrs Sui Southern Gas Company Ltd. v. Federation of Pakistan (2018 SCMR 802)",
+   "Muhammad Shabbir v. Quaid-e-Azam University (2022 SCMR 487)",
+   "Gul Hassan and Co. v. Allied Bank of Pakistan (1996 SCMR 237)",
+   "Meeru Khan v. Mst. Naheed Aziz Siddiqui (PLD 2023 SC 912)"
+  ],
+  "order": "Petition converted into appeal and allowed; the Tribunal's order of 13.03.2013 and the High Court's judgment of 21.02.2023 set aside, with directions to return the memo of appeal for institution and decision on merits by the Full Bench of the NIRC."
+ },
+ {
+  "case": "Amir Sultan v. Adjudicating Authority-III EOBI, Islamabad",
+  "citation": "2024 SCMR 826",
+  "court": "Supreme Court of Pakistan",
+  "year": 2024,
+  "area": "Employment and harassment",
+  "judge": "Syed Mansoor Ali Shah, J.",
+  "case_no": "C.P. No. 3531 of 2021",
+  "bench": "Amin-ud-Din Khan, Syed Mansoor Ali Shah and Jamal Khan Mandokhail, JJ.",
+  "keywords": [
+   "EOBI old-age pension",
+   "section 22(2) EOB Act 1976",
+   "contribution period",
+   "cut-off date",
+   "beneficial legislation",
+   "Article 38"
+  ],
+  "principle": "The reduced contribution periods of seven or five years under section 22(2) of the Employees' Old-Age Benefits Act 1976 are available only to an insured person who was employed in the establishment and of the specified age on 1 July 1976, or on the date the Act became applicable to that establishment under section 1(4). Age on entering insurable employment later is not enough.",
+  "facts": [
+   "Section 22(1) of the Act gives old-age pension to an insured person over 60 (55 for a woman) for whom contributions were paid for at least fifteen years; section 22(2) reduces that period for older employees on specified dates.",
+   "The Islamabad and Peshawar High Courts had decided the point for the EOBI, while other judgments of the Islamabad High Court and the Sindh High Court had decided it for the insured persons. Cross petitions came to the Supreme Court because of these conflicting views."
+  ],
+  "issue": "Whether the exception in section 22(2) applies whenever a person enters insurable employment at the stated age, or only if the person had that age on the statutory cut-off dates.",
+  "law": "Sections 1(4), 9, 22(1) and 22(2), Employees' Old-Age Benefits Act 1976; Article 38, Constitution.",
+  "arguments": [
+   "For the EOBI: section 22(2) is a one-time concession available only to those of the stated age on 1 July 1976 or when the Act first applied to the establishment.",
+   "For the insured persons: the exception is attracted automatically whenever a person enters insurable employment at the stated age."
+  ],
+  "holding": [
+   "The Act was enacted to fulfil the State's duty under Article 38 to provide social security, and as a beneficial statute it is to be construed liberally.",
+   "Even so, section 22(2) ties the exception to two points in time: 1 July 1976, when contributions began under section 9, and the date the Act became applicable to the particular industry or establishment under section 1(4). The insured person's age is relevant only at those dates.",
+   "An employee who joined after those cut-off dates cannot claim the reduced contribution period; he must satisfy the fifteen-year requirement of section 22(1)."
+  ],
+  "key_passages": [
+   {
+    "para": "10",
+    "text": "The age of the insured person alone is not the determining factor for the case to fall within the exception under Section 22(2) but it is also that the age must be so at the relevant cut-off dates mentioned above."
+   }
+  ],
+  "precedents": [
+   "Employees Old-Age Benefits Institution v. National Industrial Relations Commission (1988 SCMR 765)",
+   "Don Basco High School v. Assistant Director EOBI (PLD 1989 SC 128)",
+   "Lahore Race Club v. Deputy Director EOBI (1998 SCMR 1571)"
+  ],
+  "order": "EOBI's petitions converted into appeals and allowed; the insured persons' petitions dismissed and leave refused, with liberty to any respondent who meets the cut-off test to apply to the EOBI for a speaking order."
+ },
+ {
+  "case": "Messrs Sui Southern Gas Company Ltd. v. Federation of Pakistan",
+  "citation": "2018 SCMR 802",
+  "court": "Supreme Court of Pakistan",
+  "year": 2018,
+  "area": "Employment and harassment",
+  "judge": "Mian Saqib Nisar, C.J.",
+  "case_no": "Civil Appeals Nos. 1583 to 1598 of 2014",
+  "bench": "Mian Saqib Nisar, C.J., Mushir Alam and Sajjad Ali Shah, JJ.",
+  "keywords": [
+   "IRA 2012 vires",
+   "trans-provincial trade union",
+   "Eighteenth Amendment labour",
+   "NIRC jurisdiction",
+   "Federal Legislative List",
+   "retrospective procedural law"
+  ],
+  "principle": "The Industrial Relations Act 2012 was validly enacted by Parliament. Provincial legislatures have no extra-territorial competence, so workers of establishments in the Islamabad Capital Territory or operating in more than one province are governed by the IRA 2012 and the NIRC, while purely intra-provincial establishments are governed by provincial law. Being procedural, the IRA 2012 applies retrospectively from 01.05.2010.",
+  "facts": [
+   "After the Eighteenth Amendment omitted the Concurrent Legislative List, which had carried labour welfare and trade unions, the provinces enacted their own industrial relations laws and the federal IRA 2008 lapsed on 30.04.2010. Parliament then enacted the IRA 2012 for Islamabad and trans-provincial establishments.",
+   "Several employers, including Sui Southern Gas Company and Shaheen Airport Services, challenged the IRA 2012 before the High Courts as an encroachment on provincial autonomy. The High Courts upheld the federal law, and the employers appealed with leave."
+  ],
+  "issue": "Whether Parliament was competent after the Eighteenth Amendment to enact the IRA 2012 for trans-provincial establishments, and what the scope of the NIRC's jurisdiction is.",
+  "law": "Articles 17, 141-144 and 189, Constitution; Entries 3, 13, 18, 32, 58 and 59, Federal Legislative List; Industrial Relations Act 2012 (sections 3, 33 and 35); Industrial Relations Act 2008; Sindh Industrial Relations Act 2013; ILO Conventions 87 and 98.",
+  "arguments": [
+   "For the appellants: labour and trade unions had devolved exclusively to the provinces, Parliament could legislate only on an Article 144 resolution, AIR League of PIAC Employees (2011 SCMR 1254) had so held, and the NIRC created a parallel forum that curtailed provincial Labour Courts.",
+   "For the respondents: several Federal Legislative List entries cover the subject, a provincial law cannot operate beyond its territory, and AIR League did not decide legislative competence."
+  ],
+  "holding": [
+   "Trade unions and labour disputes, being covered by international conventions, fall within Entries 3 and 32 of Part I, and inter-provincial matters within Entries 13 and 18 of Part II, together with Entries 58 and 59. Parliament therefore had competence to legislate.",
+   "A provincial legislature cannot legislate for establishments beyond its borders. Without federal law, the Article 17 right to form a union operating across provinces would be unprotected, and workforce strength would be counted province by province to the workers' detriment. The IRA 2012 neither defeats the Eighteenth Amendment nor usurps provincial autonomy.",
+   "During the interregnum from 01.05.2010 workers had remedies under ordinary law, as held in AIR League. Labour law being mainly procedural, the IRA 2012 applies retrospectively from that date. Shaheen Airport Services, operating in more than one province, was not a charitable organisation and was covered."
+  ],
+  "key_passages": [
+   {
+    "para": "20",
+    "text": "In absence of a Federal legislation, the right to form a trade union that can operate beyond the provincial boundaries could not be secured by any provincial law, and as such, any matter or activity of a trans-provincial nature would remain unregulated."
+   },
+   {
+    "para": "23",
+    "text": "the IRA 2012, being a procedural law, would be applicable retrospectively w.e.f. 01.05.2010, when the IRO 2008 ceased to exist"
+   }
+  ],
+  "precedents": [
+   "Air League of PIAC Employees v. Federation of Pakistan (2011 SCMR 1254)",
+   "Government of N.-W.F.P. v. Said Kamal Shah (PLD 1986 SC 360)",
+   "Sarfraz v. Muhammad Aslam Khan (2001 SCMR 1062)"
+  ],
+  "order": "Appeals and petition dismissed; the IRA 2012 declared intra vires, with the NIRC holding jurisdiction over labour disputes of establishments functioning in more than one province."
+ },
+ {
+  "case": "IFFCO Pakistan (Private) Limited v. Ghulam Murtaza",
+  "citation": "2024 SCMR 1548",
+  "court": "Supreme Court of Pakistan",
+  "year": 2024,
+  "area": "Employment and harassment",
+  "judge": "Muhammad Ali Mazhar, J.",
+  "case_no": "Civil Petitions Nos. 525-K to 541-K of 2023",
+  "bench": "Irfan Saadat Khan and Muhammad Ali Mazhar, JJ.",
+  "keywords": [
+   "contract labour",
+   "sham outsourcing",
+   "employer-employee relationship",
+   "control and supervision test",
+   "trade union rights",
+   "section 54(e) IRA 2012"
+  ],
+  "principle": "An employer may outsource work, but an outsourcing arrangement cannot be used as a device to circumvent labour laws. Where workers supplied through contractors work for years on permanent jobs under the principal's direct control and supervision, on its premises and with its machinery and raw material, they are the principal's employees and may join a trade union.",
+  "facts": [
+   "The respondents applied to the NIRC Karachi under section 54(e) of the IRA 2012, claiming that they had for years done permanent work for IFFCO, an edible oil refiner, without break, but were treated as contractors' employees, refused appointment letters and benefits, and kept out of the union.",
+   "The Single Member NIRC on 09.11.2020 declared them IFFCO's employees, allowed them to join a union and restrained unfair labour practices. The Full Bench dismissed IFFCO's appeal on 13.09.2021 and the Sindh High Court dismissed its constitution petitions on 14.02.2023."
+  ],
+  "issue": "Whether workers engaged through contractors were in fact employees of the principal company, and whether concurrent findings to that effect called for interference.",
+  "law": "Sections 2(xxxiii), 54(e) and 91 and Schedule II, Industrial Relations Act 2012; Standing Order 2(i), Industrial and Commercial Employment (Standing Orders) Ordinance 1968; ILO Conventions 87 and 98.",
+  "arguments": [
+   "For the petitioner: the NIRC lacked jurisdiction, the workers were employed by independent contractors and could not join IFFCO's union, and no unfair labour practice was shown.",
+   "For the respondents (in person): IFFCO controlled their attendance and leave and paid their wages, and the contractor label was used to deny them benefits and union rights."
+  ],
+  "holding": [
+   "The workers produced unrebutted attendance and requisition sheets issued by IFFCO showing regular work on permanent jobs with IFFCO's raw material and supervision. The three contractor agreements relied on had expired long before, yet the workers continued, the High Court found they were paid from the company's account, and the contractors never came forward.",
+   "The test is the extent of control and supervision, financial risk, and who provides the plant, premises and raw material. Applying Fauji Fertilizer v. NIRC (2013 SCMR 1253), control is important but not the only test; an integration test and other factors apply, and a contract found not genuine leaves the workers as the company's employees.",
+   "Outsourcing must be bona fide and must not be used to oppress workers or deprive them of the right to form or join a union. The concurrent findings of the NIRC benches, affirmed by the High Court, rested on evidence and showed no misreading, so there was no ground to interfere."
+  ],
+  "key_passages": [
+   {
+    "para": "11",
+    "text": "There is no bar to contract out the whole job or in the bits and pieces to the outsource contractor ... but what is crucial is that the outsourcing should not be used as a weapon of circumvention of labour laws by means of sham agreements."
+   }
+  ],
+  "precedents": [
+   "Fauji Fertilizer Company Ltd. v. National Industrial Relations Commission (2013 SCMR 1253)",
+   "Abdul Ghafoor v. President National Bank of Pakistan (2018 SCMR 157)",
+   "Messrs State Oil Company Limited v. Bakht Siddique (2018 SCMR 1181)",
+   "Messrs Sui Southern Gas Company Limited v. Registrar of Trade Unions (2020 PLC 153)"
+  ],
+  "order": "Petitions dismissed and leave to appeal refused (withdrawn against 20 respondents)."
+ },
+ {
+  "case": "Federal Government of Pakistan v. Mst. Zakia Begum",
+  "citation": "PLD 2023 SC 277",
+  "court": "Supreme Court of Pakistan",
+  "year": 2023,
+  "area": "Civil and property law",
+  "judge": "Ayesha A. Malik, J.",
+  "case_no": "Civil Appeals Nos. 2150 to 2263 of 2019",
+  "bench": "Umar Ata Bandial, C.J., Syed Mansoor Ali Shah and Ayesha A. Malik, JJ.",
+  "keywords": [
+   "land acquisition compensation",
+   "potential value",
+   "section 23 Land Acquisition Act",
+   "revenue classification",
+   "market value",
+   "Article 24"
+  ],
+  "principle": "Agricultural classifications in the revenue record (chahi, maira, banjar qadeem, ghair mumkin) cannot form the basis of compensation under section 23 of the Land Acquisition Act 1894, because they do not reflect market value or potential value. Where a large contiguous area is acquired for a single project, potential value must be assessed for the whole area, not parcel by parcel.",
+  "facts": [
+   "About 29,199 kanals in three villages of District Attock were acquired for the extension of the Pakistan Ordnance Factory under a section 4 notification of 01.07.1990. The Land Acquisition Collector's award of 18.08.1992 fixed rates by revenue classification, ranging from about Rs.13,902 per kanal for chahi abi selab land down to about Rs.995 per kanal for ghair mumkin land, with 15% compulsory acquisition charges.",
+   "The landowners' references under section 18 passed through two remands. On 31.10.2011 the Referee Court again fixed rates by classification. On cross-appeals, the Lahore High Court held that classification was the wrong basis and that potential value had been ignored, and fixed a uniform Rs.30,000 per kanal with 15% charges and compound interest. The Federation and the Military Estate Officer appealed against the uniform rate; two landowners sought Rs.50,000 per kanal."
+  ],
+  "issue": "Whether compensation for compulsorily acquired land can be fixed on the basis of revenue classification of the land, and whether potential value must be assessed across the entire area acquired for a single project.",
+  "law": "Sections 4, 6, 9, 17, 18, 23 and 24, Land Acquisition Act 1894; Rule 10(1)(iii), Punjab Land Acquisition Rules 1983; West Pakistan Land Revenue Assessment Rules 1968; Articles 14, 23 and 24, Constitution of Pakistan 1973.",
+  "arguments": [
+   "For the Federation and MEO: the land fell into different revenue classes and had to be valued accordingly; roads, a railway line and commercial pockets in parts of the area did not justify one rate for the whole, and largeness of area is a minus factor (relying on Chimanlal v. Special Land Acquisition Officer, AIR 1988 SC 1652).",
+   "For the two landowners: the rate should be enhanced to Rs.50,000 per kanal."
+  ],
+  "holding": [
+   "Section 23 requires market value, meaning the price of land similarly situated and in similar use, together with potential value where land is to be put to a different use. Drawing on its earlier case law, the Court summarised the factors relevant to potential value: proximity to residential or municipal areas, the uses the land is reasonably capable of, amenities such as roads, gas, electricity and schools, and urbanisation. It held that revenue entries are not conclusive.",
+   "The classes in the Land Revenue Assessment Rules exist to assess the landowner's share of produce. They have no real nexus with compensation where land is taken for a factory, and relying only on them gives the landowner the least possible amount. The Court linked compensation to the property rights in Articles 23 and 24 and to dignity under Article 14.",
+   "The Chimanlal plus/minus factors concern market value, not potential value. Valuing a large single-project acquisition in small parcels undermines potential value. The area had industrial pockets, the GT Road, a railway line and utilities, so the High Court's Rs.30,000 per kanal rested on the evidence. The Court also called for legislation laying down a method for calculating market and potential value."
+  ],
+  "key_passages": [
+   {
+    "para": "10",
+    "text": "factors such as entries in the revenue record and land classifications cannot form the basis of the compensation as it does not bring out the potential value of the land and it does not factor in future prospects of the land."
+   },
+   {
+    "para": "16",
+    "text": "the landowners must be given the benefit of the potential value of the entire area being acquired and not just small pieces of land"
+   }
+  ],
+  "precedents": [
+   "Malik Aman v. Land Acquisition Collector (PLD 1988 SC 32)",
+   "Land Acquisition Collector, G.S.C., N.T.D.C. (WAPDA) v. Mst. Surraya Mehmood Jan (2015 SCMR 28)",
+   "Land Acquisition Collector v. Mst. Iqbal Begum (PLD 2010 SC 719)",
+   "Fazalur Rahman v. General Manager, S.I.D.B. (PLD 1986 SC 158)",
+   "Murad Khan v. Land Acquisition Collector, Peshawar (1999 SCMR 1647)",
+   "Province of Punjab v. Col. Abdul Majeed (1997 SCMR 1692)",
+   "Sarhad Development Authority v. Nawab Ali Khan (2020 SCMR 265)",
+   "Pakcom Limited v. Federation of Pakistan (PLD 2011 SC 44)"
+  ],
+  "order": "Appeals of the Federation and MEO, and of the two landowners, dismissed; High Court's uniform compensation of Rs.30,000 per kanal with 15% compulsory acquisition charges and compound interest upheld. Miscellaneous applications dismissed as not pressed."
+ },
+ {
+  "case": "Land Acquisition Collector, G.S.C., N.T.D.C. (WAPDA), Lahore v. Mst. Surraya Mehmood Jan",
+  "citation": "2015 SCMR 28",
+  "court": "Supreme Court of Pakistan",
+  "year": 2015,
+  "area": "Civil and property law",
+  "judge": "Sh. Azmat Saeed, J.",
+  "case_no": "Civil Appeal No. 23 of 2004",
+  "bench": "Ijaz Ahmed Chaudhry, Sh. Azmat Saeed and Iqbal Hameedur Rahman, JJ.",
+  "keywords": [
+   "compulsory acquisition charges",
+   "15% or 25%",
+   "public purpose",
+   "acquisition for a company",
+   "WAPDA",
+   "market value"
+  ],
+  "principle": "Under section 23(2) of the Land Acquisition Act 1894 the purpose of acquisition, not the status of the beneficiary, decides the rate of compulsory acquisition charges: 15% is payable where land is acquired for a public purpose even for a company such as WAPDA, and 25% only where land is acquired for a company's private use. Market value is the price a willing buyer would pay in an open, arm's-length transaction, and revenue classification is not the sole criterion.",
+  "facts": [
+   "Land measuring 32 kanals 7 marlas on the Lahore-Kasur-Ferozepur Road within Municipal Committee Kasur was notified under section 4 on 17.02.1977 for the extension of a WAPDA 132 KV grid station. The section 6 declaration followed in 1986 and the award of 30.06.1988 fixed Rs.6,000 per marla with 15% compulsory acquisition charges.",
+   "On the landowner's reference, the Senior Civil Judge, Kasur enhanced compensation to Rs.8,000 per marla and awarded 25% charges. The Lahore High Court dismissed the cross-appeals on 22.12.2003, and the acquiring agencies appealed to the Supreme Court."
+  ],
+  "issue": "Whether the concurrent valuation at Rs.8,000 per marla called for interference, and whether compulsory acquisition charges were payable at 25% because WAPDA is a 'company' under section 3(e).",
+  "law": "Sections 3(e), 4, 6, 11 and 23(1)-(2), Land Acquisition Act 1894; section 13(3), WAPDA Act 1958; section 3, Evidence Act.",
+  "arguments": [
+   "For the appellants: the acquisition was for a public purpose and is deemed so by section 13(3) of the WAPDA Act, so only 15% was payable; the valuation rested on a fabricated Board of Revenue letter of 08.06.1988.",
+   "For the respondent: the valuation rested on evidence and was concurrent; WAPDA is a company under section 3(e), so 25% was due (relying on Mst. Sumaira Gul, 2011 SCMR 118)."
+  ],
+  "holding": [
+   "Following Begum Aziza (2014 SCMR 75), the Court restated the principles. Market value is the price a willing purchaser would pay in an open-market, arm's-length deal, judged objectively. Contemporaneous sales and awards for nearby land are relevant. Revenue classification is not the sole criterion, and potential use and delay in completing the acquisition must be considered. The owner is entitled to compensation, not merely market value.",
+   "The valuation was supported by the District Collector's letter of 09.04.1988 stating Rs.8,000 per marla, the land's strategic location near the courts and cantonment, and a 1991 municipal auction nearby at Rs.13,750 per marla. It did not depend on the disputed letter. The concurrent findings showed no misreading, so the Court left them undisturbed.",
+   "On charges, the Court followed Civil Aviation Authority v. Rab Nawaz (2013 SCMR 1124) and the four-member bench in Muhammad Yaqoob (1997 SCMR 1670), which had not been considered in Sumaira Gul. Since the grid station extension was admittedly a public purpose, only 15% was payable."
+  ],
+  "key_passages": [
+   {
+    "para": "9",
+    "text": "The classification of the land in the Revenue Record cannot be the sole criteria for determining its value and its potential i.e. The use of which the said land can be put, must also be a factor."
+   },
+   {
+    "para": "17",
+    "text": "when the land is acquired simpliciter for a Company for its private use only then the compulsory acquisition charges will be payable at the rate of 25%."
+   }
+  ],
+  "precedents": [
+   "Province of Punjab v. Begum Aziza (2014 SCMR 75)",
+   "Murad Khan v. Land Acquisition Collector (1999 SCMR 1647)",
+   "Sardar Abdur Rauf Khan v. Land Acquisition Collector, Abbottabad (1991 SCMR 2164)",
+   "Civil Aviation Authority v. Rab Nawaz (2013 SCMR 1124)",
+   "Muhammad Yaqoob v. Collector, Land Acquisition, Peshawar (1997 SCMR 1670)",
+   "Nisar Ahmad Khan v. Collector, Land Acquisition, Swabi (PLD 2002 SC 25)",
+   "Mst. Sumaira Gul v. Land Acquisition Collector, WAPDA (2011 SCMR 118)"
+  ],
+  "order": "Appeal partly allowed; compensation maintained at Rs.8,000 per marla, but compulsory acquisition charges reduced from 25% to 15%."
+ },
+ {
+  "case": "National Highway Authority v. Rai Ahmad Nawaz Khan",
+  "citation": "2023 SCMR 700",
+  "court": "Supreme Court of Pakistan",
+  "year": 2023,
+  "area": "Civil and property law",
+  "judge": "Ijaz ul Ahsan, J.",
+  "case_no": "Civil Appeals Nos. 140-L, 141-L and 142-L of 2015",
+  "bench": "Ijaz ul Ahsan, Munib Akhtar and Sayyed Mazahar Ali Akbar Naqvi, JJ.",
+  "keywords": [
+   "interest on excess compensation",
+   "section 28 Land Acquisition Act",
+   "section 34 interest riba",
+   "one-year average price",
+   "National Highway Authority",
+   "enhancement of compensation"
+  ],
+  "principle": "The one-year average of sales before the section 4 notification is only one way of finding market value and not an absolute yardstick. After the 1969 amendment, a court that enhances compensation must award 8% compound interest on the excess under section 28. Interest under section 34 is statutory and compensatory, is not riba, and cannot be withheld.",
+  "facts": [
+   "Notifications under section 4 dated 16.06.1987 initiated acquisition of the respondents' land for the National Highway (Mian Channu to Sahiwal section). Awards under section 11 were announced in 1994. On the respondents' reference petitions, the Senior Civil Judge, Sahiwal enhanced the compensation.",
+   "On 20.01.2015 the Lahore High Court upheld the enhancement, held the respondents entitled to interest on the excess from the date possession was taken until payment, and raised the interest rate from 6% to 8% per annum. NHA appealed."
+  ],
+  "issue": "Whether compensation fixed on the one-year market average was adequate, whether the High Court could raise interest on excess compensation from 6% to 8%, and whether interest under section 34 of the Land Acquisition Act 1894 is prohibited riba.",
+  "law": "Sections 4, 6, 11, 23, 24, 28 and 34, Land Acquisition Act 1894; Land Acquisition (West Pakistan Amendment) Act 1969; Punjab Land Acquisition Rules 1983; Article 24, Constitution of Pakistan 1973.",
+  "arguments": [
+   "For NHA: the Collector had fixed compensation at the one-year market average for 1993-94; the evidence was misread; the High Court had no power to substitute 8% compound interest for 6% simple interest; and section 34 interest is contrary to the Shariat Appellate Bench decision in Muhammad Aslam Khaki v. Muhammad Hashim (PLD 2000 SC 225)."
+  ],
+  "holding": [
+   "Section 23 lists six matters, and all but the first concern the loss the owner suffers. Courts must be considerate towards owners whose property is taken against their will. Following Pakistan Burmah Shell (1993 SCMR 1700), the one-year average is merely one mode of assessment. Location, potentiality and comparable transactions must also be weighed. The concurrent findings enhancing compensation were well reasoned.",
+   "Since the 1969 amendment, section 28 leaves no discretion on the rate. Once compensation is enhanced, compound interest at 8% on the differential must follow, so the High Court's modification was correct.",
+   "Section 34 is a standalone provision. It penalises the State for not paying or depositing compensation when it takes possession. Unlike riba, which arises in consensual financial dealings, compulsory acquisition is a unilateral act by an unequal party, and the interest compensates for the time lag. Following Sheikh Muhammad Ilyas Ahmed (PLD 2016 SC 64), the benefit is statutory and cannot be withheld."
+  ],
+  "key_passages": [
+   {
+    "para": "9",
+    "text": "One year's average of the sales taking place before the publication of the notification under section 4 of similar land is merely one of the modes for ascertaining the market value and is not an absolute yardstick for assessment."
+   },
+   {
+    "para": "12",
+    "text": "Whilst riba/usury may be predatory in nature, the interest under Section 34 of the LAA 1894 is beneficial since it ensures that property owners are compensated in a timely manner."
+   }
+  ],
+  "precedents": [
+   "Pakistan Burmah Shell Ltd. v. Province of NWFP (1993 SCMR 1700)",
+   "Sheikh Muhammad Ilyas Ahmed v. Pakistan (PLD 2016 SC 64)",
+   "Muhammad Aslam Khaki v. Muhammad Hashim (PLD 2000 SC 225)"
+  ],
+  "order": "Appeals dismissed; High Court judgments of 20.01.2015 upheld. No order as to costs."
+ },
+ {
+  "case": "Muhammad Ramzan v. Member (Judicial-II), Board of Revenue, Punjab",
+  "citation": "2025 SCMR 174",
+  "court": "Supreme Court of Pakistan",
+  "year": 2025,
+  "area": "Civil and property law",
+  "judge": "Amin-ud-Din Khan, J.",
+  "case_no": "Civil Appeals Nos. 936 to 938 of 2012",
+  "bench": "Yahya Afridi, Amin-ud-Din Khan and Ayesha A. Malik, JJ.",
+  "keywords": [
+   "shamlat deh",
+   "partition of shamlat",
+   "Ala Malik Adna Malik",
+   "MLR 64",
+   "hasab rasad khewat",
+   "wajib-ul-arz",
+   "Board of Revenue"
+  ],
+  "principle": "Shamlat deh belongs to the whole proprietary body of the village and is to be distributed in proportion to each owner's share in the proprietary khata (hasab rasad khewat), not according to possession. Possession of shamlat land without any right in the proprietary khata confers no right. The High Court under Article 199, or the Supreme Court under Article 185, cannot create a property right that has no basis in law.",
+  "facts": [
+   "The dispute concerned about 96,000 kanals of shamlat deh (khata No. 304) in village Daggar Aulakh, District Bhakkar, a matter in litigation since the 1960s. In an earlier round (Ladhoo v. B.O.R., 1991 MLD 99), the Lahore High Court rejected the former Ala Maliks' claim to the whole shamlat, and the Supreme Court dismissed their petitions and review in 1991.",
+   "Mutations Nos. 2064 to 2067 sanctioned in February 1994 distributed the shamlat among the village proprietary body by hasab rasad khewat. The appellants, who were in possession of shamlat land, challenged them. The Collector, EDO (Revenue) and Member (Judicial-II), Board of Revenue (30.03.2005) upheld the mutations under the wajib-ul-arz. The Lahore High Court dismissed the writ petitions on 20.07.2010, and leave was granted to examine whether shamlat is distributed by possession or by proprietary share."
+  ],
+  "issue": "Whether, after the abolition of Ala Malkiat by MLR 64, persons in possession of shamlat deh acquire proprietary rights in it on the basis of possession, or whether shamlat must be distributed among the village proprietary body according to their shares.",
+  "law": "Paragraphs 3, 6, 13 and 22, West Pakistan Land Reforms Regulation 1959 (MLR 64), and Notification dated 03.03.1960; section 37, Land Revenue Act 1887 (section 45, Land Revenue Act 1967); Articles 185 and 199, Constitution of Pakistan 1973.",
+  "arguments": [
+   "For the appellants: paragraph 22 of MLR 64 abolished Ala Malkiat, paragraph 3 overrides the wajib-ul-arz, and the 1990 and 1991 judgments had recognised their right to retain land in their possession as full proprietors.",
+   "For the respondents and the Province: shamlat is distributed by share in the village proprietary body, not possession; the Member, Board of Revenue confirmed there is no other formula."
+  ],
+  "holding": [
+   "The majority held that the earlier litigation concerned only the Ala Maliks' claim to the entire shamlat. It created no rights for the present appellants. Their reading picked words out of the earlier judgments, and the full paragraphs said otherwise.",
+   "The appellants admitted they were not recorded Adna Maliks or Ala-khud-Adna Maliks in the proprietary khata. Possession alone gave them nothing, and courts exercising constitutional jurisdiction cannot create a right where none exists. Granting proprietary rights on another basis is a matter of government policy or legislation.",
+   "Under paragraph 6 of the 1960 Notification, Adna Maliks became full proprietors of land they held, and an Ala Malik with no Adna Malik under him became full proprietor (Ala-khud-Adna Malik). These two categories form the village proprietary body, and shamlat is shared between them in proportion to their proprietorship. Hasab rasad khewat and hissa hasab rasad khewat jama bandobast qanuni are interchangeable terms. Paragraph 3 of MLR 64 did not help because no right had been created in the appellants' favour."
+  ],
+  "key_passages": [
+   {
+    "para": "7",
+    "text": "the High Court while dealing with the matter under Article 199 or this Court while dealing the matter under Article 185 of the Constitution of Islamic Republic of Pakistan, 1973 cannot create a new right in favour of any of the parties before the Court."
+   },
+   {
+    "para": "10",
+    "text": "If anyone is in possession on the shamlat land without having any right in the proprietorship khata, he has absolutely no right for grant of Shamlat land."
+   }
+  ],
+  "precedents": [
+   "Ladhoo v. Board of Revenue (1991 MLD 99)",
+   "Karim Bakhsh v. The State (PLD 1980 Rev. 55)",
+   "Faqir Muhammad v. Mst. Alam Bibi (PLD 1982 Rev. 10)",
+   "Muhammad Saleem Shah v. Aziz ur Rehman Shah (PLD 2002 SC 280)",
+   "Karamat Hussain v. Natho Khan (2007 CLC 1391)"
+  ],
+  "order": "Appeals dismissed by majority (Amin-ud-Din Khan and Yahya Afridi, JJ.); Ayesha A. Malik, J. dissented."
+ },
+ {
+  "case": "Allah Dina v. Ikhtiar Khan",
+  "citation": "2020 CLC 963",
+  "court": "Balochistan High Court",
+  "year": 2020,
+  "area": "Civil and property law",
+  "judge": "Rozi Khan Barrech, J.",
+  "case_no": "Civil Revision Petition No. (S)35 of 2015",
+  "bench": "Rozi Khan Barrech, J. (single bench)",
+  "keywords": [
+   "partition of shamilat",
+   "section 135 Land Revenue Act",
+   "section 141 question of title",
+   "section 172 bar of jurisdiction",
+   "civil court jurisdiction",
+   "return of plaint"
+  ],
+  "principle": "Partition of a joint estate or holding lies exclusively with the Revenue Officer under sections 135 to 150 of the West Pakistan Land Revenue Act 1967, and section 172(2)(xviii) bars civil courts from claims for partition. Where the parties admit each other's shares and there is no genuine dispute of title, a civil suit for partition is not maintainable. Questions of title arising in partition are dealt with through the section 141 procedure.",
+  "facts": [
+   "The petitioners sued in Sibi for a declaration that they were joint owners of shamilat land (Khasra No. 1017) and for partition and an injunction. They alleged that respondent No. 1, a shareholder entitled to about 31 rods out of 1,353 rods, had occupied nearly the whole khasra.",
+   "The revenue record showed more than a hundred shareholders with specified shares, and in 2011 all shareholders, including the petitioners, had applied to the Assistant Commissioner, Sibi for partition. That application was still pending. After evidence, the Senior Civil Judge returned the plaint under Order VII Rule 10 CPC for presentation to the revenue court (19.03.2015). The Additional District Judge dismissed the appeal (30.04.2015), and the petitioners filed a civil revision."
+  ],
+  "issue": "Whether a civil court has jurisdiction over a suit for partition of joint shamilat land when partition proceedings are pending before the Revenue Officer and there is no genuine dispute of title.",
+  "law": "Sections 53, 135, 141, 145 and 172(2)(xviii), West Pakistan Land Revenue Act 1967; section 115, Order VII Rule 10 and Order XLIII Rule 1, Code of Civil Procedure 1908.",
+  "arguments": [
+   "For the petitioners: respondent No. 1 denied their ownership and an issue on title was framed, so the civil court had jurisdiction despite the statutory bar.",
+   "For respondent No. 1 and the State: the land was admittedly shamilat with fixed shares, and partition was already pending before the revenue hierarchy."
+  ],
+  "holding": [
+   "Revenue courts cannot decide disputed title, but here the parties' shares were not denied. The real grievance was that one co-sharer occupied more than his share, which is a matter of partition.",
+   "Under section 141, where a question of title arises, the Revenue Officer may decline partition until a competent court decides it, require a party to file a civil suit within 90 days, or decide the question himself as a civil court, with an appeal as from a Civil Judge's decree. Section 135(b) applies where shares have already been established by a decree. Sections 135 and 141 must be read together, and partition matters vest exclusively in the Revenue Officer.",
+   "Section 172(2)(xviii) expressly excludes civil jurisdiction over any claim for partition of an estate or holding, except a question of title. Since partition was already pending before the Assistant Commissioner, the trial court lacked jurisdiction. The concurrent findings showed no illegality."
+  ],
+  "key_passages": [
+   {
+    "para": "11",
+    "text": "sections 135 and 141 of the Act, 1967 are not to be read in isolation, but they are to be read together . In view of the same the matters pertaining to partition of landed property exclusively vests with Revenue Officer."
+   }
+  ],
+  "order": "Civil revision petition dismissed; return of the plaint for presentation before the revenue forum upheld. No order as to costs."
+ },
+ {
+  "case": "Imran Ahmad Khan Niazi v. Federation of Pakistan",
+  "citation": "PLD 2024 SC 102",
+  "court": "Supreme Court of Pakistan",
+  "year": 2024,
+  "judge": "Umar Ata Bandial, C.J.",
+  "case_no": "Constitution Petition No. 21 of 2022 and C.M.A. No. 5029 of 2022",
+  "bench": "Umar Ata Bandial, C.J., Ijaz ul Ahsan and Syed Mansoor Ali Shah, JJ.",
+  "keywords": [
+   "NAB amendments 2022",
+   "Rs.500 million threshold",
+   "Article 184(3)",
+   "corrupt and dishonest means",
+   "plea bargain revocation",
+   "elected holders of public office",
+   "section 9(a)(v) NAO"
+  ],
+  "principle": "Legislation that removes elected holders of public office from the only accountability law and forum available for their corruption, without providing an alternative, grants blanket immunity offending Articles 9, 14, 24 and 25 of the Constitution and may be struck down under Article 184(3). The majority held that an accused cannot be allowed to resile from a court-approved plea bargain.",
+  "facts": [
+   "The petitioner, a former Prime Minister, filed a petition under Article 184(3) challenging the National Accountability (Amendment) Act, 2022 and the National Accountability (Second Amendment) Act, 2022. Among other things, the amendments raised the NAB's minimum pecuniary threshold in section 5(o) to Rs.500 million, created exceptions to the application of the Ordinance in section 4, added the words 'through corrupt and dishonest means' and Explanation II to section 9(a)(v), omitted sections 14 and 21(g), and added a second proviso to section 25(b) letting an accused revoke a plea bargain.",
+   "The first hearing took place on 19.07.2022. A later 2023 amendment provided for transferring pending inquiries, investigations and references to other fora. Following the amendments, 544 references were returned to the NAB, and the Chairman NAB issued a guideline on 08.08.2023 seeking their revival before the Accountability Courts."
+  ],
+  "issue": "Whether the 2022 amendments to the National Accountability Ordinance, 1999 were unconstitutional for granting immunity to holders of public office and interfering with judicial functions, and whether the petition was maintainable under Article 184(3).",
+  "law": "Sections 4, 5(o), 9(a)(v), 14, 15(a), 21(g) and 25(b), National Accountability Ordinance, 1999; National Accountability (Amendment) Act, 2022; National Accountability (Second Amendment) Act, 2022; National Accountability (Amendment) Act, 2023; sections 5(1)(e) and 5(3), Prevention of Corruption Act, 1947; Articles 9, 14, 24, 25, 62(1)(f) and 184(3), Constitution.",
+  "arguments": [
+   "For the respondent Federation: elected holders of public office could still be tried under the Prevention of Corruption Act, 1947 and the PPC, and the returned references could be revived and forwarded to other fora."
+  ],
+  "holding": [
+   "The majority held that elected holders of public office were not triable under the 1947 Act or the PPC. This was why Parliament enacted the Holders of Representative Offices (Prevention of Misconduct) Act, 1976 and its successors, the NAB Ordinance being the latest. Raising the threshold to Rs.500 million therefore granted elected office holders retrospective and prospective immunity with no other forum available. That offended Articles 9, 14, 24 and 25 and the honesty requirement of Article 62(1)(f).",
+   "Persons in the service of Pakistan can be tried under the 1947 Act for the offences in section 9(a)(i)-(v), so the threshold remained valid for them for those offences. It was void for the offences in section 9(a)(vi)-(xii), which have no equivalent in the 1947 Act, because discharging accused persons without trial amounted to a legislative judgment. The Chairman NAB's guideline could not give Accountability Courts jurisdiction over returned references, since those were no longer pending before them.",
+   "The words 'through corrupt and dishonest means' and Explanation II in section 9(a)(v) were struck down for references against elected holders of public office, and sections 14 and 21(g) were restored. The second proviso to section 25(b) was struck down because it nullified court-approved plea bargains, violated the independence of the judiciary, and let accused persons escape the disqualification in section 15(a).",
+   "Syed Mansoor Ali Shah, J. dissented. He held that the case concerned the paramountcy of Parliament and the separation of powers, that 'what Parliament has done, Parliament can undo', and that no fundamental right had been shown to be clearly violated. He would have dismissed the petition."
+  ],
+  "key_passages": [
+   {
+    "para": "31",
+    "text": "Such blanket immunity offends Articles 9, 14, 23 and 24 of the Constitution because it permits and encourages the squandering of public assets and wealth by elected holders of public office as there is no forum for their accountability."
+   },
+   {
+    "para": "46",
+    "text": "Therefore, allowing an accused person to renege from his plea bargain would be tantamount to conferring an unlawful benefit on him i.e., he would escape the consequences stipulated in Section 15(a) of the NAB Ordinance."
+   }
+  ],
+  "precedents": [
+   "Mehmood Akhtar Naqvi v. Federation of Pakistan (PLD 2012 SC 1089)",
+   "Province of Punjab v. National Industrial Cooperative Credit Corporation (2000 SCMR 567)",
+   "Khan Asfandyar Wali v. Federation of Pakistan (PLD 2001 SC 607)"
+  ],
+  "order": "Petition allowed by a majority of 2:1 (Syed Mansoor Ali Shah, J. dissenting). The impugned provisions were declared void to the extent stated, and inquiries, investigations and references disposed of under the struck-down provisions were restored to the relevant fora.",
+  "area": "White-collar and cybercrime"
+ },
+ {
+  "case": "The State v. Anwar Saif Ullah Khan",
+  "citation": "PLD 2016 SC 276",
+  "court": "Supreme Court of Pakistan",
+  "year": 2016,
+  "judge": "Asif Saeed Khan Khosa, J.",
+  "case_no": "Criminal Appeal No. 264 of 2006",
+  "bench": "Asif Saeed Khan Khosa, Umar Ata Bandial and Iqbal Hameed-ur-Rehman, JJ.",
+  "keywords": [
+   "misuse of authority",
+   "section 9(a)(vi) NAO",
+   "section 14(d) presumption",
+   "mens rea",
+   "political appointments",
+   "appeal against acquittal"
+  ],
+  "principle": "Under section 9(a)(vi) read with section 14(d) of the NAO, the prosecution must first make out a reasonable case, after which the burden shifts to the accused. A mere procedural irregularity is not misuse of authority. A conscious and wilful use of authority for a purpose the law does not intend, to give undue benefit to others, establishes mens rea.",
+  "facts": [
+   "The respondent was Federal Minister for Petroleum and Natural Resources from 28.11.1994 to 05.11.1996. A reference filed under the Ehtesab Ordinance, 1996 was transferred to the Accountability Court, Lahore under the NAO. It alleged that he prevailed on the Chairman, OGDC to appoint 145 persons recommended by parliamentarians, relaxing the rules to do so.",
+   "On 30.11.2000 the Accountability Court convicted him under section 3(1)(d) of the Ehtesab Ordinance read with section 35 NAO. He was sentenced to one year's simple imprisonment and a fine of Rs.50,00,000, and disqualified under section 15. The Lahore High Court acquitted him on 13.06.2002, finding no criminal intent. The State appealed by leave granted on 10.05.2006."
+  ],
+  "issue": "Whether the respondent's approval of 145 appointments after relaxing the rules was misuse of authority with criminal intent, or only a procedural irregularity.",
+  "law": "Sections 9(a)(vi), 14(d), 15 and 35, National Accountability Ordinance, 1999; section 3(1)(d), Ehtesab Ordinance, 1996; Articles 12, 18 and 25, Constitution.",
+  "arguments": [
+   "For the State: the actus reus was admitted, and the only motive was to oblige parliamentarians, which was criminally culpable.",
+   "For the respondent: he acted on advice that he could relax the rules under a prevailing practice, the Chairman made the appointments, and the High Court's view was a reasonable one."
+  ],
+  "holding": [
+   "Reviewing Pir Mazharul Haq, Mansur-ul-Haque, M. Idrees Ghauri and Wahid Bakhsh Baloch, the majority summarised the law. Misuse of authority is a wrong and improper exercise of authority for a purpose not intended by law, done with conscious knowledge that the act lacks lawful authority, for illegal gain or undue benefit.",
+   "The record showed that the Chairman had written on 16.10.1996 that OGDC's workforce was already considerably in excess of its requirements. The same day, the respondent relaxed unidentified rules 'as a special case' without recording reasons. All 145 appointment letters were issued that day and sent to his own staff officer for delivery to the recommending parliamentarians. This was not an irregularity. He wilfully bulldozed the procedure to please political allies, which established mens rea, and he failed to rebut the section 14(d) presumption.",
+   "The High Court had not read the crucial record properly, which justified interfering with the acquittal. Umar Ata Bandial, J. dissented. In his view the applicable offence was the 1977 one, no corrupt or dishonest means were shown, and the respondent lacked knowledge of illegality, so he would have dismissed the appeal."
+  ],
+  "key_passages": [
+   {
+    "para": "16",
+    "text": "the case in hand was not a case of a mere irregularity in appointments but was a case of the respondent willfully bulldozing the regular procedure, forcing his will upon another vested with jurisdiction"
+   },
+   {
+    "para": "10",
+    "text": "a mere procedural irregularity in the exercise of jurisdiction may not amount to misuse of authority so as to constitute an offence under section 9(a)(vi) of the National Accountability Ordinance, 1999"
+   }
+  ],
+  "precedents": [
+   "Pir Mazharul Haq v. State (PLD 2005 SC 63)",
+   "Mansur-ul-Haque v. Government of Pakistan (PLD 2008 SC 166)",
+   "State v. M. Idrees Ghauri (2008 SCMR 1118)",
+   "Wahid Bakhsh Baloch v. State (2014 SCMR 985)",
+   "Khan Asfandyar Wali v. Federation of Pakistan (PLD 2001 SC 607)",
+   "Ghulam Sikandar v. Mamaraz Khan (PLD 1985 SC 11)",
+   "Mushtaq Ahmad Mohal v. Lahore High Court (1997 SCMR 1043)"
+  ],
+  "order": "Appeal allowed by majority of 2:1 (Umar Ata Bandial, J. dissenting). The High Court's acquittal of 13.06.2002 was set aside and the Accountability Court's conviction and sentence were restored, but the fine was remitted because of the passage of time.",
+  "area": "White-collar and cybercrime"
+ },
+ {
+  "case": "The State v. M. Idrees Ghauri",
+  "citation": "2008 SCMR 1118",
+  "court": "Supreme Court of Pakistan",
+  "year": 2008,
+  "judge": "Muhammad Nawaz Abbasi, J.",
+  "case_no": "Criminal Appeals Nos. 438 to 442 of 2003",
+  "bench": "Muhammad Nawaz Abbasi, Muhammad Qaim Jan Khan and Muhammad Moosa K. Leghari, JJ.",
+  "keywords": [
+   "misuse of authority",
+   "section 9(a)(vi) NAO",
+   "mens rea",
+   "good faith",
+   "section 14(d) presumption",
+   "jurisdictional defect"
+  ],
+  "principle": "An offence under section 9(a)(vi) NAO is not one of strict liability. Its mens rea has two elements, conscious misuse of authority and illegal gain or undue benefit, and the prosecution must prove both before a presumption under section 14(d) can arise. A mere jurisdictional defect in an act done in good faith, without motive or gain, is not corruption.",
+  "facts": [
+   "Major (R) Tariq Javed Afridi, Managing Director of the Cholistan Development Authority, Bahawalpur, had applied to the Board of Revenue for the powers of a Collector under the Colonization of Government Lands (Punjab) Act, 1912. Without waiting for the formal conferment, he exercised those powers. He granted proprietary rights and conveyance deeds to about 800 persons and allotted alternate land to affectees of Lal Sohanra Park.",
+   "In two NAB references the Accountability Court, Lahore convicted him under section 9(a)(vi) read with section 10(a). He received 3 and 6 years' RI with fines and 10 years' disqualification. On 19.01.2002 the Lahore High Court upheld the convictions, reduced the sentence to the period already served and set aside the fines. It also acquitted his co-accused, the office Superintendent Idrees Ghauri. The accused and the State both appealed by leave."
+  ],
+  "issue": "Whether exercising a Collector's powers before their formal conferment, in good faith and without illegal gain, constitutes corruption and corrupt practices under section 9(a)(vi) NAO.",
+  "law": "Sections 9(a)(vi), 10(a), 14(d), 15 and 18, National Accountability Ordinance, 1999; Colonization of Government Lands (Punjab) Act, 1912.",
+  "arguments": [
+   "For the State: once the initial burden is discharged, guilt may be presumed under section 14(d), and acting knowingly without power gave rise to an inference of ulterior motive.",
+   "For the accused: there was no evidence of illegal gain or pecuniary advantage, and the act was at most an irregularity that the later conferment of powers had cured."
+  ],
+  "holding": [
+   "Misuse of authority means a wrong and improper exercise of authority for a purpose not intended by law, and both actus reus and mens rea must be proved. Mens rea here means acting in disregard of the law with conscious knowledge of lacking authority, for illegal gain or undue benefit.",
+   "Section 14(d) does not relieve the prosecution of its initial burden. A presumption of guilt arises only after preliminary facts establishing a reasonable case are proved. Both courts below had raised the presumption although the High Court itself found no personal gain or pecuniary advantage, which was a misconception of law.",
+   "The appellant had acted on revenue records and staff reports to give the affectees their due, and the powers were later conferred on him. He committed no actionable wrong. The Court also said the legislature should amend the harsh and oppressive provisions of the Ordinance."
+  ],
+  "key_passages": [
+   {
+    "para": "12",
+    "text": "The offence of corruption and corrupt practices within the meanings of section 9(a)(vi) of the Ordinance, is not an offence of strict liability"
+   },
+   {
+    "para": "15",
+    "text": "unless the prosecution to the satisfaction of Court succeeds in discharging the initial burden of proving the allegation, no presumption of guilt can be raised to shift burden of disproving the allegation to the accused."
+   }
+  ],
+  "precedents": [
+   "Khan Asfandyar Wali v. Federation of Pakistan (PLD 2001 SC 607)"
+  ],
+  "order": "Criminal Appeals Nos. 441 and 442 of 2003 were allowed, and Major (R) Tariq Javed Afridi was acquitted in both references. The State's Criminal Appeals Nos. 438, 439 and 440 of 2003, including the appeal against Idrees Ghauri's acquittal, were dismissed.",
+  "area": "White-collar and cybercrime"
+ }
+]

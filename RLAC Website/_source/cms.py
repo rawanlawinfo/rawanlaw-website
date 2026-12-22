@@ -35,7 +35,11 @@ def post_img(i):
 def cms_load_insights():
     taken = {p[1] for p in POSTS}
     new = []
+    import datetime as _cdt
+    today = (_cdt.datetime.now(_cdt.timezone.utc) + _cdt.timedelta(hours=5)).date().isoformat()
     for d in sorted(_cms_load("insights"), key=lambda x: str(x.get("date", "")), reverse=True):
+        if str(d.get("date", ""))[:10] > today:
+            continue  # scheduled for a later date
         title = str(d.get("title", "")).strip()
         body = str(d.get("body", "")).strip()
         if not title or not body:

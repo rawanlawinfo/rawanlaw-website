@@ -83,7 +83,7 @@ def build_case_law():
 </section>
 """
         page(slug + ".html", title[:90], f'{c["case"]}, {c["citation"]} ({c["court"]}): facts, issue, law, holding and order. {c.get("area", "")} case summary.'[:300],
-             body, f'<script type="application/ld+json">{json.dumps(ld)}</script>' + chr(10), active="insights.html")
+             body, f'<script type="application/ld+json">{json.dumps(ld)}</script>' + chr(10), active="case-summaries.html")
         out.append(slug + ".html")
 
     areas = sorted({c.get("area", "") for c in cases if c.get("area")})
@@ -117,5 +117,5 @@ def build_case_law():
  </div>
 </section>
 """
-    page("case-summaries.html", "Case summaries: Pakistani judgments by subject", "Searchable summaries of Supreme Court and High Court judgments of Pakistan: facts, issue, law, holding and order. Criminal, family, property, constitutional, service, tax and more.", body, active="insights.html")
+    page("case-summaries.html", "Case summaries: Pakistani judgments by subject", "Searchable summaries of Supreme Court and High Court judgments of Pakistan: facts, issue, law, holding and order. Criminal, family, property, constitutional, service, tax and more.", body, active="case-summaries.html")
     return ["case-summaries.html"] + out

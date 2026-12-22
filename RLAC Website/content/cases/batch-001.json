@@ -183,15 +183,44 @@
    "CNSA 1997",
    "Rule 6"
   ],
-  "facts": "The State appealed against acquittals of persons charged under the Control of Narcotic Substances Act 1997. The reports of the Government Analyst did not set out the full testing protocols, and the prosecution had not established safe custody and transmission of the samples from recovery to the laboratory.",
+  "facts": [
+   "These appeals by the State through the Anti-Narcotics Force challenged acquittals by the Balochistan High Court in five separate cases under section 9(c) of the Control of Narcotic Substances Act 1997. The recoveries ranged from 9 kg of charas to 10.5 kg and 45 kg of opium, 90 kg of charas and 87 kg of heroin, and the trial courts had imposed sentences from 11 years to life imprisonment.",
+   "The High Court acquitted in each case because the Government Analyst's report did not state the protocols of the tests applied and, in some cases, bore one signature instead of two. In two cases it also found that safe custody and safe transmission of the sample to the laboratory were not proved (in one, the sample reached the laboratory weeks after recovery with no explanation; in another, the officer who carried it was not produced). The State also sought enhancement of a sentence and forfeiture of assets."
+  ],
   "issue": "Whether the Control of Narcotic Substances (Government Analysts) Rules 2001 are mandatory, and whether an analyst report lacking testing protocols, or a break in the chain of custody, can support a conviction.",
   "law": "Sections 9(c), 36 and 77, Control of Narcotic Substances Act 1997; Rules 4, 5 and 6, Control of Narcotic Substances (Government Analysts) Rules 2001.",
   "holding": [
-   "Rule 5 is directory, but Rule 6 is mandatory: the analyst report must record the full protocols of the tests applied. A report without them is inconclusive and cannot sustain a conviction.",
-   "The prosecution must also prove an unbroken and secure chain of custody from recovery to receipt of the sample in the laboratory. Any break makes the report unreliable."
+   "The chain of custody starts with the recovery and covers separating representative samples and sending them to the laboratory. It must be unbroken, safe and secure. Any break casts doubt on the report and makes it incapable of sustaining a conviction (Amjad Ali, 2012 SCMR 577; Ikramullah, 2015 SCMR 1002).",
+   "Whether a rule is mandatory or directory depends on the object of the statute and whether the provision goes to the essence of the thing to be done. The report of the Government Analyst under section 36(2) is admissible without formal proof and conclusive unless rebutted, so it is pivotal to the Act.",
+   "Rule 5 sets out best practice for examining samples; substantial compliance is enough. Rule 6 requires the report to give the result with full protocols of the test applied, meaning a step-by-step description of each test, reagents and evaluation criteria. Without them the report is inconclusive and unreliable and cannot support a conviction.",
+   "The two-signature and quadruplicate requirements in Rule 6 are directory, since section 36 requires only the analyst's signature. Rule 4(2) (dispatch within 72 hours) is also directory, but directory rules still require substantial compliance."
   ],
-  "order": "State appeals dismissed; acquittals maintained.",
-  "source": "https://pakistancaselaw.com/case/170460"
+  "order": [
+   "All the State's appeals against acquittal dismissed, together with the appeal for enhancement of sentence and the appeal and petition for forfeiture of property.",
+   "The Federal and Provincial Governments directed to ensure that Government Analysts are qualified under Rule 3 and that narcotics testing protocols follow common international standards (such as UNODC, SWGDRUG or ISO 17025), with disciplinary action for non-compliance."
+  ],
+  "source": "https://pakistancaselaw.com/case/170460",
+  "case_no": "Criminal Appeals Nos. 523, 524, 525, 452 and 494 of 2017 and Nos. 22 and 51 of 2018, with Criminal Petition No. 94-Q of 2017",
+  "bench": "Asif Saeed Khan Khosa, Syed Mansoor Ali Shah and Maqbool Baqar, JJ.",
+  "principle": "Rule 6 of the Control of Narcotic Substances (Government Analysts) Rules 2001 is mandatory to the extent that the analyst's report must state the full protocols of the tests applied; a report without them is inconclusive and cannot sustain a conviction. The prosecution must also prove an unbroken, safe chain of custody of the sample from recovery to the laboratory. Rule 5, and the two-signature and quadruplicate requirements, are directory.",
+  "key_passages": [
+   {
+    "para": "9",
+    "text": "The prosecution must establish that the chain of custody was unbroken, unsuspicious, indubitable, safe and secure."
+   },
+   {
+    "para": "20",
+    "text": "We conclude that Rule 5 of the Rules is directory while Rule 6 is mandatory to the extent that the full protocols ought to be mentioned in the Report of the Government Analyst."
+   }
+  ],
+  "precedents": [
+   "Amjad Ali v. State, 2012 SCMR 577",
+   "Ikramullah v. State, 2015 SCMR 1002",
+   "Taimoor Khan v. State, 2016 SCMR 621 (explained)",
+   "Muhammad Sarfraz v. State, 2017 SCMR 1874",
+   "Gul Alam v. State, 2011 SCMR 624",
+   "Tariq Mehmood v. State, PLD 2009 SC 39"
+  ]
  },
  {
   "case": "Nawab Syed Raunaq Ali and others v. Chief Settlement Commissioner and others",

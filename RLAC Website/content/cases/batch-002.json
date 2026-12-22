@@ -1,0 +1,376 @@
+[
+ {
+  "case": "Muhammad Bashir v. Station House Officer, Okara Cantt. and others",
+  "citation": "PLD 2007 SC 539",
+  "court": "Supreme Court of Pakistan",
+  "year": 2007,
+  "area": "Criminal law",
+  "judge": "Khalil-ur-Rehman Ramday, J.",
+  "keywords": [
+   "FIR registration",
+   "section 154 CrPC",
+   "22-A CrPC",
+   "Justice of the Peace",
+   "cognizable offence",
+   "quashing FIR"
+  ],
+  "facts": "An application for registration of an FIR was dismissed by the Ex-officio Justice of the Peace. An FIR was later registered, but the Lahore High Court quashed it because the complainant had not disclosed the earlier dismissal.",
+  "issue": "Whether the SHO can refuse to register an FIR, or inquire into its truth, when the information discloses a cognizable offence; and what is the scope of the Justice of the Peace's power under section 22-A(6) CrPC.",
+  "law": "Sections 22-A(6), 154, 155, 157 and 173 CrPC; Police Rules 1934; Article 199, Constitution.",
+  "holding": [
+   "The SHO must record an FIR whenever the information discloses a cognizable offence. He has no power to refuse, or to hold an inquiry into whether the information is true or false before registration.",
+   "Under section 22-A(6), the Justice of the Peace only checks whether a cognizable offence is disclosed and, if so, directs registration; he does not judge veracity. Registration of an FIR is not a discretionary relief, and a crime is an offence against the State, so non-disclosure of the earlier application was no ground to quash the FIR."
+  ],
+  "order": "Order accordingly. Order of the Justice of the Peace and the High Court's quashing order set aside; FIR revived.",
+  "source": "https://pakistancaselaw.com/case/116427"
+ },
+ {
+  "case": "Messrs Mustafa Impex, Karachi v. Government of Pakistan",
+  "citation": "PLD 2016 SC 808",
+  "court": "Supreme Court of Pakistan",
+  "year": 2016,
+  "area": "Constitutional and administrative law",
+  "judge": "Mian Saqib Nisar, J.",
+  "keywords": [
+   "Federal Government",
+   "Article 90",
+   "Cabinet",
+   "Rules of Business 1973",
+   "sales tax notifications",
+   "Rule 16(2)"
+  ],
+  "facts": "Sales tax notifications changing tax rates and withdrawing exemptions were issued by the Revenue Division with the approval of the Secretary and the Adviser to the Prime Minister, without the Federal Cabinet's approval. Importers challenged them.",
+  "issue": "What is the Federal Government under Article 90 of the Constitution, and can the Prime Minister, a Minister or a Secretary alone exercise statutory powers given to the Federal Government?",
+  "law": "Articles 90, 91, 97 and 99, Constitution of Pakistan 1973; Rules of Business 1973 (including Rule 16(2)); sections 3, 8, 13 and 71, Sales Tax Act 1990.",
+  "holding": [
+   "The Federal Government means the Federal Cabinet, that is the Prime Minister and Federal Ministers acting collectively. The Prime Minister, a Minister or a Secretary cannot alone exercise powers vested in the Federal Government, especially in fiscal matters.",
+   "The Rules of Business are mandatory. Rule 16(2), which let the Prime Minister bypass the Cabinet, was struck down. Notifications issued without Cabinet approval were without lawful authority."
+  ],
+  "order": "Appeals allowed; impugned notifications declared invalid.",
+  "source": "https://pakistancaselaw.com/case/200711"
+ },
+ {
+  "case": "Muhammad Asif v. The State",
+  "citation": "2017 SCMR 486",
+  "court": "Supreme Court of Pakistan",
+  "year": 2017,
+  "area": "Criminal law",
+  "judge": "Dost Muhammad Khan, J.",
+  "keywords": [
+   "interested witnesses",
+   "indivisible credibility",
+   "withheld witness",
+   "identification in dark",
+   "302 PPC"
+  ],
+  "facts": "The appellant was convicted of murder; the Lahore High Court maintained the conviction but converted the death sentence to life imprisonment. The same related eyewitnesses had been disbelieved against co-accused, who were acquitted, and their presence at the scene appeared unnatural.",
+  "issue": "Whether related and interested eyewitnesses disbelieved against co-accused can be relied on to convict another accused without independent corroboration.",
+  "law": "Section 302 PPC; principles of appraisal of evidence.",
+  "holding": "No. Once witnesses are disbelieved for some accused, they cannot be believed against another without strong independent corroboration. The case also suffered from the unnatural conduct of the witnesses, withholding of independent witnesses, doubtful identification in darkness, an unproved motive, inconclusive serology of the blood-stained weapon, and conflict between medical and ocular evidence on the time of death.",
+  "order": "Appeal allowed. Conviction and sentence set aside; appellant acquitted.",
+  "source": "https://pakistancaselaw.com/case/214050"
+ },
+ {
+  "case": "Hashim Qasim v. The State",
+  "citation": "2017 SCMR 986",
+  "court": "Supreme Court of Pakistan",
+  "year": 2017,
+  "area": "Criminal law",
+  "judge": "Dost Muhammad Khan, J.",
+  "keywords": [
+   "circumstantial evidence",
+   "retracted confession",
+   "juvenile",
+   "sniffer dog",
+   "last seen",
+   "benefit to non-appealing co-accused"
+  ],
+  "facts": "The appellant was convicted of murder, sodomy and kidnapping and sentenced to death, with two co-accused sentenced to life; the Peshawar High Court upheld the convictions. The case rested on circumstantial evidence, a retracted judicial confession of a juvenile, private sniffer dog evidence, last-seen evidence and a motive raised later.",
+  "issue": "Whether a capital conviction can rest on a broken chain of circumstantial evidence, a juvenile's retracted confession recorded without safeguards, and sniffer dog evidence.",
+  "law": "Sections 302, 367, 377 and 34 PPC; sections 161, 164 and 382-B CrPC; Qanun-e-Shahadat Order 1984.",
+  "holding": [
+   "No. Circumstantial evidence must form an unbroken chain pointing only to the guilt of the accused. A juvenile's retracted confession recorded without proper safeguards and lacking independent corroboration cannot support a capital sentence.",
+   "Evidence from private sniffer dogs is not admissible as proof. The benefit of acquittal was also extended to a co-accused whose case was indistinguishable."
+  ],
+  "order": "Order accordingly. Appeals allowed and all accused acquitted.",
+  "source": "https://pakistancaselaw.com/case/214058"
+ },
+ {
+  "case": "Abdul Jabbar and another v. The State",
+  "citation": "2019 SCMR 129",
+  "court": "Supreme Court of Pakistan",
+  "year": 2019,
+  "area": "Criminal law",
+  "judge": "Manzoor Ahmad Malik, J.",
+  "keywords": [
+   "delay in FIR",
+   "doubtful presence",
+   "medical v ocular conflict",
+   "motive",
+   "benefit of doubt",
+   "302 PPC"
+  ],
+  "facts": "The appellants were convicted of murder under section 302(b)/34 PPC and sentenced to death; the High Court converted the sentences to life imprisonment. The FIR was delayed without explanation and conflicted with the deceased's own statement, and the presence of the eyewitnesses was doubtful.",
+  "issue": "Whether the convictions could be maintained despite delay, doubtful eyewitnesses, conflict between ocular and medical evidence, ineffective recoveries and an unproved motive.",
+  "law": "Sections 302(b), 34 and 109 PPC; sections 161 and 544-A CrPC.",
+  "holding": "No. Where there is a single loophole or glaring conflict in the prosecution case, or the presence of the eyewitnesses is not free from doubt, the benefit goes to the accused. The High Court erred in maintaining the convictions despite these defects.",
+  "order": "Appeals allowed. Convictions set aside; both appellants acquitted.",
+  "source": "https://pakistancaselaw.com/case/170768"
+ },
+ {
+  "case": "Naveed Asghar and others v. The State",
+  "citation": "PLD 2021 SC 600",
+  "court": "Supreme Court of Pakistan",
+  "year": 2021,
+  "area": "Criminal law",
+  "judge": "Syed Mansoor Ali Shah, J.",
+  "keywords": [
+   "death reference",
+   "reappraisal of evidence",
+   "circumstantial evidence",
+   "recovery",
+   "Article 10A",
+   "fair trial"
+  ],
+  "facts": "The petitioners were convicted of multiple murders, house trespass and robbery and sentenced to death. The case rested on circumstantial evidence: last-seen evidence and recoveries of a motorcycle, stolen property, blood-stained weapons and mobile phones.",
+  "issue": "What is the High Court's duty when deciding a death reference, and was the circumstantial evidence enough to convict?",
+  "law": "Sections 302(b), 392, 452 and 34 PPC; sections 374, 375, 376 and 423 CrPC; Articles 9, 10A and 14, Constitution.",
+  "holding": [
+   "In a death reference under sections 374 to 376 CrPC, the High Court must independently reappraise the whole evidence, which it failed to do.",
+   "Circumstantial evidence must form a complete chain that excludes every hypothesis of innocence. Material improvements by witnesses, recovered property never identified beforehand and blood-stained weapons without forensic matching made the evidence insufficient. The gravity of the crime cannot override the right to a fair trial or the benefit of doubt."
+  ],
+  "order": "Convictions and death sentences set aside; petitioners acquitted.",
+  "source": "https://pakistancaselaw.com/case/181989"
+ },
+ {
+  "case": "Mst. Sughra Begum and another v. Qaiser Pervez and others",
+  "citation": "2015 SCMR 1142",
+  "court": "Supreme Court of Pakistan",
+  "year": 2015,
+  "area": "Criminal law",
+  "judge": "Dost Muhammad Khan, J.",
+  "keywords": [
+   "chance witness",
+   "delay in FIR",
+   "corroboration",
+   "overwriting in police record",
+   "302 PPC"
+  ],
+  "facts": "Cross appeals were filed against a murder conviction and against the acquittal of co-accused. The prosecution relied on chance witnesses, the FIR was delayed without explanation, and police documents showed overwriting.",
+  "issue": "Whether a murder conviction can rest on chance witnesses and a delayed FIR, without independent corroboration, where co-accused on the same evidence were acquitted.",
+  "law": "Sections 107, 151 and 161 CrPC; principles of appraisal of evidence.",
+  "holding": "No. Chance witnesses are unreliable unless their presence is convincingly explained. Unexplained delay in the FIR casts serious doubt on the prosecution case. Corroboration must come from an independent source, not from the same witnesses. Where the convict's case cannot be distinguished from that of acquitted co-accused, conviction needs strong independent corroboration. Overwriting in police documents can make the whole case doubtful.",
+  "order": "Appeal of the convict allowed; conviction and sentences set aside and he was acquitted.",
+  "source": "https://pakistancaselaw.com/case/153434"
+ },
+ {
+  "case": "Engineer-in-Chief Branch v. Jalaluddin",
+  "citation": "PLD 1992 SC 207",
+  "court": "Supreme Court of Pakistan",
+  "year": 1992,
+  "area": "Service law",
+  "judge": "Abdul Qadeer Chaudhry, J.",
+  "keywords": [
+   "locus poenitentiae",
+   "illegal order",
+   "pay fixation",
+   "recovery of overpayment",
+   "section 21 General Clauses Act",
+   "Service Tribunal"
+  ],
+  "facts": "An employee's pay had been fixed under an order that lacked legal sanction. When the department withdrew it, the Federal Service Tribunal allowed his appeal. The department appealed.",
+  "issue": "Whether an illegal pay fixation order creates a vested right that cannot be withdrawn under the doctrine of locus poenitentiae, and whether amounts already paid can be recovered.",
+  "law": "Section 21, General Clauses Act 1897; doctrine of locus poenitentiae.",
+  "holding": "Locus poenitentiae (the power to recall an order before it takes effect, and the limit on that power afterwards) does not protect an order that is illegal. No one can acquire a permanent right under an order made without legal authority, and the authority may rescind it. However, money already received by the employee in good faith should not be recovered.",
+  "order": "Appeal accepted; the illegal fixation withdrawn, without recovery of amounts already paid.",
+  "source": "https://pakistancaselaw.com/case/200404"
+ },
+ {
+  "case": "Abdul Wahab and others v. HBL and others",
+  "citation": "2013 SCMR 1383",
+  "court": "Supreme Court of Pakistan",
+  "year": 2013,
+  "area": "Service law",
+  "judge": "Mian Saqib Nisar, J.",
+  "keywords": [
+   "Article 184(3)",
+   "public importance",
+   "non-statutory rules",
+   "private bank",
+   "function test",
+   "master and servant"
+  ],
+  "facts": "Some 310 former employees of Habib Bank Limited, compulsorily retired or terminated under the bank's staff service rules after privatisation, filed a petition directly in the Supreme Court under Article 184(3).",
+  "issue": "Whether a privatised bank is a State body amenable to constitutional jurisdiction, and whether the petition met the requirements of Article 184(3).",
+  "law": "Articles 9, 25, 184(3) and 199, Constitution of Pakistan 1973; HBL (Staff) Service Rules 1981; Banking Companies Ordinance 1962.",
+  "holding": [
+   "HBL after privatisation is a private institution: the State has no majority shareholding or control, and regulation by the State Bank does not make it a State body under the function test. Its service rules are non-statutory, so the relationship is contractual (master and servant).",
+   "Article 184(3) requires both enforcement of a fundamental right and a question of public importance. Individual employment grievances under contractual rules met neither."
+  ],
+  "order": "Petition dismissed.",
+  "source": "https://pakistancaselaw.com/case/142776"
+ },
+ {
+  "case": "Muhammad Ismail v. Muhammad Rafique and another",
+  "citation": "PLD 1989 SC 585",
+  "court": "Supreme Court of Pakistan",
+  "year": 1989,
+  "area": "Bail",
+  "judge": "Muhammad Afzal Zullah, J.",
+  "keywords": [
+   "497(2) CrPC",
+   "further inquiry",
+   "bail as of right",
+   "police opinion of innocence",
+   "imminent trial",
+   "murder"
+  ],
+  "facts": "The Lahore High Court granted post-arrest bail in a murder case after the investigating officer found the accused innocent, although an earlier bail application had been dismissed on merits. The complainant appealed, arguing that bail should be declined when trial is about to begin.",
+  "issue": "Whether the practice of refusing bail when trial is imminent, or the earlier dismissal on merits, can defeat bail where the conditions of section 497(2) CrPC are met.",
+  "law": "Section 497(1) and (2), Code of Criminal Procedure 1898.",
+  "holding": "No. When the case calls for further inquiry under section 497(2), the accused is entitled to bail as of right. A statutory right overrides any practice of declining bail when trial is near. A later police finding of innocence is a fresh ground for a fresh application.",
+  "order": "Appeal dismissed; bail maintained.",
+  "source": "https://pakistancaselaw.com/case/42681"
+ },
+ {
+  "case": "Dr. Mobashir Hassan v. Federation of Pakistan",
+  "citation": "PLD 2010 SC 265",
+  "court": "Supreme Court of Pakistan",
+  "year": 2010,
+  "area": "Constitutional and administrative law",
+  "judge": "Iftikhar Muhammad Chaudhry, C.J.",
+  "keywords": [
+   "NRO 2007",
+   "Article 25",
+   "equality",
+   "separation of powers",
+   "withdrawal of prosecution",
+   "void ab initio"
+  ],
+  "facts": "Petitions under Article 184(3) challenged the National Reconciliation Ordinance 2007, which provided for withdrawal of criminal cases and termination of accountability proceedings against public office holders and others for the period 1986 to 1999.",
+  "issue": "Whether the NRO violated equality before law, judicial independence and the separation of powers, and what happens to cases withdrawn under it.",
+  "law": "Articles 2A, 4, 8, 25, 62, 63, 89, 175 and 184(3), Constitution of Pakistan 1973; section 494 CrPC; National Accountability Ordinance 1999.",
+  "holding": [
+   "The NRO was void from the start. Its classification by an arbitrary period had no intelligible differentia and violated Article 25. Terminating or withdrawing pending judicial proceedings by legislation, and declaring convictions void, usurped judicial power.",
+   "All proceedings withdrawn or terminated under the NRO, including convictions in absentia, accountability references and requests for mutual legal assistance, stood revived to their earlier position."
+  ],
+  "order": "Order accordingly. NRO 2007 declared unconstitutional and void ab initio.",
+  "source": "https://pakistancaselaw.com/case/200624"
+ },
+ {
+  "case": "Muhammad Asif Awan v. Dawood Khan and others",
+  "citation": "2021 SCMR 1270",
+  "court": "Supreme Court of Pakistan",
+  "year": 2021,
+  "area": "Contract law",
+  "judge": "Sajjad Ali Shah, J.",
+  "keywords": [
+   "specific performance",
+   "deposit of balance price",
+   "readiness and willingness",
+   "extension of time",
+   "Order XVII Rule 3 CPC",
+   "precedent"
+  ],
+  "facts": "In a suit for specific performance, the trial court directed the plaintiff to deposit the balance sale price within a set time. The Lahore High Court non-suited him for failing to deposit within that time.",
+  "issue": "Whether a buyer must deposit the balance price when filing a suit for specific performance, and whether failure to deposit within the time first fixed leads automatically to dismissal.",
+  "law": "Section 24(b), Specific Relief Act 1877; section 24, Pre-emption Act; Order XVII Rule 3 CPC.",
+  "holding": [
+   "Unlike pre-emption laws, the Specific Relief Act has no provision requiring deposit at the time of filing. Courts may order a deposit to test the buyer's bona fides and readiness, but where the order carries no penal consequence and the suit is pending, the court can extend time.",
+   "A leave-refusing order is not a binding statement of law. Dismissal under Order XVII Rule 3 CPC was misconceived."
+  ],
+  "order": "Appeal allowed; the suit restored.",
+  "source": "https://pakistancaselaw.com/case/181084"
+ },
+ {
+  "case": "Mir Muhammad Khan v. Haider and others",
+  "citation": "PLD 2020 SC 233",
+  "court": "Supreme Court of Pakistan",
+  "year": 2020,
+  "area": "Property law",
+  "judge": "Ijaz ul Ahsan, J.",
+  "keywords": [
+   "pre-emption",
+   "talb-i-muwathibat",
+   "talb-i-ishhad",
+   "pleadings",
+   "date time place",
+   "retrospective effect of interpretation"
+  ],
+  "facts": "Pre-emption suits were dismissed by the Lahore High Court because the plaintiffs had not stated in their plaints the date, time and place of making the first demand (talb-i-muwathibat). A five-member bench heard the matters.",
+  "issue": "Whether a pre-emptor must plead the date, time and place of talb-i-muwathibat, and whether the interpretation in Mian Pir Muhammad v. Faqir Muhammad (PLD 2007 SC 302) applies to cases already pending.",
+  "law": "Section 13, Punjab Pre-emption Act 1991; Order VI Rule 2 CPC.",
+  "holding": [
+   "Pre-emption is a weak right that must be exercised strictly in accordance with section 13. The date, time and place of the first demand are material facts that must be pleaded, because the deadlines for the later demands run from them.",
+   "A judicial interpretation of a statute declares what the law always was, so it applies to pending cases unless the Court directs otherwise. Failure to plead these details was fatal."
+  ],
+  "order": "Appeals dismissed; dismissal of the pre-emption suits upheld.",
+  "source": "https://pakistancaselaw.com/case/176328"
+ },
+ {
+  "case": "Mohammad Ziafat v. Tariq Nawaz Khan Tareen",
+  "citation": "2026 SCMR 1132",
+  "court": "Supreme Court of Pakistan",
+  "year": 2026,
+  "area": "Tenancy",
+  "judge": "Muhammad Ali Mazhar, J.",
+  "keywords": [
+   "ejectment",
+   "personal bona fide need",
+   "attorney",
+   "landlord definition",
+   "Urban Rent Restriction Ordinance 1959",
+   "concurrent findings"
+  ],
+  "facts": "A tenant was ordered to be ejected on the ground of the landlord's bona fide personal need. The proceedings were brought and pursued by the landlord's attorney under a power of attorney. The High Court upheld the ejectment.",
+  "issue": "Whether an attorney can bring and pursue ejectment proceedings on the landlord's personal need, and when superior courts should interfere with concurrent findings in rent cases.",
+  "law": "Sections 2 and 13, West Pakistan Urban Rent Restriction Ordinance 1959; Article 199, Constitution.",
+  "holding": "The definition of landlord in the Ordinance is wide enough to include an authorised attorney, who may assert the owner's personal need. The landlord's consistent statement on oath about personal need, if not effectively rebutted, is enough; the landlord need not prove prior experience of the intended business. Concurrent findings are not disturbed without illegality, misreading of evidence or jurisdictional error.",
+  "order": "Petition dismissed; leave refused. Ejectment upheld.",
+  "source": "https://pakistancaselaw.com/case/234474"
+ },
+ {
+  "case": "Nadia Naz and another v. The President of Pakistan and others",
+  "citation": "PLD 2023 SC 588",
+  "court": "Supreme Court of Pakistan",
+  "year": 2023,
+  "area": "Employment and harassment",
+  "judge": "Ayesha A. Malik, J.",
+  "keywords": [
+   "workplace harassment",
+   "section 2(h)",
+   "gender discrimination",
+   "2010 Act",
+   "review",
+   "hostile work environment"
+  ],
+  "facts": "In review, the petitioners challenged an earlier Supreme Court judgment that read harassment under the Protection against Harassment of Women at the Workplace Act 2010 as limited to conduct of a sexual nature.",
+  "issue": "Whether harassment under section 2(h) of the 2010 Act covers gender-based discrimination that is not sexual in nature.",
+  "law": "Sections 2(h), 4 and 8, Protection against Harassment of Women at the Workplace Act 2010 (and the 2022 amendment); section 509 PPC.",
+  "holding": "Yes. The earlier judgment wrongly read sexual narrowly. The word also means relating to sex or gender, so harassment includes sex-based discrimination, a hostile work environment and demeaning attitudes rooted in gender. The Act aims at a safe and dignified workplace for all employees.",
+  "order": "Review petitions allowed; earlier judgment set aside and the matter remanded for fresh decision.",
+  "source": "https://pakistancaselaw.com/case/189660"
+ },
+ {
+  "case": "Raja Tanveer Safdar v. Mrs. Tehmina Yasmeen and others",
+  "citation": "PLD 2024 SC 795",
+  "court": "Supreme Court of Pakistan",
+  "year": 2024,
+  "area": "Employment and harassment",
+  "judge": "Ayesha A. Malik, J.",
+  "keywords": [
+   "double jeopardy",
+   "Article 13(a)",
+   "harassment",
+   "defamation",
+   "PEEDA",
+   "compulsory retirement"
+  ],
+  "facts": "A government officer made false allegations of sexual misconduct against a female teacher. He faced departmental action under PEEDA, a defamation suit and a harassment complaint under the 2010 Act, which led to his compulsory retirement. The Lahore High Court upheld the retirement.",
+  "issue": "Whether separate penalties under PEEDA, the Defamation Ordinance and the harassment law for the same conduct amount to double jeopardy under Article 13(a).",
+  "law": "Article 13(a), Constitution of Pakistan 1973; sections 4 and 8, Protection against Harassment of Women at the Workplace Act 2010; Defamation Ordinance 2002; Punjab Employees Efficiency, Discipline and Accountability Act 2006.",
+  "holding": "No. Double jeopardy bars a second prosecution and punishment for the same offence with the same ingredients. The three laws have different purposes and causes of action, so parallel proceedings are not double jeopardy. High Courts should not disturb findings of specialised forums in constitutional jurisdiction unless they are perverse.",
+  "order": "Petition dismissed; compulsory retirement upheld.",
+  "source": "https://pakistancaselaw.com/case/193732"
+ }
+]

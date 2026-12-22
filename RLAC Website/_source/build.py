@@ -703,7 +703,7 @@ def build():
     <li>{icon("phone")}<span><b>Phone &amp; WhatsApp</b><a href="tel:{PHONE_INTL}">{PHONE_DISPLAY}</a> · <a href="{WA}" target="_blank" rel="noopener">Open WhatsApp chat</a></span></li>
     <li>{icon("mail")}<span><b>Email</b><a href="mailto:{EMAIL}">{EMAIL}</a></span></li>
    </ul>
-   <div class="map"><iframe src="{mapsrc}" title="Map showing the RLAC office near Ramna Police Station, G-11, Islamabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+   <div class="map" style="position:relative"><a href="{maplink}" target="_blank" rel="noopener" style="position:absolute;top:10px;left:10px;z-index:2;display:flex;gap:10px;align-items:center;background:#fff;color:#1C1D1F;padding:8px 12px 8px 8px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.25);text-decoration:none;max-width:85%"><img src="assets/img/logo-512.png" alt="RLAC logo" width="44" height="44" style="border-radius:6px;flex:none"><span style="font-size:.82rem;line-height:1.35"><b>Rawan Law (RLAC)</b><br>{PHONE_DISPLAY}<br>rawanlaw.pages.dev</span></a><iframe src="{mapsrc}" title="Map showing the RLAC office near Ramna Police Station, G-11, Islamabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
    <p class="note"><a href="{maplink}" target="_blank" rel="noopener">Open in Google Maps</a>. Please call or message before visiting so we can make sure someone is available.</p>
   </div>
  </div>

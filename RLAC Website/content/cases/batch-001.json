@@ -302,14 +302,34 @@
    "section 23 Contract Act",
    "mutation"
   ],
-  "facts": "A daughter sued for her Islamic share in her late father's land. Her brothers resisted on the grounds that a 1903 mutation excluded her, that she had relinquished her share in return for marriage expenses and maintenance, and that the suit was barred by adverse possession, waiver, estoppel and ouster. The appellate court decreed the suit and the High Court dismissed the brothers' revision.",
+  "facts": [
+   "After their father's death, the brothers had the inheritance mutation of one estate entered without their sister's share, claiming she had relinquished it in return for about Rs. 100,000 spent on her two marriages (with a divorce in between), about Rs. 10,000 spent on a criminal case arising from the divorce, and five years' maintenance. She denied any relinquishment and sued for her share.",
+   "The trial court dismissed her suit, partly on the ground of relinquishment. The appellate court reversed that finding and decreed her claim; the brothers' civil revision was dismissed, and they sought leave to appeal."
+  ],
   "issue": "Whether a female heir's share can be defeated by revenue entries, by an alleged relinquishment, or by adverse possession of male co-sharers.",
   "law": "Islamic law of inheritance; sections 16, 23 and 25, Contract Act 1872; Article 2A, Constitution of Pakistan 1973.",
   "holding": [
-   "No. Under Islamic law, inheritance vests in all heirs immediately on the owner's death, without any act of the State or family. Possession of male co-sharers is constructive possession on behalf of female co-sharers, so adverse possession or ouster cannot be claimed.",
-   "An alleged relinquishment of an inherited share by a female heir without lawful consideration is void under section 23 of the Contract Act as opposed to public policy. An adverse mutation entry does not confer title."
+   "Under Islamic law succession opens at death and the estate vests in the heirs immediately and automatically in definite shares, whether they like it or not; that is the public policy of Islamic law. Only after vesting can an heir lawfully alienate the property. A co-sharer need not sue against a wrong mutation entry, and a suit brought when her rights are denied is within time (Najabat v. Saba Bibi, PLD 1982 SC 187).",
+   "The 'relinquishment' by a female of her inheritance is opposed to public policy in the Islamic sense; strict enforcement of the law of inheritance is also a means of circulating wealth. Even if proved, the agreement was void under section 23 of the Contract Act.",
+   "Experience shows relinquishment almost always runs from women to men; the presumption is that it results from social pressure, not natural love. The brothers' claimed consideration (marriage costs, maintenance) was in any case their duty under Islamic injunctions toward a sister, not a price for her inheritance.",
+   "Brothers enjoined to protect their sister's property cannot claim adverse possession or ouster against her, and estoppel and waiver fail because of public policy and the immediate devolution of her share."
   ],
-  "order": "Petition dismissed; leave refused. The female heir's decree upheld."
+  "order": "Leave refused and petition dismissed; the decree in the sister's favour for her inheritance share maintained.",
+  "case_no": "Civil Petition for Leave to Appeal No. 133-R of 1989",
+  "principle": "On a Muslim's death the estate vests immediately in the heirs in their fixed shares, without any intermediary. A female heir's 'relinquishment' of her inheritance in favour of male relatives is against public policy as understood in Islam and void under section 23 of the Contract Act; brothers, bound to protect their sister's property, cannot set up adverse possession, ouster, estoppel or waiver against her.",
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "Accordingly the respondent's action in agreeing to the relinquishment (though denied by her) being against public policy the very act of agreement and contract constituting the relinquishment, was void."
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "Her inheritance, having accrued in her favour on her father's death remained intact at all the relevant times."
+   }
+  ],
+  "precedents": [
+   "Najabat v. Saba Bibi, PLD 1982 SC 187"
+  ]
  },
  {
   "case": "Ayub Masih v. The State",
@@ -326,14 +346,43 @@
    "340(2) CrPC",
    "benefit of doubt"
   ],
-  "facts": "The appellant was convicted under section 295-C PPC and sentenced to death; the Lahore High Court upheld the conviction. The FIR had been lodged after an unexplained delay following consultation, and the prosecution witnesses were chance and interested witnesses who made improvements in court and had a motive to implicate the appellant.",
+  "facts": [
+   "The prosecution alleged that on 14.10.1996 at about 3 pm in Chak No. 353/EB, near Arifwala, District Pakpattan, the appellant, a Christian, made derogatory remarks about the Holy Prophet (pbuh) to three men who came across him by chance in a street, and told them to read Salman Rushdie's book. They seized him; the FIR was recorded at about 10 pm on the way to Police Station Saddar Arifwala, in the presence of local elders, first under section 295-A and later 295-C PPC.",
+   "The appellant denied the charge, said he had studied Islamiyat to matriculation and respected the Holy Prophet (pbuh), and said the case was fabricated to grab land (ihata) occupied by his father and other Christian families. A patwari confirmed that during the case part of the ihata in his father's possession was allotted to the complainant. The trial court convicted and sentenced him to death, and the Lahore High Court upheld the conviction."
+  ],
   "issue": "Whether the prosecution proved the charge beyond reasonable doubt, and whether an adverse inference can be drawn when the accused declines to make a statement on oath under section 340(2) CrPC.",
   "law": "Sections 295-A and 295-C PPC; sections 340(2) and 342 CrPC.",
   "holding": [
-   "The prosecution failed to prove its case beyond reasonable doubt. The story was intrinsically improbable, the FIR was delayed after deliberation, and the witnesses were unreliable because of improvements and motive.",
-   "No adverse inference can be drawn against an accused who chooses not to give evidence on oath under section 340(2) CrPC."
+   "The words alleged would certainly constitute an offence under section 295-C, but the prosecution failed to prove its case beyond reasonable doubt. The benefit of doubt is a 'golden rule' of prudence rooted also in Islamic law: it is better that a judge errs in releasing the guilty than in punishing the innocent.",
+   "The story did not ring true: no argument preceded the remarks, the appellant had no history of preaching, and urging labourers to read Rushdie's book was preposterous. The FIR was delayed by at least six hours without explanation and recorded with elders present, suggesting deliberation and the possibility of fabrication.",
+   "Both witnesses were chance witnesses; one improved his account at trial; the complainant had a motive, since the land occupied by the appellant's father was allotted to him while the case was pending. Weighed side by side, the defence version was more probable than the prosecution's.",
+   "An accused cannot be compelled to testify on oath under section 340(2), and no adverse inference can be drawn from his choice not to (Ameer Khatun, PLD 1991 SC 787). The Hadd question was left open."
   ],
-  "order": "Appeal accepted. Conviction and death sentence set aside; appellant acquitted."
+  "order": "Appeal allowed; conviction and sentence set aside and the appellant acquitted and ordered to be set at liberty forthwith if not required in any other case.",
+  "case_no": "Criminal Appeal No. 41 of 2002",
+  "bench": "Nazim Hussain Siddiqui, Qazi Muhammad Farooq and Mian Muhammad Ajmal, JJ.",
+  "principle": "The words alleged would constitute an offence under section 295-C PPC, but the prosecution must still prove the charge beyond reasonable doubt. An improbable prosecution story, unexplained delay in the FIR recorded in the presence of local elders, interested chance witnesses with a motive to grab the accused's family land, and a more probable defence version entitle the accused to acquittal. No adverse inference arises from refusing to testify on oath under section 340(2) CrPC.",
+  "arguments": [
+   "For the appellant: the story was imaginary; the FIR was delayed and made after consultation with elders; the witnesses were chance witnesses and the complainant had a motive to take the family's ihata; the defence version was not evaluated. Alternatively, section 295-C is a Hadd offence requiring tazkiya-tul-shuhood, a plea he asked to be left open if acquittal followed on merits.",
+   "For the State: the offence is not liable to Hadd and the conviction was sound."
+  ],
+  "key_passages": [
+   {
+    "para": "10",
+    "text": "It is based on the maxim, \"it is better that ten guilty persons be acquitted rather than one innocent person be convicted\"."
+   },
+   {
+    "para": "14",
+    "text": "It is by now well-settled that in case of two versions of the incident both the versions are to kept in juxtaposition to find out as to which version is more probable."
+   }
+  ],
+  "precedents": [
+   "State v. Mushtaq Ahmed, PLD 1973 SC 418",
+   "Muhammad Ilyas v. State, 1997 SCMR 25",
+   "Syed Saeed Muhammad Shah v. State, 1993 SCMR 550",
+   "Ameer Khatun v. Faiz Ahmed, PLD 1991 SC 787",
+   "Munawar Ali v. State, PLD 1993 SC 251"
+  ]
  },
  {
   "case": "Mst. Asia Bibi v. The State",

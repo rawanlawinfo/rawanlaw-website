@@ -14,14 +14,35 @@
    "cognizable offence",
    "quashing FIR"
   ],
-  "facts": "An application for registration of an FIR was dismissed by the Ex-officio Justice of the Peace. An FIR was later registered, but the Lahore High Court quashed it because the complainant had not disclosed the earlier dismissal.",
+  "facts": [
+   "The petitioner said that on 3.11.2005 four armed men stopped his car near Chak No. 51/3-R and robbed him of cash, a licensed pistol and identity cards, but the police would not register a case. On his application, the Ex-officio Justice of the Peace (Additional Sessions Judge), Okara, called for a police report; the police said no such occurrence took place, and on 12.12.2005 the application was dismissed.",
+   "The SHO later registered FIR No. 16 of 2006, Police Station Cantt Okara, under sections 382 and 395 PPC on 25.1.2006. On 22.3.2006 the Lahore High Court, in Writ Petition No. 2279 of 2006, quashed the FIR because the complainant had concealed the earlier dismissal of his application."
+  ],
   "issue": "Whether the SHO can refuse to register an FIR, or inquire into its truth, when the information discloses a cognizable offence; and what is the scope of the Justice of the Peace's power under section 22-A(6) CrPC.",
   "law": "Sections 22-A(6), 154, 155, 157 and 173 CrPC; Police Rules 1934; Article 199, Constitution.",
   "holding": [
-   "The SHO must record an FIR whenever the information discloses a cognizable offence. He has no power to refuse, or to hold an inquiry into whether the information is true or false before registration.",
-   "Under section 22-A(6), the Justice of the Peace only checks whether a cognizable offence is disclosed and, if so, directs registration; he does not judge veracity. Registration of an FIR is not a discretionary relief, and a crime is an offence against the State, so non-disclosure of the earlier application was no ground to quash the FIR."
+   "Sifting true information from false is the job of the Magistrate taking cognizance and, finally, the trial court, not the SHO. Registration of an FIR only records information and sets the criminal law in motion; it confers no extra power, is not a precondition for investigation or arrest (sections 54, 156, 157 CrPC), and by itself harms no one. Arrest still requires the conditions of section 54.",
+   "Section 157(1)(b) CrPC gives the SHO a discretion to refuse to investigate, subject to superior and magisterial control, but nowhere a power to refuse to record an FIR. Police Rule 24.4 cannot authorise what the statute does not.",
+   "The Justice of the Peace's only jurisdiction under section 22-A(6)(i) is to see whether a cognizable offence is disclosed and, if so, direct the SHO to record the FIR. That power cannot be equated with the High Court's discretionary writ jurisdiction.",
+   "The SHO's initial refusal and the Justice of the Peace's order were illegal; the later registration was lawful. The High Court erred in quashing the FIR for the complainant's concealment: registration is not equitable relief, a crime is an offence against the State, and an offender cannot escape because of the informant's fault. The informant may be punished separately."
   ],
-  "order": "Order accordingly. Order of the Justice of the Peace and the High Court's quashing order set aside; FIR revived."
+  "order": [
+   "Petition converted into appeal and allowed. The Justice of the Peace's order of 12.12.2005 and the High Court's judgment of 22.3.2006, so far as it quashed FIR No. 16 of 2006, set aside; the FIR revived for the SHO to deal with according to law.",
+   "The High Court left free to proceed with its notice to the complainant under section 193 CrPC. The Court also commented, as guidance, on the harm caused by repeated transfers of investigation, and sent copies to the Registrars of all High Courts."
+  ],
+  "case_no": "Civil Petition No. 512-L of 2006",
+  "bench": "Khalil-ur-Rehman Ramday and Raja Fayyaz Ahmad, JJ.",
+  "principle": "An officer in charge of a police station must record an FIR whenever the information discloses a cognizable offence; he has no power to verify its truth first or refuse registration. An Ex-officio Justice of the Peace under section 22-A(6)(i) CrPC may only check whether a cognizable offence is disclosed and, if so, direct registration, without inquiring into the truth of the allegations.",
+  "key_passages": [
+   {
+    "para": "26",
+    "text": "...nowhere do these provisions, even remotely indicate, any power vesting in the S.H.O. To REFUSE TO RECORD AN F.I.R. If the information conveyed to him disclosed the commission of a cognizable offence."
+   },
+   {
+    "para": "40",
+    "text": "...the only jurisdiction which could be exercised by an Ex-officio Justice of the Peace under section 22-A(6), Cr.P.C. Was to examine whether the information disclosed by the applicant did or did not constitute a cognizable offence and if it did then to direct the concerned S.H.O. To record an F.I.R. Without going into the veracity of the information in question, and no more."
+   }
+  ]
  },
  {
   "case": "Messrs Mustafa Impex, Karachi v. Government of Pakistan",
@@ -410,11 +431,42 @@
    "Urban Rent Restriction Ordinance 1959",
    "concurrent findings"
   ],
-  "facts": "A tenant was ordered to be ejected on the ground of the landlord's bona fide personal need. The proceedings were brought and pursued by the landlord's attorney under a power of attorney. The High Court upheld the ejectment.",
+  "facts": [
+   "The landlord, through his attorney, filed an ejectment application under section 13 of the West Pakistan Urban Rent Restriction Ordinance 1959 against the tenant of Shop No. 1, Old Bus Stand, GT Road, Haripur, on the ground of bona fide personal need for his own business. He also said the tenant had orally promised to vacate within a month when asked.",
+   "The Rent Controller dismissed the application on 19.02.2020, holding that the shop was needed by the attorney, not the landlord. On 08.07.2020 the Additional District Judge-V, Haripur, allowed the landlord's appeal. On 23.07.2025 the Peshawar High Court, Abbottabad Bench, dismissed the tenant's Writ Petition No. 848-A of 2020."
+  ],
   "issue": "Whether an attorney can bring and pursue ejectment proceedings on the landlord's personal need, and when superior courts should interfere with concurrent findings in rent cases.",
   "law": "Sections 2 and 13, West Pakistan Urban Rent Restriction Ordinance 1959; Article 199, Constitution.",
-  "holding": "The definition of landlord in the Ordinance is wide enough to include an authorised attorney, who may assert the owner's personal need. The landlord's consistent statement on oath about personal need, if not effectively rebutted, is enough; the landlord need not prove prior experience of the intended business. Concurrent findings are not disturbed without illegality, misreading of evidence or jurisdictional error.",
-  "order": "Petition dismissed; leave refused. Ejectment upheld."
+  "holding": [
+   "Section 2(c) defines 'landlord' to include any person for the time being entitled to receive rent, on his own account or on behalf of another, and even a trustee, guardian, receiver, executor or administrator. An attorney to whom all the landlord's powers were delegated by authority letter and special power of attorney is competent to bring ejectment proceedings on the ground of personal need. No law bars this.",
+   "On personal need, the landlord's statement on oath, consistent with the application and not shaken in cross-examination or rebutted, is sufficient. The landlord need not disclose the nature of the intended business or show experience in it, and may choose which of his premises to use (F.K. Irani; Juma Sher).",
+   "Constitutional jurisdiction is not for re-weighing evidence. Concurrent findings are disturbed only for patent illegality, misreading or non-reading of material evidence, perversity or jurisdictional error. None was shown."
+  ],
+  "order": "Leave refused and petition dismissed; the ejectment order affirmed by the High Court maintained.",
+  "case_no": "Civil Petition No. 3661 of 2025",
+  "bench": "Yahya Afridi, CJ, Muhammad Ali Mazhar and Musarrat Hilali, JJ.",
+  "principle": "The definition of 'landlord' in section 2(c) of the West Pakistan Urban Rent Restriction Ordinance 1959 covers any person entitled to receive rent on his own account or on behalf of another, so an attorney to whom the owner has delegated his powers may file and pursue ejectment on the ground of bona fide personal need. The landlord's consistent statement on oath, unshaken in cross-examination, proves personal need.",
+  "arguments": [
+   "For the tenant: the High Court misread the evidence, ignored a pending case on the same subject (section 10 CPC), dated its judgment irregularly, and personal need was not proved because the need was the attorney's.",
+   "For the landlord: the writ was argued on 21.07.2025 and judgment announced on 23.07.2025; the attorney acted under an authority letter and special power of attorney delegating all the landlord's powers."
+  ],
+  "key_passages": [
+   {
+    "para": "9",
+    "text": "There is no bar or restriction under the law that the attorney cannot institute the ejectment proceedings on the ground of bona fide personal need."
+   },
+   {
+    "para": "11",
+    "text": "It is not within the domain or function of the Appellate Court and/or the High Court in writ jurisdiction to re-weigh or re-interpret the evidence..."
+   }
+  ],
+  "precedents": [
+   "Messrs F.K. Irani & Co. v. Begum Feroze, 1996 SCMR 1178",
+   "Mst. Toheed Khanam v. Muhammad Shamshad, 1980 SCMR 593",
+   "Juma Sher v. Sabz Ali, 1997 SCMR 1062",
+   "Muhammad Shoaib Alam v. Muhammad Iqbal, 2000 SCMR 903",
+   "Messrs Al-Karam Travels v. East West Insurance, 2001 SCMR 688"
+  ]
  },
  {
   "case": "Nadia Naz and another v. The President of Pakistan and others",

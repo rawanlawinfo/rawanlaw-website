@@ -338,11 +338,27 @@
    "imminent trial",
    "murder"
   ],
-  "facts": "The Lahore High Court granted post-arrest bail in a murder case after the investigating officer found the accused innocent, although an earlier bail application had been dismissed on merits. The complainant appealed, arguing that bail should be declined when trial is about to begin.",
+  "facts": [
+   "The respondent was accused of murder. The Lahore High Court refused him bail on merits in 1988, leaving his plea based on a DSP's later opinion that he was innocent to be raised before the Sessions Court, which dismissed it.",
+   "On 28.2.1989 the same High Court judge granted bail. The complainant obtained leave on two questions: whether superior courts follow a practice of not granting or cancelling bail in a murder case when trial is about to begin, and whether the earlier dismissal on merits barred later bail based on a subsequent investigator's opinion of innocence."
+  ],
   "issue": "Whether the practice of refusing bail when trial is imminent, or the earlier dismissal on merits, can defeat bail where the conditions of section 497(2) CrPC are met.",
   "law": "Section 497(1) and (2), Code of Criminal Procedure 1898.",
-  "holding": "No. When the case calls for further inquiry under section 497(2), the accused is entitled to bail as of right. A statutory right overrides any practice of declining bail when trial is near. A later police finding of innocence is a fresh ground for a fresh application.",
-  "order": "Appeal dismissed; bail maintained."
+  "holding": [
+   "It is a well-known practice that when a murder case is fixed for trial, bail applications are ordinarily not decided on merits and are left to the trial judge, because of the risk of prejudice. The High Court was wrong to say no question of prejudice arises; but the practice itself cut against the appellant, because trial was to begin within a fortnight and cancelling bail then would not be proper.",
+   "The High Court had in substance treated the case as one under section 497(2). Once that subsection's two conditions are satisfied, the accused 'shall' be released: bail is a right. A right cannot be denied on the ground of a practice that relates only to the exercise of discretion.",
+   "The police officer's opinion of innocence is relevant under section 497(2). Although the appellant's argument that the High Court should have followed its earlier view had force, the Supreme Court would not disturb the tentative bail findings: leave was not granted on that point, interference would disturb the practice, and tentative bail opinions are ordinarily left alone."
+  ],
+  "order": "Appeal dismissed and bail maintained, with the observation that nothing said by the High Court on the merits shall influence the trial judge or the course of the trial.",
+  "case_no": "Criminal Appeal No. 20 of 1989",
+  "bench": "Muhammad Afzal Zullah, Javid Iqbal, Usman Ali Shah and Naimuddin, JJ.",
+  "principle": "Where the two conditions of section 497(2) CrPC are met (no reasonable grounds to believe the accused guilty, but sufficient grounds for further inquiry), bail becomes the accused's right and cannot be withheld on the strength of the courts' practice of not deciding bail when a murder trial is about to begin; a right prevails over a practice that rests on discretion.",
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "When an accused person becomes entitled as of right to bail under subsection (2) of Section 497 Cr.P.C. The same cannot be withheld on the ground of practice; because, the latter is relatable to exercise of discretion while the former is relatable to the exercise and grant of right."
+   }
+  ]
  },
  {
   "case": "Dr. Mobashir Hassan v. Federation of Pakistan",
@@ -435,14 +451,43 @@
    "date time place",
    "retrospective effect of interpretation"
   ],
-  "facts": "Pre-emption suits were dismissed by the Lahore High Court because the plaintiffs had not stated in their plaints the date, time and place of making the first demand (talb-i-muwathibat). A five-member bench heard the matters.",
+  "facts": [
+   "Three pre-emption suits under the Punjab Pre-emption Act 1991 were dismissed by the Lahore High Court. In two, the pre-emptors had not stated in their plaints, or proved, the time at which they learned of the sale and made the immediate demand (Talb-i-Muwathibat). In the third, a witness to the demand was not produced and later testified for the vendee, and the Talb-i-Ishhad notice was posted to a wrong address with no proof of delivery.",
+   "The pre-emptors argued that their suits (one filed in 2005) predated Mian Pir Muhammad v. Faqir Muhammad (PLD 2007 SC 302), when earlier five-member benches (Altaf Hussain, 2000 SCMR 314; Haji Noor Muhammad, 2000 SCMR 329) did not require the time to be pleaded."
+  ],
   "issue": "Whether a pre-emptor must plead the date, time and place of talb-i-muwathibat, and whether the interpretation in Mian Pir Muhammad v. Faqir Muhammad (PLD 2007 SC 302) applies to cases already pending.",
   "law": "Section 13, Punjab Pre-emption Act 1991; Order VI Rule 2 CPC.",
   "holding": [
-   "Pre-emption is a weak right that must be exercised strictly in accordance with section 13. The date, time and place of the first demand are material facts that must be pleaded, because the deadlines for the later demands run from them.",
-   "A judicial interpretation of a statute declares what the law always was, so it applies to pending cases unless the Court directs otherwise. Failure to plead these details was fatal."
+   "Section 13 requires three demands in order: Talb-i-Muwathibat (immediate demand in the same sitting), Talb-i-Ishhad (written notice attested by two truthful witnesses by registered post A.D. within two weeks of knowledge), and Talb-i-Khusumat (suit). Failure in any one extinguishes the right. Pre-emption is a fragile, 'piratical' right that must be strictly proved.",
+   "Talb-i-Muwathibat is the foundation; the time limits for the later demands run from it, and 'immediate' cannot be tested without the time. So date, time and place are the most material facts and must be pleaded from the outset, both to avoid surprise and to stop a pre-emptor choosing a convenient date.",
+   "Supreme Court interpretations do not make new law but declare its meaning from enactment. They therefore apply to pending cases unless the Court expressly limits them (Malik Asad Ali, PLD 1998 SC 161; Bashira Begum, PLD 2008 SC 559). Mian Pir Muhammad applied to these suits.",
+   "In the third case the pre-emptor failed to prove Talb-i-Muwathibat through his witnesses and failed to prove sending and service of the Talb-i-Ishhad notice as section 13(3) requires."
   ],
-  "order": "Appeals dismissed; dismissal of the pre-emption suits upheld."
+  "order": "Civil Petition No. 1084 of 2011 and Civil Appeals Nos. 1711 of 2007 and 353 of 2013 dismissed (short order of 11.11.2019, reasons recorded later); the High Court's dismissal of the pre-emption suits upheld.",
+  "case_no": "Civil Petition No. 1084 of 2011 and Civil Appeals Nos. 1711 of 2007 and 353 of 2013",
+  "bench": "Gulzar Ahmad, Ijaz ul Ahsan, Mazhar Alam Khan Miankhel, Sajjad Ali Shah and Yahya Afridi, JJ. (five-member bench)",
+  "principle": "The date, time and place of Talb-i-Muwathibat are material facts that must be pleaded in a pre-emption plaint under Order VI Rule 2 CPC and proved; without them the suit fails. Interpretations of law by the Supreme Court declare what the law always was and apply to all pending cases unless the Court limits them, so Mian Pir Muhammad (PLD 2007 SC 302) governs suits filed earlier.",
+  "arguments": [
+   "For the pre-emptors: Mian Pir Muhammad should operate only prospectively; and the Talb-i-Ishhad notice is procedural and does not affect the basic right (Muhammad Shabbir Ahmad Khan, PLD 1994 SC 1)."
+  ],
+  "key_passages": [
+   {
+    "para": "14",
+    "text": "In the context of the exercise of the right of pre-emption by any party, the date, time, and place of performance of Talb-i-Muwathibat is the most material fact..."
+   },
+   {
+    "para": "21",
+    "text": "It is a matter of fact that all judgments of the Supreme Court where any law or provision has been interpreted only declare what the law is and do not make or amend any laws."
+   }
+  ],
+  "precedents": [
+   "Mian Pir Muhammad v. Faqir Muhammad, PLD 2007 SC 302",
+   "Atiq-ur-Rehman v. Muhammad Amin, PLD 2006 SC 309",
+   "Malik Asad Ali v. Federation of Pakistan, PLD 1998 SC 161",
+   "Mst. Bashira Begum v. Nazar Hussain, PLD 2008 SC 559",
+   "Haq Nawaz v. Muhammad Kabir, 2009 SCMR 630",
+   "Altaf Hussain v. Abdul Hameed, 2000 SCMR 314 (no longer followed on this point)"
+  ]
  },
  {
   "case": "Mohammad Ziafat v. Tariq Nawaz Khan Tareen",

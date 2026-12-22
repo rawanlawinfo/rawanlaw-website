@@ -54,6 +54,14 @@ def build_case_law():
         title = f'{c["case"]}, {c["citation"]}'
         kw = ", ".join(c.get("keywords") or [])
         judge = f'<br>Author judge: {e(c["judge"])}' if c.get("judge") else ""
+        meta = (f'<br>Case No.: {e(c["case_no"])}' if c.get("case_no") else "") + (f'<br>Bench: {e(c["bench"])}' if c.get("bench") else "")
+        principle = f'<p class="callout"><b>Principle:</b> {e(c["principle"])}</p>' if c.get("principle") else ""
+        args = f'<h2>Arguments</h2>{_cl_paras(c["arguments"])}' if c.get("arguments") else ""
+        kp = c.get("key_passages") or []
+        quotes = ('<h2>Key extracts from the judgment</h2>' + "".join(
+            f'<blockquote style="border-left:3px solid #C29E5C;margin:0 0 1em;padding:.4em 1em;font-style:italic">{e(q.get("text", ""))}'
+            f'<br><small style="font-style:normal">Para {e(str(q.get("para", "")))}</small></blockquote>' for q in kp if isinstance(q, dict))) if kp else ""
+        prec = ('<h2>Precedents relied on</h2><ul>' + "".join(f"<li>{e(x)}</li>" for x in c["precedents"]) + "</ul>") if c.get("precedents") else ""
         src = f'<p><a href="{e(c["source"])}" target="_blank" rel="noopener nofollow">Read the full judgment &rarr;</a></p>' if str(c.get("source", "")).startswith("https://") else ""
         related = [x for x in cases if x.get("area") == c.get("area") and x is not c][:5]
         rel = "".join(f'<li><a href="{x["_slug"]}.html">{e(x["case"])}</a><br><small>{e(x["citation"])}</small></li>' for x in related)
@@ -66,11 +74,15 @@ def build_case_law():
 <section class="band">
  <div class="wrap split" style="grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr)">
   <div class="prose case-sum">
-   <h2>Case</h2><p><b>{e(c["case"])}</b><br>{e(c["citation"])}<br>{e(c["court"])}, {e(str(c.get("year", "")))}{judge}</p>
+   <h2>Case</h2><p><b>{e(c["case"])}</b><br>{e(c["citation"])}<br>{e(c["court"])}, {e(str(c.get("year", "")))}{meta}{judge}</p>
+   {principle}
    <h2>Facts</h2>{_cl_paras(c["facts"])}
    <h2>Issue</h2>{_cl_paras(c["issue"])}
    <h2>Law</h2>{_cl_paras(c["law"])}
+   {args}
    <h2>Holding and reasoning</h2>{_cl_paras(c["holding"])}
+   {quotes}
+   {prec}
    <h2>Order</h2>{_cl_paras(c["order"])}
    {src}
    <p class="note">Subject: {e(c.get("area", ""))}{". Keywords: " + e(kw) if kw else ""}</p>

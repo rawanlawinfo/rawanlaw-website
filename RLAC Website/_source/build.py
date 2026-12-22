@@ -131,7 +131,7 @@ def footer():
    </div>
    <div><h4>The firm</h4><ul>
     <li><a href="about.html">About RLAC</a></li><li><a href="founder.html">Our people</a></li>
-    <li><a href="clients.html">Clients</a></li><li><a href="how-we-work.html">How we work</a></li><li><a href="overseas-clients.html">Overseas clients</a></li><li><a href="legal-help.html">Legal help</a></li><li><a href="aksar-pooche-jane-wale-sawal.html">Sawal jawab (Roman Urdu)</a></li><li><a href="insights.html">Insights</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <li><a href="clients.html">Clients</a></li><li><a href="how-we-work.html">How we work</a></li><li><a href="overseas-clients.html">Overseas clients</a></li><li><a href="legal-help.html">Legal help</a></li><li><a href="aksar-pooche-jane-wale-sawal.html">Sawal jawab (Roman Urdu)</a></li><li><a href="insights.html">Insights</a></li><li><a href="law-of-the-day.html">Law of the day</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul></div>
    <div><h4>Practice areas</h4><ul>
     <li><a href="litigation-courts-tribunals-islamabad.html">Courts &amp; tribunals</a></li><li><a href="fia-white-collar-crime-lawyer-islamabad.html">FIA &amp; white-collar crime</a></li>
     <li><a href="banking-recovery-lawyer.html">Banking &amp; finance</a></li><li><a href="corporate-lawyer-islamabad.html">Corporate &amp; companies</a></li>
@@ -426,6 +426,7 @@ def build():
     exec(open(pathlib.Path(__file__).with_name("firm_pages.py"), encoding="utf-8").read(), globals())
     exec(open(pathlib.Path(__file__).with_name("faq_urdu.py"), encoding="utf-8").read(), globals())
     exec(open(pathlib.Path(__file__).with_name("cms.py"), encoding="utf-8").read(), globals())
+    exec(open(pathlib.Path(__file__).with_name("daily_law.py"), encoding="utf-8").read(), globals())
     cms_load_insights()
     for sub in ("assets/img", "assets/css", "assets/js"):
         (OUT / sub).mkdir(parents=True, exist_ok=True)
@@ -657,6 +658,7 @@ def build():
     body = phead("Legal insights", "Plain-language explainers on everyday legal questions in Pakistan. General information, not legal advice.", "Legal insights") + f"""
 <section class="band">
  <div class="wrap">
+  {daily_law_callout()}
   {insight_cards(0)}
   <p class="note">New explainers are posted first on our <a href="{FB}" target="_blank" rel="noopener">Facebook page</a>, <a href="{LI}" target="_blank" rel="noopener">LinkedIn page</a>, <a href="{YT}" target="_blank" rel="noopener">YouTube channel</a> and <a href="{IG}" target="_blank" rel="noopener">Instagram</a>.</p>
  </div>
@@ -792,7 +794,7 @@ def build():
 """
         page(slug + ".html", t, desc, body, f'<script type="application/ld+json">{json.dumps(ld)}</script>\n', active="insights.html")
 
-    problem_pages = build_problems() + build_firm_pages() + build_faq_urdu()
+    problem_pages = build_problems() + build_firm_pages() + build_faq_urdu() + build_daily_law()
 
     # ---------- sitemap / robots
     pages = ["", "about.html", "practice-areas.html", "clients.html", "experience.html", "founder.html", "insights.html", "contact.html", "disclaimer.html"] + service_pages + article_pages + problem_pages

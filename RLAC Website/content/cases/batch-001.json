@@ -104,15 +104,40 @@
    "prohibitory clause",
    "benefit of doubt at bail stage"
   ],
-  "facts": "The petitioners were granted post-arrest bail by one Judge of the High Court in a dacoity case under section 17(3) of the Offences Against Property (Enforcement of Hudood) Ordinance 1979. Another Judge of the same High Court later cancelled the bail, taking a contrary view on whether there were reasonable grounds to believe the accused guilty.",
+  "facts": [
+   "On 7.4.1993 five unknown armed men committed dacoity at a house in Karachi, taking jewellery, cash and prize bonds. An FIR under section 17(3) of the Offences Against Property (Enforcement of Hudood) Ordinance 1979 was registered at Police Station Ferozeabad the same day.",
+   "The petitioners were arrested on 2.11.1993 and stolen property was allegedly recovered from them. One judge of the Sindh High Court granted them post-arrest bail; another judge of the same High Court later cancelled it. They sought leave to appeal."
+  ],
   "issue": "Whether bail, once granted, can be cancelled without strong and exceptional grounds, and whether contradictory judicial opinions on the existence of reasonable grounds make the case one of further inquiry under section 497(2) CrPC.",
   "law": "Sections 496 and 497(1) and (2), Code of Criminal Procedure 1898; section 17(3), Offences Against Property (Enforcement of Hudood) Ordinance 1979.",
   "holding": [
-   "The considerations for granting bail and for cancelling it are different. Once granted, bail should not be cancelled unless strong and exceptional grounds exist, such as misuse of the concession.",
-   "Where two judicial minds differ on whether reasonable grounds exist, a doubt arises, and the benefit of doubt extends to the accused even at the bail stage, making the case one of further inquiry under section 497(2). The Court also observed that in offences not falling within the prohibitory clause (punishable with less than ten years), grant of bail should be the rule and refusal the exception, and accused persons should not be needlessly detained."
+   "In bailable offences bail is a right. Section 497 divides non-bailable offences into two categories; for offences punishable with less than ten years, bail is the rule and refusal the exception, refused only where the accused may abscond, tamper with evidence, repeat the offence, or is a previous convict. Courts must consider release on personal bond in bailable and petty cases instead of sending accused to jail for want of sureties.",
+   "For prohibitory-clause offences, section 497(1) is not punitive. The court does not hold a mini-trial; it tentatively assesses whether there is tangible material that, if unrebutted, may lead to an inference of guilt.",
+   "Grant and cancellation stand on different considerations. Benefit of reasonable doubt about the occurrence, identity, role, presence or vicarious liability goes to the accused even at the bail stage, because an innocent person's wrongful detention cannot be repaired.",
+   "Two High Court judges reaching opposite conclusions on the same material made the existence of reasonable grounds doubtful and made out a case of further inquiry under section 497(2). The accused were not named in the FIR although two were the complainant's cousins, the number of accused grew from five to nine, and the stolen items were not detailed."
   ],
-  "order": "Appeal allowed. Order cancelling bail set aside; bail restored.",
-  "source": "https://pakistancaselaw.com/case/65340"
+  "order": [
+   "Petition converted into appeal and allowed; the petitioners admitted to bail on fresh bonds of Rs. 25,000 each with one surety each, to the trial court's satisfaction.",
+   "The trial court directed to decide the case within six months; observations to be without prejudice to either party at trial."
+  ],
+  "source": "https://pakistancaselaw.com/case/65340",
+  "case_no": "Criminal Petition for Leave to Appeal No. 56-K of 1994",
+  "bench": "Mir Hazar Khan Khoso and Muhammad Munir Khan, JJ.",
+  "principle": "In non-bailable offences punishable with less than ten years, bail is the rule and refusal the exception. In prohibitory-clause offences the court makes only a tentative assessment of the material, and the benefit of reasonable doubt is available even at the bail stage. Bail once granted is cancelled only on strong and exceptional grounds, and bail is never withheld or cancelled as punishment.",
+  "arguments": [
+   "For the petitioners: bail granted by one judge was cancelled by another without legal or factual justification.",
+   "For the State: the Additional Advocate-General supported the cancellation 'half-heartedly', relying on the seriousness of the charge."
+  ],
+  "key_passages": [
+   {
+    "para": "6",
+    "text": "The principle to be deduced from this provision of law is that in non-bailable offences falling in the second category (punishable with imprisonment for less than ten years) the grant of bail is a rule and refusal an exception."
+   },
+   {
+    "para": "9",
+    "text": "The bail can neither be withheld nor cancelled as punishment."
+   }
+  ]
  },
  {
   "case": "Muhammad Mansha v. The State",
@@ -430,12 +455,36 @@
    "302 PPC",
    "benefit of doubt"
   ],
-  "facts": "The complainant appealed against the Lahore High Court's judgment acquitting the respondents of murder and attempted murder, which set aside their convictions by the trial court. The High Court had rejected the injured eyewitnesses' account for contradictions with the FIR.",
+  "facts": [
+   "FIR No. 332 of 14.12.1986, Police Station Dinga, District Gujrat, was lodged by Hakim Ali under sections 302, 307, 148 and 149 PPC. He alleged that fifteen named men and two unknown men, armed with rifles and shotguns, attacked his house; two men, including his son Shabbir, were killed and two other sons were injured. The motive alleged was suspicion that Shabbir had an affair with an accused's sister. Hakim Ali was himself murdered before he could testify.",
+   "On 26.4.1992 the Additional Sessions Judge, Gujrat, convicted four accused (two sentenced to death, two to life imprisonment, plus 10 years each under section 307 PPC) and acquitted nine. On 26.5.1998 a Division Bench of the Lahore High Court acquitted the four and dismissed the complainant's revision. The injured son appealed with leave of the Supreme Court."
+  ],
   "issue": "On what basis can an appellate court interfere with a judgment of acquittal?",
   "law": "Sections 302, 307, 148 and 149 PPC; section 417 CrPC; Qanun-e-Shahadat Order 1984.",
-  "holding": "By majority: the prosecution case was full of doubts, and a single reasonable doubt is enough for acquittal. Once an accused is acquitted, the presumption of innocence is doubled, and the acquittal is not to be disturbed merely because another view of the evidence is possible. Interference is justified only where the acquittal is perverse, arbitrary or based on misreading of evidence. One Judge dissented, finding misreading of evidence.",
-  "order": "Appeal dismissed by majority; acquittal maintained.",
-  "source": "https://pakistancaselaw.com/case/149346"
+  "holding": [
+   "The FIR cannot be substantive evidence when its maker never testified, but it can be looked at as a relevant fact under Articles 19, 49 and 78 of the Qanun-e-Shahadat Order to uncover lies and later improvements. The injured eyewitnesses departed from it on material points, attributing a fatal shot to an accused who had no role in the FIR and changing weapons. The complainant's own brother testified that the complainant had not seen the occurrence.",
+   "With assailants and victims standing close together amid panic, it was humanly impossible to tell whose shot hit whom; the injuries could have been caused by one or two cartridges. Blackening on an injured witness's wound was inconsistent with a shot from 13 feet. The net of implication appeared to have been thrown wide because of enmity, and no reason was shown for most accused to join the alleged motive.",
+   "Although the High Court's reasons were not happily expressed, the prosecution case was 'bristling with doubts' and one reasonable doubt is enough for acquittal.",
+   "Dissent (Anwar Zaheer Jamali, J.): the High Court misread the evidence, and the case against the three surviving respondents was proved by consistent injured eyewitnesses supported by medical and forensic evidence. The appeal abated as to two respondents who died while it was pending."
+  ],
+  "order": "Appeal against acquittal dismissed by a majority of two to one; the High Court's acquittal of the respondents maintained.",
+  "source": "https://pakistancaselaw.com/case/149346",
+  "case_no": "Criminal Appeal No. 457 of 2000",
+  "bench": "Anwar Zaheer Jamali, Iqbal Hameed-ur-Rehman and Ejaz Afzal Khan, JJ. (majority judgment by Ejaz Afzal Khan, J.; Anwar Zaheer Jamali, J. dissenting)",
+  "principle": "Once an accused is acquitted, the presumption of innocence is strengthened, and the Supreme Court will not reverse the acquittal merely because another view of the evidence is possible. An FIR whose maker dies before trial is not substantive evidence but can be looked at under Articles 19, 49 and 78 of the Qanun-e-Shahadat Order to expose later improvements.",
+  "arguments": [
+   "For the appellant, supported by the Additional Prosecutor-General: those who caused the injuries were specifically charged, their roles were supported by the medical and forensic evidence, and the High Court gave artificial reasons for acquittal.",
+   "For the respondents: the presumption of innocence is doubled after acquittal; seventeen assailants was an exaggeration of what one or two shotgun-armed men could have done; and the witnesses' contradictions showed they had not seen the occurrence."
+  ],
+  "key_passages": [
+   {
+    "para": "14",
+    "text": "Needless to say that even a single doubt if found reasonable, is enough to warrant acquittal of the accused. Above all else when initial presumption of innocence is strengthened on the acquittal of the accused, we would not like to interfere therewith simply because another view is equally possible."
+   }
+  ],
+  "precedents": [
+   "Ata Muhammad v. State, 1995 SCMR 599 (relied on by the High Court and noted in the dissent)"
+  ]
  },
  {
   "case": "Anisa Rehman v. P.I.A.C.",

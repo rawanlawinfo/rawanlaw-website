@@ -232,12 +232,37 @@
    "overwriting in police record",
    "302 PPC"
   ],
-  "facts": "Cross appeals were filed against a murder conviction and against the acquittal of co-accused. The prosecution relied on chance witnesses, the FIR was delayed without explanation, and police documents showed overwriting.",
+  "facts": [
+   "Crime No. 187 of 20.4.2003, Police Station R.A. Bazar, Rawalpindi, concerned the murder of Asad Mehmood at 9.50 am at the gate of a godown in Peoples Colony. His brother, the complainant, said that the appellant (a French national who had arrived 8–10 days earlier) and a co-accused shot him with .30 bore pistols at the instance of the deceased's father-in-law, whose daughter had married the deceased without his consent five or six years earlier. The report was lodged at 12.25 pm.",
+   "The trial court sentenced the appellant to death and acquitted the co-accused and the father-in-law. On 13.4.2010 the Lahore High Court, Rawalpindi Bench, reduced the sentence to life imprisonment, upheld the acquittals and raised the compensation to Rs. 300,000. Leave was granted to the appellant and to the deceased's mother."
+  ],
   "issue": "Whether a murder conviction can rest on chance witnesses and a delayed FIR, without independent corroboration, where co-accused on the same evidence were acquitted.",
   "law": "Sections 107, 151 and 161 CrPC; principles of appraisal of evidence.",
-  "holding": "No. Chance witnesses are unreliable unless their presence is convincingly explained. Unexplained delay in the FIR casts serious doubt on the prosecution case. Corroboration must come from an independent source, not from the same witnesses. Where the convict's case cannot be distinguished from that of acquitted co-accused, conviction needs strong independent corroboration. Overwriting in police documents can make the whole case doubtful.",
-  "order": "Appeal of the convict allowed; conviction and sentences set aside and he was acquitted.",
-  "source": "https://pakistancaselaw.com/case/153434"
+  "holding": [
+   "The two eyewitnesses' home village was far away, their residence in Peoples Colony was never verified, and the godown owner who could confirm they parked their taxis there was not produced. They were chance witnesses.",
+   "On their own account the report should have been made by about 10.45 am; the unexplained delay of over two hours suggested they were not with the deceased. The hospital register did not record them as having brought him, the inquest identifiers were other men, the FIR and site plan gave different street numbers, and their blood-stained clothes were never taken into possession.",
+   "The motive was weak and unproved: no incident in five or six years, and the deceased's widow, the key motive witness, was withheld.",
+   "The co-accused with an identical role was acquitted on the same evidence (Ghulam Sikandar, PLD 1985 SC 11). The pistol recovery memo was attested by the eyewitnesses themselves, which is not independent corroboration, and the police diary entries on depositing the crime empties were overwritten and back-dated, which destroyed the ballistic report's value (Muhammad Sharif, 1980 SCMR 231). Concurrent acquittals earn double innocence and were not perverse."
+  ],
+  "order": "The appeal of the convict Qaiser Pervez allowed; conviction and sentences set aside and he is acquitted and to be set free if not required in any other case. The connected appeal by the deceased's mother dismissed as infructuous.",
+  "source": "https://pakistancaselaw.com/case/153434",
+  "case_no": "Criminal Appeals Nos. 369 and 370 of 2010",
+  "bench": "Anwar Zaheer Jamali, Umar Ata Bandial and Dost Muhammad Khan, JJ.",
+  "principle": "A chance witness, whose presence at the scene is not explained by his residence, work or normal routine, is presumed absent and is suspect unless convincing reasons for his presence are shown. Corroboration must come from an independent source: eyewitnesses cannot corroborate themselves by attesting a recovery memo. A convict whose case is indistinguishable from acquitted co-accused cannot be convicted on the same evidence without strong independent corroboration.",
+  "key_passages": [
+   {
+    "para": "14",
+    "text": "In normal course, the presumption under the law would operate about his absence from the crime spot."
+   },
+   {
+    "para": "24",
+    "text": "...this evidence of recovery cannot be held to be a corroboratory one because eye-witnesses cannot corroborate themselves but it must come from an independent source."
+   }
+  ],
+  "precedents": [
+   "Ghulam Sikandar v. Mamaraz Khan, PLD 1985 SC 11",
+   "Muhammad Sharif v. State, 1980 SCMR 231"
+  ]
  },
  {
   "case": "Engineer-in-Chief Branch v. Jalaluddin",

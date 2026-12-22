@@ -256,14 +256,41 @@
    "tribunal of limited jurisdiction",
    "discretion to refuse writ"
   ],
-  "facts": "Entitlement certificates had been issued to displaced persons on the basis of verified claims for Jagirs left in Hyderabad (Deccan). An Officer on Special Duty later cancelled them, treating the verification orders of the Claims Authorities as nullities. The High Court dismissed the writ petitions challenging the cancellations.",
+  "facts": [
+   "The appellants, displaced persons from Hyderabad (Deccan), filed claims under the Registration of Claims (Displaced Persons) Act, 1956 for Jagirs left in India. A notification of 7 April 1958 added Schedule V-A to cover Jagirs; Martial Law Regulation 64 of 1959 then abolished Jagirs, and the Claims Commissioner directed that Schedule V-A claims be verified under Schedule V. The claims were verified and entitlement certificates issued before the 1958 notification was rescinded by SRO 466, gazetted on 2 October 1959.",
+   "In 1963 the Officer on Special Duty, Central Record Office, Lahore, issued notices to cancel the certificates on the ground that the verification orders were without jurisdiction. The appellants' writ petitions under Article 98 of the 1962 Constitution were dismissed by the West Pakistan High Court, which held that Hyderabad Jagirs created only personal rights and that the verifications were nullities. Leave was granted to examine whether the verification orders were void or without jurisdiction."
+  ],
   "issue": "Whether an officer of limited jurisdiction can treat orders of another tribunal of exclusive jurisdiction as nullities, and whether the High Court may refuse writ relief where the order sought to be protected is itself void.",
   "law": "Registration of Claims (Displaced Persons) Act 1956, including the definition of property; Article 98, Constitution of 1962 (writ jurisdiction).",
   "holding": [
-   "The Officer on Special Duty acted in excess of jurisdiction: a tribunal of limited jurisdiction cannot disregard the orders of another tribunal of exclusive jurisdiction, nor confer jurisdiction on itself by wrongly deciding a jurisdictional fact.",
-   "However, writ jurisdiction is discretionary. Jagirs in Hyderabad were generally personal rights, not property within the 1956 Act, so the verification orders were themselves without jurisdiction. The High Court was right to refuse relief that would have perpetuated an illegality."
+   "Under the rehabilitation schemes, the Officer on Special Duty could only check that entitlement certificates matched the verification orders. He had no power to correct, cancel or ignore a verification order made by authorities given exclusive and final jurisdiction by the 1956 Act; at most he could refer the matter to the Claims Commissioner for revision. In treating the orders as nullities he acted in excess of jurisdiction.",
+   "Where a body of limited jurisdiction must find a jurisdictional fact before it can act, it cannot give itself jurisdiction by deciding that fact wrongly, and a superior court may review that finding. That power belongs to the superior court, not to another tribunal of limited jurisdiction.",
+   "The High Court could therefore examine whether the claims were in respect of 'property' under the 1956 Act, which was a jurisdictional fact, and in its discretion refuse relief if the verification was itself void. The Court then examined the nature of Hyderabad Jagirs and applied its conclusions to each appeal; the recorded result is that the appeals were accepted."
   ],
-  "order": "Appeals accepted in the terms of the judgment."
+  "order": "Appeals accepted, with the common conclusions applied to the facts of each appeal as set out in the reported judgment.",
+  "case_no": "Civil Appeals Nos. 109 of 1966 and connected appeals (fourteen appeals)",
+  "bench": "Hamoodur Rahman, C.J., Sajjad Ahmad and Salahuddin Ahmed, JJ.",
+  "principle": "A tribunal of limited jurisdiction cannot treat the order of another tribunal of limited but exclusive jurisdiction as a nullity; only a superior court may go behind such an order to test the jurisdictional facts. But writ relief is discretionary, and the High Court may refuse to intervene against an excess of jurisdiction where the order sought to be protected was itself made without jurisdiction.",
+  "arguments": [
+   "For the appellants: verifications made before SRO 466 was gazetted had become final under section 7 of the 1956 Act and could be revised only by the Claims Commissioner; the Officer on Special Duty could not sit in appeal over the Claims Authorities; Hyderabad Jagirs were valuable, heritable interests in land.",
+   "For the respondents: the Officer on Special Duty could check and cancel certificates under the Supplementary Rural Scheme; after MLR 64 the Claims Commissioner had no power to treat Jagir claims as Schedule V claims, so the verifications were nullities."
+  ],
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "It follows that such tribunals of limited jurisdiction cannot also treat the order of another tribunal of limited but exclusive jurisdiction as a nullity."
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "On the same reasoning a Claims Commissioner or a Claims Officer could not give himself jurisdiction to verify a claim by wrongly holding that the claim was in respect of property within the meaning of Act III of 1956."
+   }
+  ],
+  "precedents": [
+   "Muhammad Jamil Asghar v. Improvement Trust, PLD 1965 SC 698",
+   "Syed Abdul Rehman v. Settlement, Rehabilitation & Claims Commissioner, PLD 1966 SC 362",
+   "R. v. Commissioners for Special Purposes of the Income Tax (1888) 21 QBD 313",
+   "Re Ripon (Highfield) Housing Order [1939] 3 All ER 548"
+  ]
  },
  {
   "case": "The State v. Zia-ur-Rahman and others",
@@ -279,14 +306,41 @@
    "Objectives Resolution",
    "Martial Law"
   ],
-  "facts": "The Lahore High Court, sitting as a Full Bench, examined convictions recorded by Special Military Courts under Martial Law Regulations, including those of persons tried in breach of an undertaking given to the Supreme Court. The State appealed.",
+  "facts": [
+   "After Asma Jilani (PLD 1972 SC 139) declared the Yahya Khan regime a usurpation, the Interim Constitution of 1972 by Article 281 validated Martial Law Regulations and acts done under them. Special Military Courts had meanwhile convicted the editors, printers and publishers of 'Urdu Digest', 'Zindagi' and 'Punjab Punch' under MLRs 16(a) and 89, and had convicted Muhammad Mukhtar Rana MNA and Muhammad Riaz Shahid under MLR 16(a) in a case from an FIR of 10.2.1972, despite the Punjab Advocate-General's undertaking to the Supreme Court that no final order would be passed while its petition was pending.",
+   "A Full Bench of five Judges of the Lahore High Court upheld the Interim Constitution, but held that Article 281 did not protect acts without jurisdiction, coram non judice or mala fide. The majority set aside the editors' convictions as mala fide and the Rana/Riaz Shahid convictions as made in breach of the undertaking, sending their case to the ordinary criminal courts; Rana's separate petition against a conviction for a speech was dismissed. The State and Rana appealed under certificates."
+  ],
   "issue": "Whether a constitutional provision validating past acts ousts the jurisdiction of superior courts to examine acts done without jurisdiction, coram non judice or mala fide.",
   "law": "Article 281, Interim Constitution 1972; the Objectives Resolution 1949; Martial Law Regulations; Pakistan Army Act 1952.",
   "holding": [
-   "The Interim Constitution was validly enacted. The Objectives Resolution is not a supra-constitutional instrument that can override the Constitution.",
-   "An ouster clause protects acts done within jurisdiction, but it does not bar the superior courts from examining acts that are without jurisdiction, coram non judice or mala fide, because such acts are not protected at all. Convictions recorded in breach of the undertaking to the Supreme Court were mala fide and illegal; the finding of mala fides regarding the editors and publishers was reversed."
+   "The Interim Constitution was validly enacted. Courts are creatures of the Constitution and cannot strike down any of its provisions by reference to another document, however solemn; the Objectives Resolution, until incorporated, serves only as a preamble to resolve doubt. But the power to interpret the Constitution, including ouster clauses, is inherent in a superior court, and ouster provisions are construed strictly.",
+   "A mala fide act stands on the same footing as an act without jurisdiction. Clause (2) of Article 281 contains no express ouster and does not validate acts that are coram non judice, without jurisdiction or mala fide; such acts are also not 'duly done' within Article 295.",
+   "On the facts, the Chief Justice was unable to find that the editors' trials were coram non judice or mala fide, since they had refused to take part and had been given an opportunity to defend. The Rana/Riaz Shahid convictions were a 'final order' of the Military Court made in deliberate breach of the undertaking and in disregard of the Army Act rules; a party cannot benefit from its own breach, so the convictions are treated as never recorded. Rana's appeal against the speech conviction failed as no mala fides was even alleged."
   ],
-  "order": "Appeals dismissed in respect of the two accused whose cases were transferred to ordinary criminal courts; appeals of the editors and publishers decided in accordance with the judgment."
+  "order": "Appeals dismissed (recorded result). The cases of Muhammad Mukhtar Rana and Muhammad Riaz Shahid stand transferred to the ordinary criminal court under President's Order No. 14 of 1972, and Rana's appeal (Criminal Appeal 69 of 1972) is dismissed. See the reported judgment for the final directions on the editors' appeals.",
+  "case_no": "Criminal Appeals Nos. 61, 62, 63, 64 and 69 of 1972",
+  "bench": "Hamoodur Rahman, C.J., with Salahuddin Ahmad and Sheikh Anwarul Haq, JJ. (judgment by Hamoodur Rahman, C.J.)",
+  "principle": "A written Constitution lawfully adopted cannot be struck down by the courts by reference to any other document; the Objectives Resolution, while not incorporated, has the status of a preamble only. Even so, a validation clause such as Article 281 of the Interim Constitution does not protect acts that are without jurisdiction, coram non judice or mala fide, and the superior courts retain the power to examine them. A conviction recorded in breach of an undertaking given to the Supreme Court will be treated as never recorded.",
+  "arguments": [
+   "For the State (Attorney-General): the Constitution is the supreme law and cannot be controlled by the Objectives Resolution; Article 281 ousted all jurisdiction, even over acts done mala fide or without jurisdiction; a conviction in breach of an undertaking is at most contempt, not a nullity, and is a past and closed transaction.",
+   "For the respondents: the Interim Constitution and the National Assembly were invalid; alternatively the courts could test it against the Objectives Resolution, and Article 281 could not take away judicial review."
+  ],
+  "key_passages": [
+   {
+    "para": "(unnumbered)",
+    "text": "...a mala fide act stands in the same position as an act done without jurisdiction..."
+   },
+   {
+    "para": "(unnumbered)",
+    "text": "A party committing an intentional breach of his undertaking, which is tantamount to a stay order, cannot be allowed to take advantage of his own wrong."
+   }
+  ],
+  "precedents": [
+   "Asma Jilani v. Government of the Punjab, PLD 1972 SC 139",
+   "State v. Dosso, PLD 1958 SC 533",
+   "Fazlul Quader Chowdhry v. Muhammad Abdul Haque, PLD 1963 SC 486",
+   "Ex-Captain Muhammad Akram Khan v. Pakistan, PLD 1969 SC 174"
+  ]
  },
  {
   "case": "Ghulam Ali and others v. Mst. Ghulam Sarwar Naqvi",
